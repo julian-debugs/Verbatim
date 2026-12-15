@@ -1,8 +1,16 @@
+from dataclasses import replace
 from typing import Any
 
 import pytest
 
-from verbatim.evaluation.answer_metrics import AnswerScores, cited_refs, date_hit, score_answer
+from verbatim.evaluation.answer_metrics import (
+    AnswerScores,
+    cited_refs,
+    date_hit,
+    score_answer,
+    summarise,
+    trace_stats,
+)
 from verbatim.evaluation.testset import GoldRef, Question
 
 GOLD = (GoldRef("ai-act", "Art. 5(1)"), GoldRef("ai-act", "Art. 113(a)"))
@@ -106,3 +114,21 @@ def test_questions_without_a_date_in_their_points_have_no_date_hit() -> None:
 
 def test_article_numbers_and_amounts_are_not_dates() -> None:
     assert date_hit(_answer("x"), _dated(("Up to EUR 35 000 000 or 7 % (Art. 99(3)).",))) is None
+
+
+def test_the_summary_has_the_date_hit_of_the_questions_that_name_dates() -> None:
+    questions = [_dated(("From 2 August 2025.",)), _dated(("No date here.",))]
+    questions = [replace(questions[0], id="q1"), replace(questions[1], id="q2")]
+    rows = [{**_answer("2 August 2025"), "id": "q1", "rejected": []},
+            {**_answer("x"), "id": "q2", "rejected": []}]  # fmt: skip
+    assert summarise(rows, questions)["date_hit"] == 1.0
+
+
+def test_trace_stats_count_tool_calls_and_runs_that_hit_the_step_limit() -> None:
+    rows: list[dict[str, Any]] = [
+        {"steps": [{}, {}], "model_calls": 3, "abstention": None},
+        {"steps": [{}, {}, {}, {}], "model_calls": 5, "abstention": "step_limit"},
+    ]
+    stats = trace_stats(rows)
+    assert stats == {"questions": 2, "mean_tool_calls": 3.0, "mean_model_calls": 4.0,
+                     "step_limit_rate": 0.5}  # fmt: skip

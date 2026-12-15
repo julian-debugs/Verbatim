@@ -150,8 +150,22 @@ def summarise(rows: list[dict[str, Any]], questions: list[Question]) -> dict[str
             [s.citation_precision for s in scores if s.citation_precision is not None]
         ),
         "abstention_accuracy": _mean([float(s.abstention_correct) for s in scores]),
+        "date_hit": _mean(
+            [float(hit) for row in rows if (hit := date_hit(row, by_id[row["id"]])) is not None]
+        ),
         "citations_valid": valid,
         "citations_proposed": valid + rejected,
+    }
+
+
+def trace_stats(rows: list[dict[str, Any]]) -> dict[str, float]:
+    """What the agent did: tool calls and model calls per question, and how often it ran out."""
+    n = len(rows)
+    return {
+        "questions": n,
+        "mean_tool_calls": sum(len(r["steps"]) for r in rows) / n,
+        "mean_model_calls": sum(r["model_calls"] for r in rows) / n,
+        "step_limit_rate": sum(r["abstention"] == "step_limit" for r in rows) / n,
     }
 
 
