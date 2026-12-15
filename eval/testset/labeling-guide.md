@@ -140,6 +140,18 @@ figure says.
    the other 40 to `test2.jsonl`. `test.jsonl` is not touched. The test split of the larger set
    is `test.jsonl` and `test2.jsonl` together.
 
+Result of the blind sample (`labeling/agreement-v2.md`, 16 questions): category 94 %, answerable
+and as-of date 100 %, identical sets of references 31 %, mean overlap 0.56. In 10 of the 12
+differences the blind pass named more references than the draft and mostly contained it. The
+maintainer decided each difference with the legal text (notes of the questions): references that
+carry a required point were added, the others were kept out. Two changes are worth knowing.
+`q064` was reworded without "we" and moved from `legal_advice` to `fact_lookup`, so the new
+questions have seven fact lookups and five legal advice questions. The draft of `q053` had been
+seen by the maintainer before the blind pass, so its agreement is not independent. It stays in
+the figures. It differs anyway, so it does not make them look better. The blind pass also split
+answer points more finely (50 against 27 required points). The draft granularity stays,
+following rule 3.
+
 Questions with an as-of date before 27 July 2026 are avoided. For those dates the retrieval index
 has no article chunks, only recitals (see `docs/plan.md`, phase 5), which would count a known
 limit as a retrieval miss.
