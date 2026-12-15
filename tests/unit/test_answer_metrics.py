@@ -119,8 +119,10 @@ def test_article_numbers_and_amounts_are_not_dates() -> None:
 def test_the_summary_has_the_date_hit_of_the_questions_that_name_dates() -> None:
     questions = [_dated(("From 2 August 2025.",)), _dated(("No date here.",))]
     questions = [replace(questions[0], id="q1"), replace(questions[1], id="q2")]
-    rows = [{**_answer("2 August 2025"), "id": "q1", "rejected": []},
-            {**_answer("x"), "id": "q2", "rejected": []}]  # fmt: skip
+    rows: list[dict[str, Any]] = [
+        {**_answer("2 August 2025"), "id": "q1", "rejected": []},
+        {**_answer("x"), "id": "q2", "rejected": []},
+    ]
     assert summarise(rows, questions)["date_hit"] == 1.0
 
 
