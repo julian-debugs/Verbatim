@@ -110,3 +110,10 @@ def test_restrict_keeps_only_the_questions_of_the_sample() -> None:
 def test_restrict_refuses_a_sample_with_unknown_ids() -> None:
     with pytest.raises(ValueError, match="q9"):
         restrict([_q("q1")], [_q("q9")])
+
+
+def test_render_markdown_names_the_files_it_was_made_from() -> None:
+    result = compare([_q("q1")], [_q("q1")])
+    text = render_markdown(result, ("a/first.jsonl", "a/second.jsonl"))
+    assert "a/first.jsonl" in text and "a/second.jsonl" in text
+    assert "pass1.jsonl" in render_markdown(result)  # the phase 2 default

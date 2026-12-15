@@ -131,7 +131,9 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         first, second = load_testset(args.pass1), load_testset(args.pass2)
         result = compare(restrict(first, second) if args.subset else first, second)
-        args.out.write_text(render_markdown(result), encoding="utf-8")
+        args.out.write_text(
+            render_markdown(result, (str(args.pass1), str(args.pass2))), encoding="utf-8"
+        )
         print(f"{args.out}: {len(result.differences)} differences to reconcile")
         return 0
     if args.command == "label":
