@@ -59,3 +59,8 @@ def test_the_judge_has_its_own_chain() -> None:
 def test_the_judge_never_uses_the_local_generator(env: dict[str, str]) -> None:
     with pytest.raises(ConfigError):
         load_judge_providers(env)
+
+
+def test_gemini_is_asked_to_think_little() -> None:
+    (provider,) = load_judge_providers(JUDGE_ENV)
+    assert provider.extra == {"reasoning_effort": "low"}

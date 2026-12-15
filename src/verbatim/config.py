@@ -18,6 +18,9 @@ ONLINE_URLS = {
     "mistral": "https://api.mistral.ai/v1",
     "openrouter": "https://openrouter.ai/api/v1",
 }
+# Gemini models think before they answer, and the thinking counts against the token limit. A
+# verdict of the judge is short, so a low effort leaves room for it.
+GEMINI_EXTRA: Mapping[str, Any] = {"reasoning_effort": "low"}
 OLLAMA_URL = "http://localhost:11434/v1"
 OLLAMA_MODEL = "qwen3.5:4b"
 # The local model thinks at length by default, and its presence penalty of 1.5 discourages
@@ -40,7 +43,8 @@ def _provider(name: str, env: Mapping[str, str]) -> Provider:
     key = env.get(f"{name.upper()}_API_KEY")
     if not model or not key:
         raise ConfigError(f"{name} needs VERBATIM_{name.upper()}_MODEL and {name.upper()}_API_KEY")
-    return Provider(name, ONLINE_URLS[name], model, api_key=key)
+    extra = GEMINI_EXTRA if name == "gemini" else {}
+    return Provider(name, ONLINE_URLS[name], model, api_key=key, extra=extra)
 
 
 def load_providers(env: Mapping[str, str]) -> list[Provider]:
