@@ -34,8 +34,11 @@ family tends to favour them, and the local generator is a Qwen model (ADR 0008).
 
 ## Calibration
 
-- 30 answers are drawn from the dev answers of the pipeline and the agent, spread over the
-  categories with a fixed seed. Only answers with statements to an answerable question qualify.
+- Up to 30 answers are drawn from the dev answers of the pipeline and the agent, spread over
+  the categories with a fixed seed. Only answers with statements to an answerable question
+  qualify, because abstentions and runs that hit the step limit need no judge. The 16 dev
+  questions give 19 such answers (11 of the pipeline, 8 of the agent), and all 19 are rated.
+  That makes 62 ratings of required points and 86 ratings of statements.
 - The maintainer rates the same items as the judge (every required point and every statement)
   without seeing a verdict (`make judge-label`).
 - `make judge-calibration` writes `docs/judge-calibration.md`: raw agreement, the number of

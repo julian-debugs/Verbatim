@@ -1,0 +1,6 @@
+{
+ "content": "{\n  \"tool\": \"search_law\",\n  \"query\": \"profiling definition\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"\"\n,\n  \"description\": \"check if AI Act defines profiling\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop"
+}

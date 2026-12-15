@@ -1,0 +1,6 @@
+{
+ "content": "{\n  \"tool\": \"classify_risk\",\n  \"query\": \"chatbot customer questions\",\n  \"act\": \"ai-act\",\n  \"ref\": \"\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop"
+}

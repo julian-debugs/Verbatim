@@ -1,0 +1,6 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"Art. 4(4) GDPR\",\n  \"act\": \"gdpr\"\n,\n  \"ref\": \"Art. 4(4)\"\n,\n  \"description\": \"definition of profiling\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop"
+}

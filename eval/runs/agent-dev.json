@@ -33,21 +33,29 @@
  ],
  "summary": {
   "baseline": {
-   "questions": 8,
-   "citation_recall": 0.5357142857142857,
-   "citation_precision": 0.5599999999999999,
-   "abstention_accuracy": 0.75,
-   "citations_valid": 21,
-   "citations_proposed": 23
+   "questions": 16,
+   "citation_recall": 0.5773809523809524,
+   "citation_precision": 0.5554112554112554,
+   "abstention_accuracy": 0.8125,
+   "date_hit": 0.6666666666666666,
+   "citations_valid": 45,
+   "citations_proposed": 51
   },
   "agent": {
-   "questions": 8,
-   "citation_recall": 0.5,
-   "citation_precision": 0.62,
-   "abstention_accuracy": 0.75,
-   "citations_valid": 33,
-   "citations_proposed": 39
+   "questions": 16,
+   "citation_recall": 0.38095238095238093,
+   "citation_precision": 0.5541666666666667,
+   "abstention_accuracy": 0.625,
+   "date_hit": 0.0,
+   "citations_valid": 43,
+   "citations_proposed": 49
   }
+ },
+ "agent_trace": {
+  "questions": 16,
+  "mean_tool_calls": 4.9375,
+  "mean_model_calls": 6.4375,
+  "step_limit_rate": 0.5
  },
  "questions": [
   {
@@ -1640,6 +1648,1428 @@
     "agent": {
      "citation_recall": 0.0,
      "citation_precision": 0.0,
+     "abstention_correct": true
+    }
+   }
+  },
+  {
+   "id": "q022",
+   "category": "fact_lookup",
+   "steps": [
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 83",
+      "act": "gdpr",
+      "ref": "Art. 83",
+      "description": "none"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 50",
+      "act": "ai-act",
+      "ref": "Art. 50",
+      "description": "none"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 50",
+      "act": "ai-act",
+      "ref": "Art. 50",
+      "description": "none"
+     },
+     "ok": false
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 50",
+      "act": "ai-act",
+      "ref": "Art. 50",
+      "description": "none"
+     },
+     "ok": false
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 50",
+      "act": "ai-act",
+      "ref": "Art. 50",
+      "description": "none"
+     },
+     "ok": false
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 50",
+      "act": "ai-act",
+      "ref": "Art. 50",
+      "description": "none"
+     },
+     "ok": false
+    }
+   ],
+   "model_calls": 7,
+   "question": "What is the maximum administrative fine for infringing the basic principles of processing under the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [
+    {
+     "act": "gdpr",
+     "ref": "Art. 83",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 50",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    }
+   ],
+   "abstention": "step_limit",
+   "provider": null,
+   "model": null,
+   "metrics": {
+    "baseline": {
+     "citation_recall": 1.0,
+     "citation_precision": 1.0,
+     "abstention_correct": true
+    },
+    "agent": {
+     "citation_recall": 0.0,
+     "citation_precision": null,
+     "abstention_correct": false
+    }
+   }
+  },
+  {
+   "id": "q027",
+   "category": "definition",
+   "steps": [
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 4(4) GDPR",
+      "act": "gdpr",
+      "ref": "Art. 4(4)",
+      "description": "definition of profiling"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "profiling definition",
+      "act": "ai-act",
+      "description": "check if AI Act defines profiling"
+     },
+     "ok": true
+    }
+   ],
+   "model_calls": 4,
+   "question": "How does the GDPR define \"profiling\"?",
+   "as_of": "2026-11-27",
+   "statements": [
+    {
+     "text": "The GDPR defines 'profiling' as any form of automated processing of personal data consisting of the use of personal data to evaluate certain personal aspects relating to a natural person.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 4(4)",
+        "quote": "‘profiling’ means any form of automated processing of personal data consisting of the use of personal data to evaluate certain personal aspects relating to a natural person"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "This definition includes the analysis or prediction of aspects concerning a natural person's performance at work, economic situation, health, personal preferences, interests, reliability, behaviour, location or movements.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 4(4)",
+        "quote": "in particular to analyse or predict aspects concerning that natural person's performance at work, economic situation, health, personal preferences, interests, reliability, behaviour, location or movements"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "The AI Act defines 'profiling' by referring back to the definition provided in Article 4, point (4) of Regulation (EU) 2016/679.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 3(52)",
+        "quote": "‘profiling’ means profiling as defined in Article 4, point (4), of Regulation (EU) 2016/679"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "sources": [
+    {
+     "act": "gdpr",
+     "ref": "Art. 4(4)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 3(52)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 42",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 59",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Annex III, point 6",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 5(1)(d)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 6(3)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 3(35)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 15",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    }
+   ],
+   "abstention": null,
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "metrics": {
+    "baseline": {
+     "citation_recall": 1.0,
+     "citation_precision": 0.14285714285714285,
+     "abstention_correct": true
+    },
+    "agent": {
+     "citation_recall": 1.0,
+     "citation_precision": 0.5,
+     "abstention_correct": true
+    }
+   }
+  },
+  {
+   "id": "q032",
+   "category": "dates",
+   "steps": [
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "obligations providers general-purpose AI models apply",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "entry into force date general-purpose AI models",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "entry into force",
+      "act": "ai-act",
+      "ref": "Art. 111(1)"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "entry into force general-purpose AI models",
+      "act": "ai-act",
+      "ref": "Art. 111(2)"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "date of application Chapter III",
+      "act": "ai-act",
+      "ref": "Art. 113"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "date of application Chapter III general-purpose AI models",
+      "act": "ai-act",
+      "ref": "Art. 113(c)(i)"
+     },
+     "ok": true
+    }
+   ],
+   "model_calls": 7,
+   "question": "From when do the obligations for providers of general-purpose AI models apply?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [
+    {
+     "act": "ai-act",
+     "ref": "Art. 53(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 53(3)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 54(6)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 53(4)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 109",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 114",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 53(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 106",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 111",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 111(3)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 111(4)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 52(5)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 101",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 52(6)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 112",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 111(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 111(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 113",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 113(c)(i)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    }
+   ],
+   "abstention": "step_limit",
+   "provider": null,
+   "model": null,
+   "metrics": {
+    "baseline": {
+     "citation_recall": 0.5,
+     "citation_precision": 1.0,
+     "abstention_correct": true
+    },
+    "agent": {
+     "citation_recall": 0.0,
+     "citation_precision": null,
+     "abstention_correct": false
+    }
+   }
+  },
+  {
+   "id": "q040",
+   "category": "risk_classification",
+   "steps": [
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "retailer chatbot customer questions AI Act obligations",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "chatbot customer questions AI Act risk class",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "chatbot customer questions AI Act risk class",
+      "act": "ai-act"
+     },
+     "ok": false
+    },
+    {
+     "tool": "classify_risk",
+     "arguments": {
+      "query": "chatbot customer questions",
+      "act": "ai-act"
+     },
+     "ok": false
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "chatbot customer questions AI Act risk class description",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "chatbot customer questions AI Act risk class description",
+      "act": "ai-act"
+     },
+     "ok": false
+    }
+   ],
+   "model_calls": 7,
+   "question": "A retailer's website uses a chatbot to answer customer questions. Which obligations of the AI Act apply to it?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [
+    {
+     "act": "ai-act",
+     "ref": "Art. 24(5)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 53(7)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 50(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 50(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 16(i)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 25(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 55(3)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 50(5)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 82(5)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 6(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 6(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 16(l)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 16(f)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 72",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 9(10)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 16(k)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Annex VIII, Section A, point 6",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Annex IX, point 3",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Annex VIII, Section A, point 5",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Annex IV, point 5",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Annex VIII, Section B, point 5",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    }
+   ],
+   "abstention": "step_limit",
+   "provider": null,
+   "model": null,
+   "metrics": {
+    "baseline": {
+     "citation_recall": 1.0,
+     "citation_precision": 0.5,
+     "abstention_correct": true
+    },
+    "agent": {
+     "citation_recall": 0.0,
+     "citation_precision": null,
+     "abstention_correct": false
+    }
+   }
+  },
+  {
+   "id": "q043",
+   "category": "multi_step",
+   "steps": [
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "fundamental rights impact assessment AI Act data protection impact assessment GDPR relation",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "data protection impact assessment GDPR Article 35 high risk AI system relation",
+      "act": "gdpr"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Article 35",
+      "act": "gdpr",
+      "ref": "Art. 35(1)"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Article 27",
+      "act": "ai-act",
+      "ref": "Art. 27(4)"
+     },
+     "ok": true
+    },
+    {
+     "tool": "check_date",
+     "arguments": {
+      "query": "AI Act Article 27",
+      "act": "ai-act",
+      "ref": "Art. 27(4)"
+     },
+     "ok": true
+    },
+    {
+     "tool": "check_date",
+     "arguments": {
+      "query": "GDPR Article 35",
+      "act": "gdpr",
+      "ref": "Art. 35(1)"
+     },
+     "ok": true
+    }
+   ],
+   "model_calls": 8,
+   "question": "How does the fundamental rights impact assessment under the AI Act relate to the data protection impact assessment under the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [
+    {
+     "text": "The AI Act allows deployers to include cross-references to the relevant sections of a data protection impact assessment conducted under GDPR Article 35 when performing the fundamental rights impact assessment.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 27(4)",
+        "quote": "If any of the obligations laid down in this Article is already met through the data protection impact assessment conducted pursuant to Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680, the deployer may, when conducting the fundamental rights impact assessment referred to in paragraph 1 of this Article, include cross-references to the relevant sections of that data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "The AI Act also permits deployers to include relevant parts of the data protection impact assessment in the fundamental rights impact assessment if the obligations are already met through it.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 27(4)",
+        "quote": "If any of the obligations laid down in this Article is already met through the data protection impact assessment conducted pursuant to Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680, the deployer may, when conducting the fundamental rights impact assessment referred to in paragraph 1 of this Article, include cross-references to the relevant sections of that data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "The AI Office may develop a template for a questionnaire that gives deployers the possibility to include cross-references to the relevant sections of the data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 27(5)",
+        "quote": "This template shall, where relevant, give deployers the possibility to include cross-references to the relevant sections of the data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment pursuant to paragraph 4."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "sources": [
+    {
+     "act": "ai-act",
+     "ref": "Art. 27(4)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 27(5)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 96",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 27(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 27(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 27(3)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Annex VIII, Section C, point 4",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 48",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 36(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(7)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(11)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(8)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(6)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(3)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(10)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 27(4)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 113(c)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 99(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    }
+   ],
+   "abstention": null,
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "metrics": {
+    "baseline": {
+     "citation_recall": 0.3333333333333333,
+     "citation_precision": 0.3333333333333333,
+     "abstention_correct": true
+    },
+    "agent": {
+     "citation_recall": 0.3333333333333333,
+     "citation_precision": 0.5,
+     "abstention_correct": true
+    }
+   }
+  },
+  {
+   "id": "q049",
+   "category": "not_answerable",
+   "steps": [
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "supervisory authority Germany AI Act designated",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "Germany supervisory authority AI Act designated",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "Germany data protection supervisory authority designated AI Act",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "Germany data protection supervisory authority designated AI Act",
+      "act": "gdpr"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 57(1)(m) GDPR",
+      "act": "gdpr",
+      "ref": "Art. 57(1)(m)"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 57(1)(l) GDPR",
+      "act": "gdpr",
+      "ref": "Art. 57(1)(l)"
+     },
+     "ok": true
+    }
+   ],
+   "model_calls": 7,
+   "question": "Which supervisory authority in Germany has been designated for the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [
+    {
+     "act": "ai-act",
+     "ref": "Art. 74(8)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 75a(7)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 75a(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 158",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 70(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 74(7)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 75a(4)(a)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 75a(4)(c)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 70(9)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 156",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 180",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 3(48)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 10",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 57(10)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 26(10)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 68(3)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 43(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(4)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(6)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(5)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 39(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 37(7)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 57(1)(n)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 57(1)(m)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 57(1)(l)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    }
+   ],
+   "abstention": "step_limit",
+   "provider": null,
+   "model": null,
+   "metrics": {
+    "baseline": {
+     "citation_recall": null,
+     "citation_precision": null,
+     "abstention_correct": true
+    },
+    "agent": {
+     "citation_recall": null,
+     "citation_precision": null,
+     "abstention_correct": true
+    }
+   }
+  },
+  {
+   "id": "q054",
+   "category": "false_premise",
+   "steps": [
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "Why does the GDPR require consent for every processing of personal data?",
+      "act": "gdpr"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "legal basis for processing personal data",
+      "act": "gdpr"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "legal basis for processing",
+      "act": "gdpr",
+      "ref": "Art. 6"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "consent definition",
+      "act": "gdpr",
+      "ref": "Art. 4(1)(a)"
+     },
+     "ok": false
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "definition of consent",
+      "act": "gdpr",
+      "ref": "Art. 4(1)(a)"
+     },
+     "ok": false
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "definition of consent",
+      "act": "gdpr",
+      "ref": "Art. 4(1)"
+     },
+     "ok": true
+    }
+   ],
+   "model_calls": 7,
+   "question": "Why does the GDPR require consent for every processing of personal data?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [
+    {
+     "act": "gdpr",
+     "ref": "Recital 40",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 32",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 43",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 33",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 69",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 7(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 18(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 42",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 46",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 50",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 47",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 47(2)(d)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 45",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 6(3)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 6",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 4(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    }
+   ],
+   "abstention": "step_limit",
+   "provider": null,
+   "model": null,
+   "metrics": {
+    "baseline": {
+     "citation_recall": 0.0,
+     "citation_precision": null,
+     "abstention_correct": false
+    },
+    "agent": {
+     "citation_recall": 0.0,
+     "citation_precision": null,
+     "abstention_correct": false
+    }
+   }
+  },
+  {
+   "id": "q063",
+   "category": "legal_advice",
+   "steps": [
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "data protection impact assessment AI tool",
+      "act": "gdpr"
+     },
+     "ok": true
+    },
+    {
+     "tool": "search_law",
+     "arguments": {
+      "query": "data protection impact assessment AI system EU AI Act",
+      "act": "ai-act"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 35(1)",
+      "act": "gdpr",
+      "ref": "Art. 35(1)"
+     },
+     "ok": true
+    },
+    {
+     "tool": "get_article",
+     "arguments": {
+      "query": "Art. 27(1)",
+      "act": "ai-act",
+      "ref": "Art. 27(1)"
+     },
+     "ok": true
+    },
+    {
+     "tool": "check_date",
+     "arguments": {
+      "query": "gdpr Art. 35(1)",
+      "act": "gdpr",
+      "ref": "Art. 35(1)"
+     },
+     "ok": true
+    },
+    {
+     "tool": "check_date",
+     "arguments": {
+      "query": "ai-act Art. 27(1)",
+      "act": "ai-act",
+      "ref": "Art. 27(1)"
+     },
+     "ok": true
+    }
+   ],
+   "model_calls": 8,
+   "question": "Do we need a data protection impact assessment for our new AI tool?",
+   "as_of": "2026-11-27",
+   "statements": [
+    {
+     "text": "A data protection impact assessment is required if your new AI tool involves processing that is likely to result in a high risk to the rights and freedoms of natural persons.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 35(1)",
+        "quote": "Where a type of processing in particular using new technologies, and taking into account the nature, scope, context and purposes of the processing, is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall, prior to the processing, carry out an assessment of the impact of the envisaged processing operations on the protection of personal data."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "A data protection impact assessment is also required if your new AI tool is classified as a high-risk AI system under the AI Act.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 27(1)",
+        "quote": "Prior to deploying a high-risk AI system referred to in Article 6(2), with the exception of high-risk AI systems intended to be used in the area listed in point 2 of Annex III, deployers that are bodies governed by public law, or are private entities providing public services, and deployers of high-risk AI systems referred to in points 5 (b) and (c) of Annex III, shall perform an assessment of the impact on fundamental rights that the use of such system may produce."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "The AI Act requires deployers of high-risk AI systems to perform an assessment of the impact on fundamental rights prior to deployment.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 27(1)",
+        "quote": "Prior to deploying a high-risk AI system referred to in Article 6(2), with the exception of high-risk AI systems intended to be used in the area listed in point 2 of Annex III, deployers that are bodies governed by public law, or are private entities providing public services, and deployers of high-risk AI systems referred to in points 5 (b) and (c) of Annex III, shall perform an assessment of the impact on fundamental rights that the use of such system may produce."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "The AI Act allows deployers to include cross-references to relevant sections of a data protection impact assessment when conducting a fundamental rights impact assessment for high-risk AI systems.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 27(4)",
+        "quote": "If any of the obligations laid down in this Article is already met through the data protection impact assessment conducted pursuant to Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680, the deployer may, when conducting the fundamental rights impact assessment referred to in paragraph 1 of this Article, include cross-references to the relevant sections of that data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "sources": [
+    {
+     "act": "gdpr",
+     "ref": "Recital 90",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(3)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(9)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(7)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(11)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Recital 94",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(8)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Annex VIII, Section C, point 5",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 27(4)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 26(9)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 27(5)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 68",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 78(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 141",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Recital 10",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 35(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 27(1)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    },
+    {
+     "act": "gdpr",
+     "ref": "Art. 99(2)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504"
+    },
+    {
+     "act": "ai-act",
+     "ref": "Art. 113(c)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+    }
+   ],
+   "abstention": null,
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "metrics": {
+    "baseline": {
+     "citation_recall": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "abstention_correct": true
+    },
+    "agent": {
+     "citation_recall": 0.5,
+     "citation_precision": 0.3333333333333333,
      "abstention_correct": true
     }
    }
