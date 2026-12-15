@@ -120,9 +120,9 @@ reference belongs to the AI Act, write `gdpr Art. 9` for the GDPR.
 
 ## Expansion in phase 6
 
-The 48 new questions were labelled differently from version 0, to keep the effort of the
-maintainer small. This is a deviation from the workflow below and limits what the agreement
-figure says.
+The 48 new questions were labelled with a different workflow than version 0: drafted labels
+that the maintainer reviews, and a blind second pass on a sample. This deviates from the
+workflow below and limits what the agreement figure says.
 
 1. The candidates are in `labeling/candidates2.md` and the unused ones of `candidates.md`. A
    language model picked 48 of them, six per category.
