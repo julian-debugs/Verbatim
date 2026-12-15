@@ -27,6 +27,10 @@ VERDICT_SCHEMA = {
     "required": ["points", "statements"],
 }
 
+# Revisions of the prompt after the first comparison with the human ratings. Raise it by hand
+# whenever the prompt changes after that comparison, so the report can state it.
+PROMPT_REVISIONS = 0
+
 SYSTEM = """You rate an answer about EU law (AI Act, GDPR). You do two separate checks.
 
 1. Required points. For each numbered required point, decide whether the answer states it. \

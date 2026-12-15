@@ -1,5 +1,5 @@
 .PHONY: install lint format typecheck unit test fetch corpus \
-	check-testset lookup label pass2-template agreement split extend sample-template sample-agreement eval-retrieval ask answers ask-agent agent-eval
+	check-testset lookup label pass2-template agreement split extend sample-template sample-agreement eval-retrieval ask answers ask-agent agent-eval judge judge-label judge-calibration
 
 install: ## Create .venv from uv.lock and install git hooks
 	uv sync --locked
@@ -75,3 +75,13 @@ ask-agent: ## Answer one question with the agent: make ask-agent Q='When do the 
 
 agent-eval: ## Run the agent on the dev questions and compare it with the plain pipeline
 	uv run python -m verbatim.agent.cli run
+
+# --- Judge (needs VERBATIM_PROVIDERS_JUDGE, VERBATIM_<NAME>_MODEL and <NAME>_API_KEY, see ADR 0011) ---
+judge: ## Rate the stored dev answers with the judge, write eval/runs/judge-dev.json
+	uv run python -m verbatim.judge.cli run
+
+judge-label: ## Rate the calibration sample by hand (the judge's verdicts are not shown)
+	uv run python -m verbatim.judge.cli label
+
+judge-calibration: ## Compare your ratings with the judge, write docs/judge-calibration.md
+	uv run python -m verbatim.judge.cli calibrate
