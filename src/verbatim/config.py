@@ -3,6 +3,7 @@
 VERBATIM_PROVIDERS       comma separated chain, tried in order (default "ollama")
 VERBATIM_<NAME>_MODEL    model of a provider, required for the online providers
 <NAME>_API_KEY           key of an online provider
+VERBATIM_PROVIDERS_JUDGE chain of the judge, no default and never the local generator
 VERBATIM_OLLAMA_URL      base URL of a local Ollama server
 """
 
@@ -46,4 +47,19 @@ def load_providers(env: Mapping[str, str]) -> list[Provider]:
     names = [n.strip() for n in env.get("VERBATIM_PROVIDERS", "ollama").split(",") if n.strip()]
     if not names:
         raise ConfigError("VERBATIM_PROVIDERS names no provider")
+    return [_provider(name, env) for name in names]
+
+
+def load_judge_providers(env: Mapping[str, str]) -> list[Provider]:
+    """The chain of the judge. It has no default, and the local generator is not allowed.
+
+    A judge from the family of the generator would grade its own answers, and a silent fallback
+    to the local model would hide that. When the online provider is limited, the run fails and
+    is repeated later.
+    """
+    names = [n.strip() for n in env.get("VERBATIM_PROVIDERS_JUDGE", "").split(",") if n.strip()]
+    if not names:
+        raise ConfigError("VERBATIM_PROVIDERS_JUDGE names no provider")
+    if "ollama" in names:
+        raise ConfigError("the judge must not be the local generator, remove ollama")
     return [_provider(name, env) for name in names]
