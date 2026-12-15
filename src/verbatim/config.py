@@ -43,7 +43,7 @@ def _provider(name: str, env: Mapping[str, str]) -> Provider:
     key = env.get(f"{name.upper()}_API_KEY")
     if not model or not key:
         raise ConfigError(f"{name} needs VERBATIM_{name.upper()}_MODEL and {name.upper()}_API_KEY")
-    extra = GEMINI_EXTRA if name == "gemini" else {}
+    extra: Mapping[str, Any] = GEMINI_EXTRA if name == "gemini" else {}
     return Provider(name, ONLINE_URLS[name], model, api_key=key, extra=extra)
 
 
