@@ -29,7 +29,7 @@ from verbatim.judge.calibration import (
 )
 from verbatim.judge.judge import JudgeError
 from verbatim.judge.prompt import PROMPT_REVISIONS
-from verbatim.judge.run import judge_runs, verdicts_of
+from verbatim.judge.run import RetryingModel, judge_runs, verdicts_of
 from verbatim.llm.cache import DiskCache
 from verbatim.llm.client import ProviderError
 from verbatim.llm.fallback import FallbackChain
@@ -68,8 +68,8 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "run":
         try:
-            model = FallbackChain(load_judge_providers(os.environ), cache=DiskCache(CACHE))
-            rated = judge_runs(model, runs, questions)
+            chain = FallbackChain(load_judge_providers(os.environ), cache=DiskCache(CACHE))
+            rated = judge_runs(RetryingModel(chain), runs, questions)
         except (ConfigError, JudgeError, ProviderError) as error:
             print(error, file=sys.stderr)
             return 1

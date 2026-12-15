@@ -14,8 +14,14 @@ family tends to favour them, and the local generator is a Qwen model (ADR 0008).
 ## Decision
 
 - The judge is an online model of another family than the generator. The first one is
-  `gemini-3.6-flash` through the OpenAI compatible endpoint of Google, which the client of
-  ADR 0008 already speaks. No new dependency.
+  `gemini-3.5-flash-lite` through the OpenAI compatible endpoint of Google, which the client of
+  ADR 0008 already speaks. No new dependency. The free tier of `gemini-3.6-flash` allows 20
+  requests a day, which a full evaluation exceeds. `gemini-3.5-flash-lite` allows 500 a day and
+  15 a minute. The limits are those shown in AI Studio in December 2026 and can change.
+- Gemini is asked to think little (`reasoning_effort` low), because its thinking counts against
+  the token limit and a verdict is short. A provider that is limited or busy is asked again
+  after a pause, a fixed number of times. Then the run fails and is repeated, and verdicts that
+  arrived are in the cache.
 - The judge has its own provider chain, `VERBATIM_PROVIDERS_JUDGE`. It has no default, and it
   refuses `ollama`. When the provider is limited, the run fails and is repeated later. It never
   falls back to the generator.

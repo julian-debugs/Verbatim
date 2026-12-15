@@ -1,0 +1,509 @@
+{
+ "prompt_revisions": 0,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "rows": [
+  {
+   "run": "agent",
+   "id": "q001",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.6363636363636364,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q003",
+   "category": "definition",
+   "points": [
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q006",
+   "category": "dates",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q008",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q009",
+   "category": "multi_step",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.9285714285714286
+  },
+  {
+   "run": "agent",
+   "id": "q014",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q016",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q022",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q027",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q032",
+   "category": "dates",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q040",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q043",
+   "category": "multi_step",
+   "points": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q054",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q063",
+   "category": "legal_advice",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q001",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q003",
+   "category": "definition",
+   "points": [
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q006",
+   "category": "dates",
+   "points": [
+    true,
+    false
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q008",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q009",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q014",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q016",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q022",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q027",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q032",
+   "category": "dates",
+   "points": [
+    false,
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q040",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q043",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q054",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q063",
+   "category": "legal_advice",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 1.0
+  }
+ ],
+ "summary": {
+  "agent": {
+   "nugget_recall": {
+    "n": 14,
+    "mean": 0.354978354978355,
+    "interval": [
+     0.1406926406926407,
+     0.5952380952380952
+    ]
+   },
+   "faithfulness": {
+    "n": 8,
+    "mean": 0.9910714285714286,
+    "interval": [
+     0.9732142857142857,
+     1.0
+    ]
+   }
+  },
+  "pipeline": {
+   "nugget_recall": {
+    "n": 14,
+    "mean": 0.5476190476190477,
+    "interval": [
+     0.32142857142857145,
+     0.7738095238095238
+    ]
+   },
+   "faithfulness": {
+    "n": 11,
+    "mean": 1.0,
+    "interval": [
+     1.0,
+     1.0
+    ]
+   }
+  }
+ }
+}
