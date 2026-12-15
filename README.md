@@ -79,6 +79,7 @@ Architecture decision records live in [docs/adr](docs/adr):
 - [0008 Language model access](docs/adr/0008-llm-access.md)
 - [0009 Chunk size](docs/adr/0009-chunk-size.md)
 - [0010 Agent as a state machine](docs/adr/0010-agent-state-machine.md)
+- [0011 Judge for answer quality](docs/adr/0011-judge.md)
 
 ## Licence and data sources
 
