@@ -16,7 +16,7 @@ changed after.
 
 | Variant | Setup | Measured |
 | --- | --- | --- |
-| V0 | The model answers from memory, with the same JSON format and the same validator | Answers |
+| V0 | The model answers from memory, with the same JSON format. Scored unchecked, the validator only judges its quotes | Answers |
 | V1 to V4 | BM25, dense, hybrid, hybrid with reranker | Search only |
 | V5 | V4 on chunks of fixed length | Search only |
 | V6 | The pipeline, shown with and without the citation check | Answers |
@@ -29,6 +29,8 @@ changed after.
   ten results of both variants hold about as much text. A first version used the median, which
   is shorter; it was changed after a look at the dev numbers. A window covers a gold reference
   if it holds text of it.
+- V0 is scored on everything the model claimed. With the check applied, an answer without a
+  verified quote would count as refused and there would be nothing to compare.
 - "V6 without the citation check" is computed from the same model output as V6: every claim with
   every citation, also those the validator rejects. It needs no further call.
 - Each agent repetition has its own cache, otherwise it would replay the first one. The plain
@@ -65,10 +67,10 @@ maintainer. Every finding names the questions it rests on.
 
 | Option | Pros | Cons |
 | --- | --- | --- |
-| Answers for V1 to V5 too | Shows how search quality carries over to answers | Model noise on top of the search, many more judge calls |
+| Answers for V1 to V5 too | Shows how search quality carries over to answers | Model noise on top of the search, so the comparison no longer isolates the search |
 | Fixed windows within one article | Keeps titles as context | Still uses the legal structure, which is what V5 is meant to remove |
 | Test questions used during development | More data for tuning | No untouched questions left, results too good |
-| Error analysis by hand only | No model in the conclusions | Does not scale with the number of cases |
+| Error analysis without a model | No model in the conclusions | Rules say where an answer fails, not why |
 
 ## Consequences
 

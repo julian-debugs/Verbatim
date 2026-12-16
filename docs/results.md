@@ -13,6 +13,10 @@ Nugget recall comes from a model judge. On the dev answers it agrees with hand r
 Statements supported is an upper bound: the judge misses most unsupported statements,
 so this column is not used to compare variants.
 
+V0 is scored on everything the model claimed, because with the check applied an answer
+without a verified quote would count as refused. Quotes in the text is what the
+validator says about the proposed quotes.
+
 ## Dev split
 
 16 questions, 14 of them answerable.
@@ -39,14 +43,14 @@ so this column is not used to compare variants.
 
 | Variant | Quotes in the text | Citation recall | Citation precision | Abstention right | Date hit | Nugget recall | Statements supported (upper bound) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| V0 model without search | 0.00 [0.00, 0.00] n=12 | 0.39 [0.18, 0.61] n=14 | 0.46 [0.24, 0.68] n=11 | 0.75 [0.50, 0.94] n=16 | 0.00 [0.00, 0.00] n=3 | - | - |
+| V0 model without search, unchecked | 0.00 [0.00, 0.00] n=12 | 0.39 [0.18, 0.61] n=14 | 0.46 [0.24, 0.68] n=11 | 0.75 [0.50, 0.94] n=16 | 0.00 [0.00, 0.00] n=3 | - | - |
 | V6 without the citation check | 0.92 [0.81, 1.00] n=11 | 0.61 [0.40, 0.81] n=14 | 0.54 [0.39, 0.71] n=11 | 0.81 [0.62, 1.00] n=16 | 0.67 [0.00, 1.00] n=3 | - | - |
 | V6 RAG with citation check | - | 0.58 [0.36, 0.79] n=14 | 0.56 [0.40, 0.72] n=11 | 0.81 [0.62, 1.00] n=16 | 0.67 [0.00, 1.00] n=3 | 0.54 [0.34, 0.74] n=14 | 0.98 [0.95, 1.00] n=11 |
 | V7 agent | 0.89 [0.76, 0.98] n=8 | 0.38 [0.17, 0.62] n=14 | 0.55 [0.35, 0.76] n=8 | 0.62 [0.38, 0.88] n=16 | 0.00 [0.00, 0.00] n=3 | 0.33 [0.14, 0.53] n=14 | 0.97 [0.91, 1.00] n=8 |
 
 | Paired difference | Citation recall | Citation precision | Abstention right | Date hit | Nugget recall |
 | --- | --- | --- | --- | --- | --- |
-| V6 RAG with citation check minus V0 model without search | +0.19 [-0.04, +0.46] n=14 | +0.08 [-0.21, +0.37] n=10 | +0.06 [-0.12, +0.25] n=16 | +0.67 [+0.00, +1.00] n=3 | - |
+| V6 RAG with citation check minus V0 model without search, unchecked | +0.19 [-0.04, +0.46] n=14 | +0.08 [-0.21, +0.37] n=10 | +0.06 [-0.12, +0.25] n=16 | +0.67 [+0.00, +1.00] n=3 | - |
 | V6 RAG with citation check minus V6 without the citation check | -0.04 [-0.11, +0.00] n=14 | +0.01 [+0.00, +0.03] n=11 | +0.00 [+0.00, +0.00] n=16 | +0.00 [+0.00, +0.00] n=3 | - |
 | V7 agent minus V6 RAG with citation check | -0.20 [-0.46, +0.05] n=14 | +0.19 [+0.06, +0.33] n=7 * | -0.19 [-0.44, +0.06] n=16 | -0.67 [-1.00, +0.00] n=3 | -0.21 [-0.48, +0.04] n=14 |
 
@@ -56,6 +60,6 @@ Time of the model calls on the machine that ran them, without the search.
 
 | Variant | Model calls | p50 s | p95 s | Input tokens | Output tokens | Questions measured |
 | --- | --- | --- | --- | --- | --- | --- |
-| V0 model without search | 1.0 | 12.3 | 31.9 | 246 | 239 | 16 of 16 |
+| V0 model without search, unchecked | 1.0 | 12.3 | 31.9 | 246 | 239 | 16 of 16 |
 
 Agent: 4.9 tool calls per question, 50% of the questions end at the step limit.

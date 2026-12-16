@@ -32,7 +32,9 @@ def tags(
     shown = [(s["act"], s["ref"]) for s in row["sources"]]
     if searched and not any(covers(s, g) for s in shown for g in question.gold_refs):
         found.add("retrieval miss")
-    if row["rejected"]:
+    # The draft keeps failed quotes also in the unchecked view, where nothing counts as removed.
+    proposed = row.get("draft") or row["statements"]
+    if any(c["problem"] for s in proposed for c in s["citations"]):
         found.add("invented quote")
     if abstained:
         found.add("unnecessary abstention")

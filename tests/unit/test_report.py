@@ -4,6 +4,7 @@ from typing import Any
 import pytest
 
 from verbatim.evaluation import report
+from verbatim.evaluation.answer_metrics import unchecked
 from verbatim.evaluation.errors import tags
 from verbatim.evaluation.testset import GoldRef, Question
 
@@ -33,10 +34,12 @@ def _row(
         {"citation": {"act": "ai-act", "ref": r, "quote": "q"}, "problem": None} for r in refs
     ]
     statements = [] if abstention else [{"text": text, "citations": citations}]
+    failed = [{"citation": {"act": "ai-act", "ref": "Art. 1", "quote": "x"}, "problem": "no"}]
+    draft = [*statements, *([{"text": "other", "citations": failed}] if rejected else [])]
     return {
         "id": "q1",
         "statements": statements,
-        "draft": statements,
+        "draft": draft,
         "rejected": [{}] * rejected,
         "sources": [{"act": "ai-act", "ref": r} for r in sources],
         "abstention": abstention,
@@ -67,6 +70,12 @@ def test_the_other_tags() -> None:
     abstained = _row(sources=("Art. 113",), abstention="model_abstained")
     assert tags(abstained, QUESTION, None) == ["unnecessary abstention"]
     assert tags(_row(("Art. 5",)), UNANSWERABLE, None) == ["missed abstention"]
+
+
+def test_failed_quotes_are_tagged_also_where_nothing_was_removed() -> None:
+    row = unchecked(_row(("Art. 113",), rejected=1))
+    assert row["rejected"] == []
+    assert tags(row, QUESTION, None, searched=False) == ["invented quote"]
 
 
 def test_the_search_is_not_blamed_without_a_search() -> None:

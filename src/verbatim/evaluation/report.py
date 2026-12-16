@@ -46,7 +46,7 @@ ANSWER_COLUMNS = [
     ("Statements supported (upper bound)", "faithfulness"),
 ]
 COMPARED = ["citation_recall", "citation_precision", "abstention", "date_hit", "nugget_recall"]
-V0 = "V0 model without search"
+V0 = "V0 model without search, unchecked"
 V6_RAW = "V6 without the citation check"
 V6 = "V6 RAG with citation check"
 V7 = "V7 agent"
@@ -328,6 +328,10 @@ def render(splits: Sequence[str]) -> str:
         _judge_agreement(),
         "Statements supported is an upper bound: the judge misses most unsupported statements,",
         "so this column is not used to compare variants.",
+        "",
+        "V0 is scored on everything the model claimed, because with the check applied an answer",
+        "without a verified quote would count as refused. Quotes in the text is what the",
+        "validator says about the proposed quotes.",
         "",
     ]
     for split in splits:
