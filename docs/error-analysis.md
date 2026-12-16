@@ -1,7 +1,7 @@
 # Error analysis
 
-Drafted by a language model from the run files and [error-cases.md](error-cases.md). The check
-by the maintainer is pending.
+Drafted by a language model from the run files and [error-cases.md](error-cases.md), checked by
+the maintainer.
 
 This covers the test split (48 questions, 42 of them answerable), the pipeline (V6) and the
 agent (V7). The numbers are in [results.md](results.md). "Holds in" says which runs show a
