@@ -66,7 +66,7 @@
     "mrr@10": 1.0,
     "ndcg@10": 1.0
    },
-   "ms": 6.6,
+   "ms": 6.8,
    "ranking": [
     "ai-act Art. 3(1)",
     "ai-act Art. 3(18)",
@@ -90,7 +90,7 @@
     "mrr@10": 0.3333333333333333,
     "ndcg@10": 0.5
    },
-   "ms": 8.2,
+   "ms": 7.9,
    "ranking": [
     "ai-act Art. 5(8)",
     "ai-act Recital 179",
@@ -114,7 +114,7 @@
     "mrr@10": 0.3333333333333333,
     "ndcg@10": 0.5
    },
-   "ms": 10.2,
+   "ms": 9.3,
    "ranking": [
     "ai-act Art. 6(3)",
     "ai-act Recital 53",
@@ -138,7 +138,7 @@
     "mrr@10": 1.0,
     "ndcg@10": 0.6525874238732423
    },
-   "ms": 11.5,
+   "ms": 9.8,
    "ranking": [
     "ai-act Art. 4a(1)",
     "ai-act Art. 4a(2)",
@@ -162,7 +162,7 @@
     "mrr@10": 0.0,
     "ndcg@10": 0.0
    },
-   "ms": 7.6,
+   "ms": 6.7,
    "ranking": [
     "gdpr Art. 94(1)",
     "gdpr Recital 171",
@@ -186,7 +186,7 @@
     "mrr@10": 0.0,
     "ndcg@10": 0.0
    },
-   "ms": 6.8,
+   "ms": 6.2,
    "ranking": [
     "ai-act Recital 111",
     "ai-act Recital 109",
@@ -198,6 +198,174 @@
     "ai-act Art. 91(2)",
     "ai-act Recital 104",
     "ai-act Art. 111(4)"
+   ]
+  },
+  {
+   "id": "q022",
+   "category": "fact_lookup",
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "ms": 7.8,
+   "ranking": [
+    "gdpr Art. 83(5)",
+    "gdpr Art. 83(3)",
+    "gdpr Art. 83(2)",
+    "gdpr Recital 148",
+    "gdpr Recital 150",
+    "gdpr Recital 108",
+    "ai-act Art. 100(1)",
+    "gdpr Art. 83(9)",
+    "gdpr Art. 6(1)",
+    "gdpr Art. 83(8)"
+   ]
+  },
+  {
+   "id": "q027",
+   "category": "definition",
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.25,
+    "ndcg@10": 0.43067655807339306
+   },
+   "ms": 6.5,
+   "ranking": [
+    "gdpr Art. 22(1)",
+    "gdpr Recital 72",
+    "ai-act Art. 3(52)",
+    "gdpr Art. 4(4)",
+    "gdpr Recital 60",
+    "gdpr Art. 22(4)",
+    "gdpr Recital 70",
+    "gdpr Art. 22(3)",
+    "gdpr Art. 21(2)",
+    "gdpr Art. 22(2)"
+   ]
+  },
+  {
+   "id": "q032",
+   "category": "dates",
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "ms": 7.3,
+   "ranking": [
+    "ai-act Art. 53(2)",
+    "ai-act Art. 53(4)",
+    "ai-act Recital 97",
+    "ai-act Art. 53(3)",
+    "ai-act Art. 54(6)",
+    "ai-act Art. 55(2)",
+    "ai-act Art. 53(7)",
+    "ai-act Art. 54(2)",
+    "ai-act Recital 164",
+    "ai-act Art. 53(6)"
+   ]
+  },
+  {
+   "id": "q040",
+   "category": "risk_classification",
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "ms": 10.5,
+   "ranking": [
+    "ai-act Recital 119",
+    "ai-act Art. 50(3)",
+    "ai-act Recital 83",
+    "gdpr Recital 32",
+    "ai-act Recital 136",
+    "gdpr Art. 88(1)",
+    "ai-act Art. 86(2)",
+    "gdpr Recital 23",
+    "ai-act Recital 120",
+    "ai-act Recital 84"
+   ]
+  },
+  {
+   "id": "q043",
+   "category": "multi_step",
+   "metrics": {
+    "recall@1": 0.3333333333333333,
+    "recall@5": 0.3333333333333333,
+    "recall@10": 0.6666666666666666,
+    "mrr@10": 1.0,
+    "ndcg@10": 0.617319681505689
+   },
+   "ms": 11.0,
+   "ranking": [
+    "ai-act Art. 27(4)",
+    "ai-act Art. 27(5)",
+    "ai-act Recital 96",
+    "ai-act Art. 27(2)",
+    "ai-act Recital 10",
+    "gdpr Art. 35(8)",
+    "ai-act Annex VIII, Section C, point 4",
+    "gdpr Art. 35(1)",
+    "gdpr Art. 35(7)",
+    "ai-act Recital 48"
+   ]
+  },
+  {
+   "id": "q054",
+   "category": "false_premise",
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.14285714285714285,
+    "ndcg@10": 0.3333333333333333
+   },
+   "ms": 8.4,
+   "ranking": [
+    "gdpr Recital 43",
+    "gdpr Recital 32",
+    "gdpr Art. 7(1)",
+    "gdpr Recital 42",
+    "gdpr Recital 33",
+    "gdpr Art. 9(2)(c)",
+    "gdpr Art. 6(1)",
+    "gdpr Art. 4(11)",
+    "gdpr Art. 11(1)",
+    "gdpr Art. 9(2)(a)"
+   ]
+  },
+  {
+   "id": "q063",
+   "category": "legal_advice",
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.25,
+    "ndcg@10": 0.5012658353418871
+   },
+   "ms": 6.8,
+   "ranking": [
+    "ai-act Art. 27(5)",
+    "ai-act Art. 27(4)",
+    "gdpr Art. 35(5)",
+    "gdpr Art. 35(3)",
+    "gdpr Art. 35(1)",
+    "gdpr Recital 90",
+    "gdpr Art. 35(11)",
+    "gdpr Recital 84",
+    "ai-act Annex VIII, Section C, point 5",
+    "gdpr Art. 35(2)"
    ]
   }
  ]

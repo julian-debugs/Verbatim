@@ -3,12 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from verbatim.evaluation.retrieval_eval import (
-    corpus_versions,
-    render_results,
-    run_variant,
-    write_run,
-)
+from verbatim.evaluation.retrieval_eval import corpus_versions, run_variant, write_run
 from verbatim.evaluation.stats import bootstrap_ci
 from verbatim.evaluation.testset import GoldRef, Question
 from verbatim.ingestion.models import Article, Block, Document
@@ -53,14 +48,6 @@ def test_run_scores_answerable_questions_and_skips_the_rest() -> None:
     assert run.ranking == ["ai-act Art. 2(1)"]
     assert run.metrics["recall@1"] == 1.0
     assert run.metrics["mrr@10"] == 1.0
-
-
-def test_report_lists_every_variant_and_question() -> None:
-    runs = run_variant(BM25, [question("q1", "providers", ("Art. 2(1)",))], [DOC])
-    text = render_results({"bm25": ("V1 BM25", runs)})
-    assert "| V1 BM25 |" in text
-    assert "| q1 | fact_lookup |" in text
-    assert "1.00 [1.00, 1.00]" in text
 
 
 def test_bootstrap_interval_is_reproducible_and_contains_the_mean() -> None:

@@ -155,6 +155,15 @@ def load_testset(path: Path) -> list[Question]:
     return questions
 
 
+TESTSET_DIR = Path("eval/testset")
+# The test split is only read for final results (ADR 0012).
+SPLITS = {"dev": ("dev.jsonl",), "test": ("test.jsonl", "test2.jsonl")}
+
+
+def load_split(split: str) -> list[Question]:
+    return [q for name in SPLITS[split] for q in load_testset(TESTSET_DIR / name)]
+
+
 def question_to_dict(question: Question) -> dict[str, Any]:
     data = asdict(question)
     return {field: data[field] for field in FIELDS}

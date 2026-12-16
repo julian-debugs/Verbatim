@@ -1,12 +1,12 @@
-"""Run the retrieval variants over the dev split and write the results.
+"""Run the retrieval variants over one split and write one run file per variant.
 
-    python -m verbatim.evaluation.retrieval_eval
+    python -m verbatim.evaluation.retrieval_eval [--split dev|test]
 
-Writes eval/runs/retrieval-<variant>.json and docs/results.md. Both are generated here and
-never edited by hand. Only the dev split is read. The test split stays closed until the final
-results.
+Writes eval/runs/retrieval-<variant>-<split>.json. `make report` turns the run files into
+docs/results.md. The test split is only read for final results (ADR 0012).
 """
 
+import argparse
 import json
 import sys
 import time
@@ -16,12 +16,17 @@ from functools import cache
 from pathlib import Path
 
 from verbatim.evaluation.retrieval_metrics import score_question
-from verbatim.evaluation.stats import bootstrap_ci
-from verbatim.evaluation.testset import Question, load_testset
+from verbatim.evaluation.testset import SPLITS, Question, load_split
 from verbatim.ingestion.models import Document, load_document
 from verbatim.retrieval.base import Retriever
 from verbatim.retrieval.bm25 import BM25
-from verbatim.retrieval.chunking import Chunk, build_chunks, select_documents
+from verbatim.retrieval.chunking import (
+    Chunk,
+    build_chunks,
+    fixed_chunks,
+    mean_words,
+    select_documents,
+)
 from verbatim.retrieval.dense import Dense
 from verbatim.retrieval.embedding import (
     EMBEDDING_MODEL,
@@ -32,13 +37,13 @@ from verbatim.retrieval.embedding import (
 from verbatim.retrieval.hybrid import Hybrid, Reranked
 
 PROCESSED = Path("data/processed")
-DEV = Path("eval/testset/dev.jsonl")
 RUNS = Path("eval/runs")
-RESULTS = Path("docs/results.md")
 TOP = 10  # depth of the stored rankings and of MRR and nDCG
 RECALL_AT = (1, 5, 10)
 
 Factory = Callable[[list[Chunk]], Retriever]
+Chunker = Callable[[list[Document], str], list[Chunk]]
+OVERLAP = 0.2  # share of a fixed window that the next one repeats
 
 
 @cache
@@ -63,13 +68,20 @@ def _reranked(chunks: list[Chunk]) -> Retriever:
     return Reranked(_hybrid(chunks), _scorer())
 
 
+def _fixed(documents: list[Document], as_of: str) -> list[Chunk]:
+    """Windows as long as the mean structured chunk, so that k hits hold as much text."""
+    words = mean_words(documents, as_of)
+    return fixed_chunks(documents, as_of, words=words, overlap=round(words * OVERLAP))
+
+
 _EMBEDDING = {"embedding": EMBEDDING_MODEL}
 _BOTH = {**_EMBEDDING, "reranker": RERANKER_MODEL}
-VARIANTS: dict[str, tuple[str, Factory, dict[str, str]]] = {
-    "bm25": ("V1 BM25", BM25, {}),
-    "dense": ("V2 Dense", _dense, _EMBEDDING),
-    "hybrid": ("V3 Hybrid", _hybrid, _EMBEDDING),
-    "rerank": ("V4 Hybrid + reranker", _reranked, _BOTH),
+VARIANTS: dict[str, tuple[str, Factory, dict[str, str], Chunker]] = {
+    "bm25": ("V1 BM25", BM25, {}, build_chunks),
+    "dense": ("V2 Dense", _dense, _EMBEDDING, build_chunks),
+    "hybrid": ("V3 Hybrid", _hybrid, _EMBEDDING, build_chunks),
+    "rerank": ("V4 Hybrid + reranker", _reranked, _BOTH, build_chunks),
+    "fixed": ("V5 V4 with fixed chunk length", _reranked, _BOTH, _fixed),
 }
 
 
@@ -82,12 +94,15 @@ class QuestionRun:
     milliseconds: float
 
 
-def _metric_names() -> list[str]:
+def metric_names() -> list[str]:
     return [f"recall@{k}" for k in RECALL_AT] + [f"mrr@{TOP}", f"ndcg@{TOP}"]
 
 
 def run_variant(
-    factory: Factory, questions: list[Question], docs: list[Document]
+    factory: Factory,
+    questions: list[Question],
+    docs: list[Document],
+    chunker: Chunker = build_chunks,
 ) -> list[QuestionRun]:
     """Rank the chunks for every answerable question and score the ranking."""
     retrievers: dict[str, Retriever] = {}
@@ -96,7 +111,7 @@ def run_variant(
         if not q.answerable:
             continue  # no gold references, nothing to measure
         if q.as_of not in retrievers:
-            retrievers[q.as_of] = factory(build_chunks(docs, q.as_of))
+            retrievers[q.as_of] = factory(chunker(docs, q.as_of))
         start = time.perf_counter()
         ranked = [r.chunk for r in retrievers[q.as_of].search(q.question, TOP)]
         milliseconds = (time.perf_counter() - start) * 1000
@@ -106,16 +121,6 @@ def run_variant(
         metrics[f"ndcg@{TOP}"] = full.ndcg
         runs.append(QuestionRun(q.id, q.category, [c.id for c in ranked], metrics, milliseconds))
     return runs
-
-
-def _summary(runs: list[QuestionRun]) -> dict[str, tuple[float, float, float]]:
-    """Mean and 95 percent bootstrap interval per metric."""
-    summary: dict[str, tuple[float, float, float]] = {}
-    for name in _metric_names():
-        values = [r.metrics[name] for r in runs]
-        low, high = bootstrap_ci(values)
-        summary[name] = (sum(values) / len(values), low, high)
-    return summary
 
 
 def corpus_versions(documents: list[Document], questions: list[Question]) -> list[dict[str, str]]:
@@ -136,11 +141,12 @@ def write_run(
     *,
     models: dict[str, str],
     corpus: list[dict[str, str]],
+    split: str = "dev",
 ) -> None:
     data = {
         "variant": variant,
         "label": label,
-        "split": "dev",
+        "split": split,
         "models": models,
         "corpus": corpus,
         "questions": [
@@ -158,56 +164,18 @@ def write_run(
     path.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
 
 
-def render_results(results: dict[str, tuple[str, list[QuestionRun]]]) -> str:
-    names = _metric_names()
-    n = len(next(iter(results.values()))[1])
-    lines = [
-        "# Results",
-        "",
-        "Generated by `make eval-retrieval`. Do not edit by hand.",
-        "",
-        "## Retrieval on the dev split",
-        "",
-        f"{n} answerable questions. Each cell is the mean with a 95 percent bootstrap interval.",
-        "With this few questions the intervals are wide and differences between variants are "
-        "not reliable. The last column is the median search time per query on this machine, "
-        "without building the index.",
-        "",
-        "| Variant | " + " | ".join(names) + " | ms/query |",
-        "| --- |" + " --- |" * (len(names) + 1),
-    ]
-    for label, runs in results.values():
-        summary = _summary(runs)
-        cells = [f"{m:.2f} [{lo:.2f}, {hi:.2f}]" for m, lo, hi in (summary[x] for x in names)]
-        median = sorted(r.milliseconds for r in runs)[len(runs) // 2]
-        lines.append(f"| {label} | " + " | ".join(cells) + f" | {median:.0f} |")
-    lines += ["", "## Per question", ""]
-    for label, runs in results.values():
-        lines += [f"### {label}", "", "| Question | Category | " + " | ".join(names) + " |"]
-        lines.append("| --- | --- |" + " --- |" * len(names))
-        for r in runs:
-            lines.append(
-                f"| {r.id} | {r.category} | "
-                + " | ".join(f"{r.metrics[x]:.2f}" for x in names)
-                + " |"
-            )
-        lines.append("")
-    return "\n".join(lines)
-
-
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--split", choices=tuple(SPLITS), default="dev")
+    split = parser.parse_args(argv).split
     documents = [load_document(p) for p in sorted(PROCESSED.glob("*.json"))]
-    questions = load_testset(DEV)
-    results: dict[str, tuple[str, list[QuestionRun]]] = {}
+    questions = load_split(split)
     corpus = corpus_versions(documents, questions)
-    for variant, (label, factory, models) in VARIANTS.items():
-        runs = run_variant(factory, questions, documents)
-        write_run(
-            RUNS / f"retrieval-{variant}.json", variant, label, runs, models=models, corpus=corpus
-        )
-        results[variant] = (label, runs)
-    RESULTS.write_text(render_results(results), encoding="utf-8")
-    print(f"wrote {RESULTS} and {len(results)} run files in {RUNS}")
+    for variant, (label, factory, models, chunker) in VARIANTS.items():
+        runs = run_variant(factory, questions, documents, chunker)
+        path = RUNS / f"retrieval-{variant}-{split}.json"
+        write_run(path, variant, label, runs, models=models, corpus=corpus, split=split)
+        print(f"wrote {path}")
     return 0
 
 

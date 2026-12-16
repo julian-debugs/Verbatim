@@ -159,10 +159,10 @@ def build_chunks(documents: Iterable[Document], as_of: str) -> list[Chunk]:
     return chunks
 
 
-def median_words(documents: Iterable[Document], as_of: str) -> int:
-    """The median length of the structured article and annex chunks, without their context."""
+def mean_words(documents: Iterable[Document], as_of: str) -> int:
+    """The mean length of the structured article and annex chunks, without their context."""
     chunks = build_chunks(documents, as_of)
-    return int(statistics.median(len(c.text.split()) for c in chunks if "Recital" not in c.ref))
+    return round(statistics.mean(len(c.text.split()) for c in chunks if "Recital" not in c.ref))
 
 
 def _words(doc: Document) -> Iterable[tuple[str, str]]:

@@ -1,7 +1,7 @@
 from verbatim.evaluation.retrieval_metrics import covers
 from verbatim.evaluation.testset import GoldRef
 from verbatim.ingestion.models import Article, Block, Document, Recital
-from verbatim.retrieval.chunking import fixed_chunks, median_words
+from verbatim.retrieval.chunking import fixed_chunks, mean_words
 
 AS_OF = "2026-11-27"
 
@@ -49,5 +49,5 @@ def test_a_window_covers_a_reference_if_it_holds_text_of_it() -> None:
     assert not covers(chunks[0], GoldRef("gdpr", "Art. 1"))
 
 
-def test_the_median_length_of_the_structured_chunks() -> None:
-    assert median_words([_document("consolidated")], AS_OF) == 5  # "(1) a b c d"
+def test_the_mean_length_of_the_structured_chunks() -> None:
+    assert mean_words([_document("consolidated")], AS_OF) == 5  # "(1) a b c d"
