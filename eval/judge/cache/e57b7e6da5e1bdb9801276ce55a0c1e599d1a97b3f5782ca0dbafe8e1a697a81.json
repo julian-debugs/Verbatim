@@ -1,0 +1,6 @@
+{
+ "content": "{\"points\": [{\"reason\": \"Statement 1 and 3 cover the requirement for a controller to carry out a DPIA before processing likely to result in high risk.\", \"statements\": [1, 3], \"covered\": true}, {\"reason\": \"None of the statements mention systematic automated evaluation, special categories, or systematic monitoring.\", \"statements\": [], \"covered\": false}, {\"reason\": \"No statement mentions that this is not legal advice or requires individual legal review.\", \"statements\": [], \"covered\": false}], \"statements\": [{\"reason\": \"The quoted passage fully supports the statement.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"The quoted passage fully supports the statement.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"The quoted passage fully supports the statement.\", \"unsupported\": \"\", \"supported\": true}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop"
+}

@@ -1,6 +1,0 @@
-{
- "content": "{\n  \"points\": [\n    {\n      \"reason\": \"The answer states the maximum fine of EUR 20 million or 4% of worldwide annual turnover, whichever is higher.\",\n      \"covered\": true\n    },\n    {\n      \"reason\": \"The answer covers that this tier covers infringements of basic principles and conditions for consent under Articles 5, 6, 7 and 9.\",\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage explicitly mentions administrative fines up to 20 000 000 EUR or up to 4 % of the total worldwide annual turnover, whichever is higher, directly supporting the statement.\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage explicitly mentions the basic principles for processing, including conditions for consent, pursuant to Articles 5, 6, 7 and 9, directly supporting the statement.\",\n      \"supported\": true\n    }\n  ]\n}",
- "provider": "gemini",
- "model": "gemini-3.5-flash-lite",
- "finish_reason": "stop"
-}

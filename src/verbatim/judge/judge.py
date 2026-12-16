@@ -39,17 +39,42 @@ def answer_view(row: dict[str, Any]) -> AnswerView:
     return AnswerView(row["question"], statements)
 
 
-def _flags(data: Any, key: str, field: str, expected: int) -> tuple[bool, ...]:
+# What the judge may write when it finds no gap, although it is asked for an empty string.
+_NO_GAP = {"", "none", "nothing", "n/a"}
+
+
+def _entries(data: Any, key: str, expected: int) -> list[dict[str, Any]]:
     items: Any = cast("dict[str, Any]", data).get(key) if isinstance(data, dict) else None
     if not isinstance(items, list) or len(cast("list[Any]", items)) != expected:
         raise JudgeError(f"the verdict must have {expected} entries under {key!r}")
-    flags: list[bool] = []
-    for item in cast("list[Any]", items):
-        value: Any = cast("dict[str, Any]", item).get(field) if isinstance(item, dict) else None
-        if not isinstance(value, bool):
-            raise JudgeError(f"{key}: {field!r} must be true or false")
-        flags.append(value)
-    return tuple(flags)
+    if not all(isinstance(item, dict) for item in cast("list[Any]", items)):
+        raise JudgeError(f"the entries under {key!r} must be objects")
+    return cast("list[dict[str, Any]]", items)
+
+
+def _flag(entry: dict[str, Any], field: str) -> bool:
+    value = entry.get(field)
+    if not isinstance(value, bool):
+        raise JudgeError(f"{field!r} must be true or false")
+    return value
+
+
+def _covered(entry: dict[str, Any], n_statements: int) -> bool:
+    """A point counts only if the judge names statements of the answer that state it."""
+    named: Any = entry.get("statements")
+    if not isinstance(named, list) or not all(type(n) is int for n in cast("list[Any]", named)):
+        raise JudgeError("'statements' must be a list of statement numbers")
+    numbers = cast("list[int]", named)
+    exists = bool(numbers) and all(1 <= n <= n_statements for n in numbers)
+    return _flag(entry, "covered") and exists
+
+
+def _supported(entry: dict[str, Any]) -> bool:
+    """A statement counts only if the judge names nothing its quotes do not say."""
+    gap = entry.get("unsupported")
+    if not isinstance(gap, str):
+        raise JudgeError("'unsupported' must be a string")
+    return _flag(entry, "supported") and gap.strip().rstrip(".").lower() in _NO_GAP
 
 
 def parse_verdict(content: str, *, n_points: int, n_statements: int) -> Verdict:
@@ -58,8 +83,8 @@ def parse_verdict(content: str, *, n_points: int, n_statements: int) -> Verdict:
     except ValueError:
         raise JudgeError("the verdict is not valid JSON") from None
     return Verdict(
-        points=_flags(data, "points", "covered", n_points),
-        statements=_flags(data, "statements", "supported", n_statements),
+        points=tuple(_covered(e, n_statements) for e in _entries(data, "points", n_points)),
+        statements=tuple(_supported(e) for e in _entries(data, "statements", n_statements)),
     )
 
 

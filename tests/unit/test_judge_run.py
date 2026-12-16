@@ -1,4 +1,5 @@
 import json
+import re
 from typing import Any
 
 import pytest
@@ -36,13 +37,12 @@ class Model:
     def complete(self, messages: Messages, schema: dict[str, Any]) -> Completion:
         self.calls += 1
         text = messages[-1]["content"]
-        n_points = text.split("Statements of the answer:")[0].count("\n1.") + text.split(
-            "Statements of the answer:"
-        )[0].count("\n2.")
+        checklist = text.split("Required points (checklist")[1]
+        n_points = len(re.findall(r"^\d+\. ", checklist, flags=re.MULTILINE))
         n_statements = text.count("quoted passage")
         content = {
-            "points": [{"reason": "r", "covered": True}] * n_points,
-            "statements": [{"reason": "r", "supported": True}] * n_statements,
+            "points": [{"reason": "r", "statements": [1], "covered": True}] * n_points,
+            "statements": [{"reason": "r", "unsupported": "", "supported": True}] * n_statements,
         }
         return Completion(json.dumps(content), "gemini", "gemini-x", "stop")
 

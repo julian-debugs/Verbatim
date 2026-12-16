@@ -29,6 +29,10 @@ family tends to favour them, and the local generator is a Qwen model (ADR 0008).
   statement (supported by its quoted passages or not), as JSON under a fixed schema. Temperature
   is 0. A verdict that is cut off, unreadable or of the wrong length is an error and never a
   guess.
+- Each verdict needs evidence, and the parser enforces it. A required point counts as stated
+  only if the judge names statements of the answer that state it. A statement counts as
+  supported only if the judge names no part of it that the quotes leave out. The answer comes
+  before the required points in the prompt.
 - The judge sees the question, the required points, and each statement with the quotes that
   passed the validator. It does not see the full provision and it does not use its own
   knowledge of the law. A statement without a quote is unsupported.
@@ -54,6 +58,27 @@ family tends to favour them, and the local generator is a Qwen model (ADR 0008).
   `prompt.py` and appears in the report. A prompt tuned on the same ratings that it is then
   measured on looks better than it is.
 
+## Result of the calibration
+
+19 answers, `gemini-3.5-flash-lite`. The revision column is the current prompt and schema.
+
+| Rating | Items | First version | After one revision |
+| --- | --- | --- | --- |
+| Required point stated: agreement, kappa | 62 | 71 %, 0.45 | 85 %, 0.71 |
+| Statement supported: agreement, kappa | 86 | 84 %, 0.11 | 85 %, 0.20 |
+
+- The first version rated points as stated that no statement of the answer contained, in one
+  answer all 11 of 11 with 5 statements. The revision asks for the statements that state a
+  point and puts the answer first. Both changed together, so their effects are not separated.
+- After the revision the judge still says yes more often than the human rating, on points (33
+  against 26 of 62) and much more on statements (84 against 71 of 86).
+- There is one revision. A further one against the same ratings would fit the prompt to these
+  19 answers.
+
+So nugget recall is reported with the agreement above and tends to be too high. Faithfulness is
+not reliable with this judge: it finds 2 of the 15 statements that the human rating calls
+unsupported. It is reported as an upper bound and is not used to compare variants.
+
 ## Alternatives considered
 
 | Option | Pros | Cons |
@@ -66,6 +91,8 @@ family tends to favour them, and the local generator is a Qwen model (ADR 0008).
 ## Consequences
 
 - The judge is not ground truth. Its agreement with the human ratings is measured and stated.
+- The agreement after the revision is measured on the answers that led to the revision, so it
+  is optimistic.
 - The calibration covers the dev answers. The results on the test split rest on that agreement
   and are no more reliable than it.
 - The free tier of the provider has limits that can change. A limited run is repeated, and

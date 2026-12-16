@@ -44,10 +44,21 @@ class FakeModel:
 def _answer(points: list[bool], statements: list[bool]) -> str:
     return json.dumps(
         {
-            "points": [{"covered": c, "reason": "r"} for c in points],
-            "statements": [{"supported": s, "reason": "r"} for s in statements],
+            "points": [
+                {"reason": "r", "statements": [1] if c else [], "covered": c} for c in points
+            ],
+            "statements": [{"reason": "r", "unsupported": "", "supported": s} for s in statements],
         }
     )
+
+
+def _verdict(point: dict[str, Any], statement: dict[str, Any]) -> Verdict:
+    content = json.dumps({"points": [point], "statements": [statement]})
+    return parse_verdict(content, n_points=1, n_statements=1)
+
+
+POINT = {"reason": "r", "statements": [1], "covered": True}
+STATEMENT = {"reason": "r", "unsupported": "", "supported": True}
 
 
 def test_the_view_keeps_the_statements_and_the_quotes_that_passed() -> None:
@@ -62,6 +73,47 @@ def test_the_prompt_numbers_points_and_statements_and_shows_the_quotes() -> None
     assert "1." in text and "2." in text
     assert "using an AI system" in text
     assert POINTS[1] in text
+
+
+def test_the_prompt_shows_the_answer_before_the_required_points() -> None:
+    user = build_messages(answer_view(ROW), POINTS)[-1]["content"]
+    assert user.index("A deployer is always a company.") < user.index(POINTS[0])
+
+
+@pytest.mark.parametrize("named", [[], [0], [2], [1, 7]])
+def test_a_point_counts_only_with_a_statement_that_exists(named: list[int]) -> None:
+    assert _verdict({**POINT, "statements": named}, STATEMENT).points == (False,)
+
+
+def test_a_point_the_judge_rejects_stays_rejected_even_with_a_statement() -> None:
+    assert _verdict({**POINT, "covered": False}, STATEMENT).points == (False,)
+
+
+def test_a_statement_with_a_named_gap_is_not_supported() -> None:
+    gap = {**STATEMENT, "unsupported": "the quote does not say high-risk"}
+    assert _verdict(POINT, gap).statements == (False,)
+
+
+@pytest.mark.parametrize("nothing", ["", "  ", "None", "nothing.", "N/A"])
+def test_a_word_for_no_gap_does_not_count_as_a_gap(nothing: str) -> None:
+    assert _verdict(POINT, {**STATEMENT, "unsupported": nothing}).statements == (True,)
+
+
+@pytest.mark.parametrize(
+    ("point", "statement"),
+    [
+        ({"reason": "r", "covered": True}, STATEMENT),  # no statement numbers
+        ({**POINT, "statements": "1"}, STATEMENT),
+        ({**POINT, "statements": [True]}, STATEMENT),
+        (POINT, {"reason": "r", "supported": True}),  # no gap field
+        (POINT, {**STATEMENT, "unsupported": None}),
+    ],
+)
+def test_parse_verdict_refuses_a_missing_or_wrong_evidence_field(
+    point: dict[str, Any], statement: dict[str, Any]
+) -> None:
+    with pytest.raises(JudgeError):
+        _verdict(point, statement)
 
 
 def test_parse_verdict_reads_both_lists() -> None:

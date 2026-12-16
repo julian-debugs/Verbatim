@@ -1,6 +1,0 @@
-{
- "content": "{\n  \"points\": [\n    {\n      \"reason\": \"The answer mentions that the prohibitions apply from 2 February 2025.\",\n      \"covered\": true\n    },\n    {\n      \"reason\": \"The answer fails to mention the later start date of 2 December 2026 for Article 5(1)(ba) and (bb).\",\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage explicitly states that prohibitions apply from 2 February 2025.\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage states that points (ba) and (bb) shall apply from 2 December 2026.\",\n      \"supported\": true\n    }\n  ]\n}",
- "provider": "gemini",
- "model": "gemini-3.5-flash-lite",
- "finish_reason": "stop"
-}

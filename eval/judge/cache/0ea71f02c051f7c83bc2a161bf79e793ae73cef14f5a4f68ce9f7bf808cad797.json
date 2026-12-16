@@ -1,0 +1,6 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Point 1 states that the prohibitions in Article 5 have applied since 2 February 2025, but the statements only discuss specific exceptions (ba, bb, 1a, 1b) applying from 2 December 2026 and Chapters I and II generally applying from 2 February 2025 without explicitly covering the general Article 5 rule in this point.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Point 2 is explicitly stated in both statements 1 and 2.\",\n      \"statements\": [1, 2],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"Statement 1 is fully supported by the quoted passage.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"Statement 2 is fully supported by the quoted passage.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop"
+}
