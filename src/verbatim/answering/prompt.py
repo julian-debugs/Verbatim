@@ -17,6 +17,29 @@ Return JSON with "answerable" and "statements".
 """
 
 
+SYSTEM_WITHOUT_SOURCES = """\
+You answer questions about the EU AI Act and the GDPR from your own knowledge. No sources are
+given.
+
+Return JSON with "answerable" and "statements".
+- Each statement is one short claim in your own words that helps to answer the question.
+- Each statement has at least one citation with "act" ("ai-act" or "gdpr"), "ref" (such as
+  "Art. 5(1)(a)", "Annex III, point 4(a)" or "Recital 12") and a "quote" copied word for word
+  from that provision as you remember it.
+- A quote is one continuous passage. Never shorten a quote with dots and never reword it.
+- If the question assumes something false, say so and cite what the law does provide.
+- If you do not know the answer, set "answerable" to false and "statements" to [].
+"""
+
+
+def build_messages_without_sources(question: str, as_of: str) -> Messages:
+    user = f"Legal status as of: {as_of}\nQuestion: {question}"
+    return [
+        {"role": "system", "content": SYSTEM_WITHOUT_SOURCES},
+        {"role": "user", "content": user},
+    ]
+
+
 def build_messages(
     question: str, as_of: str, chunks: list[Chunk], notes: tuple[str, ...] = ()
 ) -> Messages:

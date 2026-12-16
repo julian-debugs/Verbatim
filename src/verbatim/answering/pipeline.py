@@ -6,7 +6,7 @@ Source references and the disclaimer are added here and never depend on the mode
 from dataclasses import dataclass
 from typing import Any, Protocol
 
-from verbatim.answering.prompt import build_messages
+from verbatim.answering.prompt import build_messages, build_messages_without_sources
 from verbatim.evaluation.testset import Corpus, GoldRef
 from verbatim.llm.client import Completion, Messages
 from verbatim.retrieval.base import Retriever
@@ -62,6 +62,8 @@ class Answer:
     abstention: str | None  # a key of ABSTENTIONS
     provider: str | None
     model: str | None
+    # Everything the model claimed, with each citation checked, before anything was removed.
+    draft: tuple[CheckedStatement, ...] = ()
 
 
 def source_refs(chunks: list[Chunk], corpus: Corpus, as_of: str) -> tuple[SourceRef, ...]:
@@ -91,8 +93,26 @@ def finish_answer(
         return Answer(question, as_of, (), (), sources, "no_sources", None, None)
 
     completion = model.complete(build_messages(question, as_of, chunks, notes), ANSWER_SCHEMA)
+    return _checked(question, as_of, sources, completion, corpus)
+
+
+def answer_without_sources(question: str, as_of: str, model: Model, corpus: Corpus) -> Answer:
+    """What the model knows by itself (variant V0). Its quotes meet the same validator."""
+    messages = build_messages_without_sources(question, as_of)
+    completion = model.complete(messages, ANSWER_SCHEMA)
+    return _checked(question, as_of, (), completion, corpus)
+
+
+def _checked(
+    question: str,
+    as_of: str,
+    sources: tuple[SourceRef, ...],
+    completion: Completion,
+    corpus: Corpus,
+) -> Answer:
     statements: list[CheckedStatement] = []
     rejected: list[Rejection] = []
+    proposed: list[CheckedStatement] = []
     abstention: str | None = None
     try:
         draft = parse_draft(completion.content)
@@ -104,6 +124,7 @@ def finish_answer(
         else:
             for statement in draft.statements:
                 checked = [check_citation(c, corpus, as_of) for c in statement.citations]
+                proposed.append(CheckedStatement(statement.text, tuple(checked)))
                 rejected += [Rejection(statement.text, c) for c in checked if c.problem]
                 if valid := tuple(c for c in checked if not c.problem):
                     statements.append(CheckedStatement(statement.text, valid))
@@ -118,6 +139,7 @@ def finish_answer(
         abstention,
         completion.provider,
         completion.model,
+        tuple(proposed),
     )
 
 
