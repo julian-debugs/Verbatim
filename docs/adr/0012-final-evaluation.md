@@ -56,6 +56,9 @@ changed after.
    defect that shows is described with the results. A crash may be fixed if the fix does not
    change any stored answer, and is described as well.
 
+The run of 16 December 2026 measured commit `05c4307`. Its results were added in the next commit,
+without a change to code or prompts.
+
 ### Error analysis
 
 Each question is tagged by rules (`docs/error-cases.md`): retrieval miss, wrong source,

@@ -9,7 +9,27 @@ An EU AI Act and GDPR assistant that proves every citation.
 
 ## Results
 
-*Coming in phase 6. Numbers with confidence intervals per variant.*
+On 48 test questions, 42 of them answerable, run once after the system was fixed
+([ADR 0012](docs/adr/0012-final-evaluation.md)). The generator is a small local model
+(qwen3.5:4b).
+
+| | Citation recall | Nugget recall | Abstention right |
+| --- | --- | --- | --- |
+| Model without search, unchecked | 0.20 | 0.27 | 0.79 |
+| Pipeline with citation check | 0.51 | 0.48 | 0.71 |
+| Agent | 0.43 | 0.40 | 0.53 |
+
+- Without search, none of the 96 quotes the model proposed stands in the law.
+- Search with hybrid retrieval and reranker finds 68% of the gold references in the first ten
+  passages, BM25 alone 50%.
+- The agent does not beat the pipeline: it often runs into its step limit and costs about ten
+  times the input tokens.
+- The pipeline refuses all six questions with a false premise instead of correcting them.
+
+Intervals, paired differences and costs are in [docs/results.md](docs/results.md), the causes in
+[docs/error-analysis.md](docs/error-analysis.md). With 42 questions only large differences are
+clear. Nugget recall is rated by a model judge that says yes more often than a hand rating
+([calibration](docs/judge-calibration.md)).
 
 ## Quick start
 
@@ -20,7 +40,7 @@ git clone https://github.com/julian-debugs/verbatim-ai-act.git && cd verbatim-ai
 make install   # creates .venv from uv.lock and installs git hooks
 make test      # lint, type check, tests
 make eval-retrieval   # compare the search variants on the dev split
-make report           # write docs/results.md from the stored runs
+make report           # write docs/results.md and docs/error-cases.md from the stored runs
 ```
 
 Answers need a language model, by default a local [Ollama](https://ollama.com) server:
@@ -46,9 +66,8 @@ a quote is in the law, not that it supports the statement.
 
 The agent adds four tools in front of the same validator: search, the exact text of a provision,
 the application dates of a provision (a table checked against Article 113, before and after the
-Digital Omnibus) and a risk class with verified quotes. It stops after six tool calls. On the dev
-questions it does not yet beat the plain pipeline, see the notes on phase 5 in
-[docs/plan.md](docs/plan.md), which also holds the target design.
+Digital Omnibus) and a risk class with verified quotes. It stops after six tool calls. The target
+design is in [docs/plan.md](docs/plan.md).
 
 ## How the evaluation works
 
@@ -56,15 +75,21 @@ The gold test set is created before the system exists. It is labelled twice and 
 test. Part of the labels were drafted with a language model, as recorded in the guide. See the [labelling guide](eval/testset/labeling-guide.md).
 
 Retrieval is measured deterministically against the gold references (recall@k, MRR and nDCG,
-with bootstrap intervals) for BM25, dense, hybrid and reranked search. The current numbers are
-in [docs/results.md](docs/results.md). They come from only 7 answerable dev questions, so the
-intervals are wide and the ranking of the variants is a first impression and not a finding.
-
-*Answer metrics, judge and its calibration are coming in phase 6.*
+with bootstrap intervals) for BM25, dense, hybrid and reranked search, and for chunks of fixed
+length. Answers are measured by rules (citations, abstention, dates) and by a model judge for the
+required points, calibrated against hand ratings ([ADR 0011](docs/adr/0011-judge.md)). Variants
+are compared question by question.
 
 ## Error analysis and limits
 
-*Coming in phases 6 and 9.*
+[docs/error-analysis.md](docs/error-analysis.md) names the findings with the questions they rest
+on, [docs/error-cases.md](docs/error-cases.md) lists every question with its tags. The main
+limits:
+
+- One small local model. The results say little about larger ones.
+- The citation check proves that a quote is in the law, not that it supports the statement. It
+  also rejects real wording that joins several list items.
+- The judge was calibrated on dev answers only.
 
 ## Reproducing the results
 
