@@ -19,7 +19,8 @@ Requires [uv](https://docs.astral.sh/uv/).
 git clone https://github.com/julian-debugs/verbatim-ai-act.git && cd verbatim-ai-act
 make install   # creates .venv from uv.lock and installs git hooks
 make test      # lint, type check, tests
-make eval-retrieval   # compare the search variants on the dev split, writes docs/results.md
+make eval-retrieval   # compare the search variants on the dev split
+make report           # write docs/results.md from the stored runs
 ```
 
 Answers need a language model, by default a local [Ollama](https://ollama.com) server:
@@ -33,6 +34,7 @@ make agent-eval                      # the agent on the dev questions, compared 
 make judge                           # rate the stored dev answers with the judge (needs its key, ADR 0011)
 make judge-label                     # rate a sample of answers by hand, for the calibration
 make judge-calibration               # compare the hand ratings with the judge
+make eval-test                       # the final run on the test split (ADR 0012)
 ```
 
 ## Architecture
@@ -83,6 +85,7 @@ Architecture decision records live in [docs/adr](docs/adr):
 - [0009 Chunk size](docs/adr/0009-chunk-size.md)
 - [0010 Agent as a state machine](docs/adr/0010-agent-state-machine.md)
 - [0011 Judge for answer quality](docs/adr/0011-judge.md)
+- [0012 Variants and the final run](docs/adr/0012-final-evaluation.md)
 
 ## Licence and data sources
 

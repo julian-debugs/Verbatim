@@ -232,7 +232,7 @@ Results on the 8 dev questions, `eval/runs/agent-dev.json` (one run of a small l
 
 **Done when** every variant appears with a number and an interval in one table and a page of error analysis sits next to it.
 
-Implementation notes. The phase lands in three pull requests (6a test set, 6b judge and metrics, 6c ablations, error analysis and report). The test set grows to 64 questions, six new per category: the maintainer reviews drafted labels and a blind second pass covers a sample of 16 (see the labelling guide). With 64 questions the confidence intervals are wider than with 100, so small differences between variants will often not be separable. `test.jsonl` stays as it is. The new questions join `dev.jsonl` (eight) and `test2.jsonl` (forty), and the cached smoke answers for the new dev questions are produced in 6c.
+Implementation notes. The phase lands in three pull requests (6a test set, 6b judge and metrics, 6c ablations, error analysis and report). The test set grows to 64 questions, six new per category: the maintainer reviews drafted labels and a blind second pass covers a sample of 16 (see the labelling guide). With 64 questions the confidence intervals are wider than with 100, so small differences between variants will often not be separable. `test.jsonl` stays as it is. The new questions join `dev.jsonl` (eight) and `test2.jsonl` (forty). The variants, the measures and the single run on the test split are fixed in ADR 0012. V1 to V5 are compared on retrieval, answers are measured for V0, V6 and V7.
 
 **Key question.** What does a confidence interval at 100 questions say about a difference of three percentage points?
 
@@ -404,8 +404,9 @@ Code is written with the help of a coding assistant. Decisions and evaluation de
 
 - The decisions in the gold test set and the labeling guide. Model assistance in pass 1 is recorded in the labeling guide.
 - The metric definitions and the calibration of the judge.
-- The error analysis and the conclusions in the README.
 - The architecture decisions (vector store, agent approach, chunking).
+
+The error analysis is drafted by a language model from cases that are tagged by rules, and checked by the maintainer (ADR 0012).
 
 Boilerplate, parser details, CI YAML, Dockerfiles and the UI can be delegated as long as the diff is reviewed.
 
