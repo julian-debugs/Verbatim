@@ -21,13 +21,19 @@ repetitions. In the first repetition:
 | None | q002, q018, q019, q039, q059 |
 | Question cannot be answered | q050 |
 
-So a good part of these are not search failures: the agent had what it needed and did not
-answer. On q026 it fetched `Art. 4(11)` with its second call and asked for it again later. The
-pipeline answers q025, q026 and q037 from one search. This is the main reason why the agent gets
-the abstention right less often than the pipeline, while it needs more than twice the time and
-about ten times the input tokens.
+Where V6 answers and the agent stops at the limit, there are two causes, about equally often:
 
-Holds in: all three repetitions. q007 is in the first group in repetitions 2 and 3.
+- **The agent does not stop** although it has all gold references: q025, q026, q037. On q026 it
+  fetched `Art. 4(11)` with its second call and asked for it again later. The pipeline answers
+  all three from one search.
+- **The agent's own queries miss the passage** that one search of the pipeline finds: q002,
+  q018, q019, q039. The pipeline cites the gold reference on all four.
+
+The step limit is where most of the agent's refusals happen, and with them the main part of why
+it gets the abstention right less often than the pipeline. It also needs more than twice the
+time and about ten times the input tokens.
+
+Holds in: all three repetitions. q007 is in the first group of the table in repetitions 2 and 3.
 
 ### 2. False premises are refused, not corrected
 
@@ -49,9 +55,13 @@ pipeline: q015, q059, q060, q061, q062. It refuses q015, q060 and q062. It answe
 q061 from passages beside the point, q061 with duties for high-risk systems towards deployers
 instead of the duty to tell users of a chatbot.
 
-Likely, the questions share few words with the provisions that decide them ("our start-up", "we
-fine-tune an open model"). The agent, which writes its own search queries, fetched all gold
-references for q061 but did not answer (finding 1).
+The six questions on the risk class describe situations too, and there the pipeline found the
+gold reference every time (q007, q035, q036, q037, q038, q039). The points of `Annex III` and
+`Art. 5` name the use itself, such as filtering job applications or triaging emergency patients.
+The advice questions turn on general provisions, such as those on scope, roles, conformity
+assessment and transparency. Likely, these share few words with "our start-up" or "we fine-tune
+an open model". The agent, which writes its own search queries, fetched all gold references for
+q061 but did not answer (finding 1).
 
 Multi-step questions show a weaker form of this: the pipeline had only part of the gold
 references for q041 (2 of 5), q042 (1 of 4) and q045 (1 of 3) and refused all three.
@@ -82,7 +92,7 @@ loss in citation recall and nugget recall against the same answers without the c
 
 Holds in: V6 (q020, q064) and V7.
 
-### 5. A verified quote can sit under a wrong statement
+### 5. A verified quote need not support its statement
 
 The check shows that the words are in the law, not that they support the statement.
 
@@ -93,12 +103,11 @@ The check shows that the words are in the law, not that they support the stateme
   `Art. 113(b)`.
 - q033 (V7, first repetition): the answer gives two dates for the same obligations, one of which
   belongs to Annex III systems.
-- q048 (V6): the question asks what future guidelines will say. The answer quotes what
-  `Art. 6(5)` requires them to contain.
 
 ### 6. Without search the model does not quote the law
 
-V0 proposes 96 quotes. None of them occurs word for word in any provision of either act. Some
+V0 proposes 96 quotes. None of them occurs word for word in any provision of either act, also
+when a quote is split at list labels as in finding 4 and each piece is looked up on its own. Some
 content is right without a valid quote (q034, the date of application of the GDPR), some is
 wrong: the dates on q005, q030 and q033, and the maximum fine on q018. This is what the check is
 there to stop.
@@ -118,8 +127,9 @@ Holds in: V0.
 
 ## Open point on the test set
 
-q048 is marked as not answerable. The answer given quotes what the law says the guidelines must
-contain, which can be read as a partial answer. The test set is unchanged.
+q048 asks what future guidelines will say and is marked as not answerable. The pipeline answers
+with what `Art. 6(5)` says they must contain, which can be read as a partial answer. It is
+counted as a missed abstention. The test set is unchanged.
 
 ## Limits
 

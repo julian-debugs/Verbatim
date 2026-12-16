@@ -20,8 +20,8 @@ On 48 test questions, 42 of them answerable, run once after the system was fixed
 | Agent | 0.43 | 0.40 | 0.53 |
 
 - Without search, none of the 96 quotes the model proposed stands in the law.
-- Search with hybrid retrieval and reranker finds 68% of the gold references in the first ten
-  passages, BM25 alone 50%.
+- Hybrid search finds 62% of the gold references in the first ten passages and BM25 alone 50%,
+  a clear difference. The reranker raises it to 68%, which is not clearly more.
 - The agent does not beat the pipeline: it often runs into its step limit and costs about ten
   times the input tokens.
 - The pipeline refuses all six questions with a false premise instead of correcting them.
