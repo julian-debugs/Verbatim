@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The GDPR defines profiling as any form of automated processing of personal data consisting of the evaluation of personal aspects relating to an individual.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 4(4)\",\n          \"quote\": \"profiling means any automated form of processing of personal data consisting of the evaluation of personal aspects regarding a natural person, including the production of a profile based on such processing.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The definition explicitly includes the creation of a profile based on automated processing.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 4(4)\",\n          \"quote\": \"profiling means any automated form of processing of personal data consisting of the evaluation of personal aspects regarding a natural person, including the production of a profile based on such processing.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 12.68,
+ "input_tokens": 239,
+ "output_tokens": 239
+}

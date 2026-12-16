@@ -165,7 +165,90 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "Article 5 prohibits the use of AI systems that deploy subliminal or purposefully manipulative techniques to materially distort behavior and cause significant harm.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 5(1)(a)",
+        "quote": "the placing on the market, the putting into service or the use of an AI system that deploys subliminal techniques beyond a person’s consciousness or purposefully manipulative or deceptive techniques, with the objective, or the effect of materially distorting the behaviour of a person or a group of persons by appreciably impairing their ability to make an informed decision, thereby causing them to take a decision that they would not have otherwise taken in a manner that causes or is reasonably likely to cause that person, another person or group of persons significant harm"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "Article 5 prohibits the use of AI systems that generate or manipulate material within the meaning of Article 2, points (c) and (e), of Directive 2011/93/EU, unless a 'without right' defence applies.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 5(1)(bb)",
+        "quote": "the placing on the market, the putting into service or the use of an AI system that generates or manipulates material or performance within the meaning of Article 2, points (c) and (e), of Directive 2011/93/EU, except where a ‘without right’ defence applies under national law"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "Article 5 prohibits the use of AI systems that create or expand facial recognition databases through untargeted scraping of facial images from the internet or CCTV footage.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 5(1)(e)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or the use of AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet or CCTV footage"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "Article 5 prohibits the use of AI systems to infer emotions of a natural person in workplace and education institutions, except for medical or safety reasons.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 5(1)(f)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "Article 5 prohibits AI practices that infringe other Union law.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 5(8)",
+        "quote": "This Article shall not affect the prohibitions that apply where an AI practice infringes other Union law."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q003",
@@ -339,7 +422,135 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "An AI system is defined as a machine-based system designed to operate with varying levels of autonomy and exhibit adaptiveness after deployment.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 3(1)",
+        "quote": "‘AI system’ means a machine-based system that is designed to operate with varying levels of autonomy and that may exhibit adaptiveness after deployment"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "An AI system infers from input it receives how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 3(1)",
+        "quote": "infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "A general-purpose AI system is an AI system based on a general-purpose AI model that has the capability to serve a variety of purposes.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 3(66)",
+        "quote": "‘general-purpose AI system’ means an AI system which is based on a general-purpose AI model and which has the capability to serve a variety of purposes"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "The definition of an AI system should be closely aligned with the work of international organisations working on AI to ensure legal certainty and facilitate international convergence.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "The notion of ‘AI system’ in this Regulation should be clearly defined and should be closely aligned with the work of international organisations working on AI to ensure legal certainty, facilitate international convergence and wide acceptance"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+       "version_date": "2024-07-12"
+      }
+     ]
+    },
+    {
+     "text": "A key characteristic of AI systems is their capability to infer, which refers to obtaining outputs such as predictions, content, recommendations, or decisions that can influence physical and virtual environments.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "A key characteristic of AI systems is their capability to infer. This capability to infer refers to the process of obtaining the outputs, such as predictions, content, recommendations, or decisions, which can influence physical and virtual environments"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+       "version_date": "2024-07-12"
+      }
+     ]
+    },
+    {
+     "text": "AI systems are designed to operate with varying levels of autonomy, meaning they have some degree of independence of actions from human involvement and can operate without human intervention.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "AI systems are designed to operate with varying levels of autonomy, meaning that they have some degree of independence of actions from human involvement and of capabilities to operate without human intervention."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+       "version_date": "2024-07-12"
+      }
+     ]
+    },
+    {
+     "text": "The adaptiveness that an AI system could exhibit after deployment refers to self-learning capabilities allowing the system to change while in use.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "The adaptiveness that an AI system could exhibit after deployment, refers to self-learning capabilities, allowing the system to change while in use."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+       "version_date": "2024-07-12"
+      }
+     ]
+    },
+    {
+     "text": "AI systems can be used on a stand-alone basis or as a component of a product, irrespective of whether the system is physically integrated into the product or serves the functionality of the product without being integrated therein.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "AI systems can be used on a stand-alone basis or as a component of a product, irrespective of whether the system is physically integrated into the product (embedded) or serves the functionality of the product without being integrated therein (non-embedded)."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+       "version_date": "2024-07-12"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q006",
@@ -423,7 +634,45 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The prohibitions in Article 5 of the AI Act apply from 2 February 2025.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 179",
+        "quote": "However, taking into account the unacceptable risk associated with the use of AI in certain ways, the prohibitions as well as the general provisions of this Regulation should already apply from 2 February 2025."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+       "version_date": "2024-07-12"
+      }
+     ]
+    },
+    {
+     "text": "Article 5(1), first subparagraph, points (ba) and (bb) do not apply until 2 December 2026.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 113(a)",
+        "quote": "Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026;"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q008",
@@ -517,7 +766,55 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "An AI system used by a bank to assess the creditworthiness of natural persons is classified as high-risk under the EU AI Act.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 5",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score, with the exception of AI systems used for the purpose of detecting financial fraud;"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      },
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 58",
+        "quote": "In addition, AI systems used to evaluate the credit score or creditworthiness of natural persons should be classified as high-risk AI systems, since they determine those persons’ access to financial resources or essential services such as housing, electricity, and telecommunication services."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+       "version_date": "2024-07-12"
+      }
+     ]
+    },
+    {
+     "text": "The classification as high-risk applies unless the AI system is specifically used for the purpose of detecting financial fraud.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 5",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score, with the exception of AI systems used for the purpose of detecting financial fraud;"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q009",
@@ -643,7 +940,90 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "Article 10(2) of the AI Act allows providers of high-risk AI systems to exceptionally process special categories of personal data for bias detection and correction, provided it is strictly necessary and other data cannot be used effectively.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 10(2)",
+        "quote": "To the extent strictly necessary to ensure bias detection and correction in relation to high-risk AI systems in accordance with Article 10(2), points (f) and (g), of this Regulation, providers of such systems may exceptionally process special categories of personal data, subject to appropriate safeguards for the fundamental rights and freedoms of natural persons."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "Article 9(2)(g) of the GDPR defines 'substantial public interest' as a condition under which the prohibition on processing special categories of personal data does not apply.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 9(2)(g)",
+        "quote": "processing is necessary for the establishment, exercise or defence of legal claims or whenever courts are acting in their judicial capacity."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "Recital 70 of the AI Act explicitly links the ability to process special categories of data for bias detection and correction to the concept of 'substantial public interest' as defined in Article 9(2)(g) of the GDPR.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 70",
+        "quote": "In order to protect the right of others from the discrimination that might result from the bias in AI systems, the providers should, exceptionally, to the extent that it is strictly necessary for the purpose of ensuring bias detection and correction in relation to the high-risk AI systems, subject to appropriate safeguards for the fundamental rights and freedoms of natural persons and following the application of all applicable conditions laid down under this Regulation in addition to the conditions laid down in Regulations (EU) 2016/679 and (EU) 2018/1725 and Directive (EU) 2016/680, be able to process also special categories of personal data, as a matter of substantial public interest within the meaning of Article 9(2), point (g) of Regulation (EU) 2016/679 and Article 10(2), point (g) of Regulation (EU) 2018/1725."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+       "version_date": "2024-07-12"
+      }
+     ]
+    },
+    {
+     "text": "The AI Act requires that processing special categories of data for bias detection and correction must be strictly necessary and cannot be effectively fulfilled by processing other data, including synthetic or anonymised data.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 4a(1)",
+        "quote": "the bias detection and correction cannot be effectively fulfilled by processing other data, including synthetic or anonymised data;"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "When processing special categories of data for bias detection and correction, the AI Act mandates that records of processing activities must include the reasons why such processing was strictly necessary and why other data could not be used.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 4a(1)(f)",
+        "quote": "the records of processing activities pursuant to Regulations (EU) 2016/679 and (EU) 2018/1725 and Directive (EU) 2016/680 include the reasons why the processing of special categories of personal data was strictly necessary to detect and correct biases, and why that objective could not be achieved by processing other data."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q011",
@@ -696,7 +1076,14 @@
    ],
    "abstention": "model_abstained",
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q014",
@@ -749,7 +1136,14 @@
    ],
    "abstention": "model_abstained",
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q016",
@@ -802,7 +1196,14 @@
    ],
    "abstention": "model_abstained",
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q022",
@@ -886,7 +1287,45 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The maximum administrative fine for infringing the basic principles of processing is 20,000,000 EUR or 4% of total worldwide annual turnover, whichever is higher.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 83(5)",
+        "quote": "Infringements of the following provisions shall, in accordance with paragraph 2, be subject to administrative fines up to 20 000 000 EUR, or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher:"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "This fine applies specifically to infringements of the basic principles for processing, including conditions for consent, pursuant to Articles 5, 6, 7 and 9.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 83(5)",
+        "quote": "the basic principles for processing, including conditions for consent, pursuant to Articles 5, 6, 7 and 9;"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q027",
@@ -1119,7 +1558,195 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The GDPR defines 'profiling' as any form of automated processing of personal data that uses personal data to evaluate certain personal aspects of a natural person.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 4(4)",
+        "quote": "‘profiling’ means any form of automated processing of personal data consisting of the use of personal data to evaluate certain personal aspects relating to a natural person"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "Examples of aspects that can be evaluated include performance at work, economic situation, health, personal preferences, interests, reliability, behaviour, location, or movements.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 4(4)",
+        "quote": "in particular to analyse or predict aspects concerning that natural person's performance at work, economic situation, health, personal preferences, interests, reliability, behaviour, location or movements"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "Profiling is subject to the rules of the Regulation governing the processing of personal data, such as legal grounds for processing or data protection principles.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Recital 72",
+        "quote": "Profiling is subject to the rules of this Regulation governing the processing of personal data, such as the legal grounds for processing or data protection principles."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "The European Data Protection Board established by the Regulation should be able to issue guidance in the context of profiling.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Recital 72",
+        "quote": "The European Data Protection Board established by this Regulation (the ‘Board’) should be able to issue guidance in that context."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "When personal data are processed for direct marketing, the data subject has the right to object to profiling to the extent that it is related to such direct marketing.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Recital 70",
+        "quote": "Where personal data are processed for the purposes of direct marketing, the data subject should have the right to object to such processing, including profiling to the extent that it is related to such direct marketing"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "The right to object to profiling related to direct marketing must be explicitly brought to the attention of the data subject and presented clearly and separately from any other information.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Recital 70",
+        "quote": "That right should be explicitly brought to the attention of the data subject and presented clearly and separately from any other information."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "Data subjects have the right not to be subject to a decision based solely on automated processing, including profiling, if that decision produces legal effects concerning them or similarly significantly affects them.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 22(1)",
+        "quote": "The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "The right not to be subject to a decision based solely on profiling does not apply if the decision is necessary for entering into or performing a contract between the data subject and a data controller.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 22(2)",
+        "quote": "Paragraph 1 shall not apply if the decision: (2)(a) is necessary for entering into, or performance of, a contract between the data subject and a data controller;"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The right not to be subject to a decision based solely on profiling does not apply if the decision is authorised by Union or Member State law that lays down suitable measures to safeguard the data subject's rights and freedoms and legitimate interests.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 22(2)",
+        "quote": "is authorised by Union or Member State law to which the controller is subject and which also lays down suitable measures to safeguard the data subject's rights and freedoms and legitimate interests;"
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "The right not to be subject to a decision based solely on profiling does not apply if the decision is based on the data subject's explicit consent.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 22(2)",
+        "quote": "is based on the data subject's explicit consent."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "In cases where a decision based solely on profiling applies, the data controller must implement suitable measures to safeguard the data subject's rights and freedoms and legitimate interests, including the right to obtain human intervention, to express their point of view, and to contest the decision.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 22(3)",
+        "quote": "In the cases referred to in points (a) and (c) of paragraph 2, the data controller shall implement suitable measures to safeguard the data subject's rights and freedoms and legitimate interests, at least the right to obtain human intervention on the part of the controller, to express his or her point of view and to contest the decision."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "The processing of personal data by a controller or processor not established in the Union is subject to the GDPR when it relates to the monitoring of the behaviour of data subjects in the Union, which includes profiling to take decisions concerning them or to analyse or predict their personal preferences, behaviours and attitudes.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Recital 24",
+        "quote": "In order to determine whether a processing activity can be considered to monitor the behaviour of data subjects, it should be ascertained whether natural persons are tracked on the internet including potential subsequent use of personal data processing techniques which consist of profiling a natural person, particularly in order to take decisions concerning her or him or for analysing or predicting her or his personal preferences, behaviours and attitudes."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+       "version_date": "2016-05-04"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q032",
@@ -1188,7 +1815,30 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The obligations for providers of general-purpose AI models apply to models placed on the market before 2 August 2025, requiring them to comply by 2 August 2027.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 111(3)",
+        "quote": "Providers of general-purpose AI models that have been placed on the market before 2 August 2025 shall take the necessary steps in order to comply with the obligations laid down in this Regulation by 2 August 2027."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q040",
@@ -1287,7 +1937,60 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The AI Act applies to AI systems used as intermediary services or parts thereof within the meaning of Regulation (EU) 2022/2065, which should be interpreted in a technology-neutral manner.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 119",
+        "quote": "AI systems subject to this Regulation may be provided as intermediary services or parts thereof within the meaning of Regulation (EU) 2022/2065, which should be interpreted in a technology-neutral manner."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+       "version_date": "2024-07-12"
+      }
+     ]
+    },
+    {
+     "text": "Providers of AI systems intended to interact directly with natural persons must ensure that users are informed they are interacting with an AI system, unless it is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "Providers shall ensure that AI systems intended to interact directly with natural persons are designed and developed in such a way that the natural persons concerned are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "The obligation to inform users that they are interacting with an AI system does not apply if the system is authorised by law to detect, prevent, investigate or prosecute criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties, unless those systems are available for the public to report a criminal offence.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "This obligation shall not apply to AI systems authorised by law to detect, prevent, investigate or prosecute criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties, unless those systems are available for the public to report a criminal offence."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q043",
@@ -1436,7 +2139,115 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The AI Act allows a deployer to include cross-references to the relevant sections of a data protection impact assessment or include relevant parts of it in the fundamental rights impact assessment for high-risk AI systems.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 27(4)",
+        "quote": "If any of the obligations laid down in this Article is already met through the data protection impact assessment conducted pursuant to Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680, the deployer may, when conducting the fundamental rights impact assessment referred to in paragraph 1 of this Article, include cross-references to the relevant sections of that data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      },
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 27(5)",
+        "quote": "This template shall, where relevant, give deployers the possibility to include cross-references to the relevant sections of the data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment pursuant to paragraph 4."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "The AI Act requires a fundamental rights impact assessment for high-risk AI systems, which is conducted by the deployer.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 27(4)",
+        "quote": "If any of the obligations laid down in this Article is already met through the data protection impact assessment conducted pursuant to Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680, the deployer may, when conducting the fundamental rights impact assessment referred to in paragraph 1 of this Article, include cross-references to the relevant sections of that data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "The GDPR requires a data protection impact assessment when processing operations are likely to result in a high risk to the rights and freedoms of natural persons.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Recital 84",
+        "quote": "In order to enhance compliance with this Regulation where processing operations are likely to result in a high risk to the rights and freedoms of natural persons, the controller should be responsible for the carrying-out of a data protection impact assessment to evaluate, in particular, the origin, nature, particularity and severity of that risk."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "The GDPR mandates that a data protection impact assessment must contain a systematic description of the envisaged processing operations and the purposes of the processing.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 35(7)",
+        "quote": "The assessment shall contain at least: (7)(a) a systematic description of the envisaged processing operations and the purposes of the processing, including, where applicable, the legitimate interest pursued by the controller;"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The GDPR requires the data protection impact assessment to include an assessment of the risks to the rights and freedoms of data subjects.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 35(7)",
+        "quote": "The assessment shall contain at least: (7)(c) an assessment of the risks to the rights and freedoms of data subjects referred to in paragraph 1;"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The GDPR requires the data protection impact assessment to include measures envisaged to address the risks, including safeguards, security measures, and mechanisms to ensure the protection of personal data.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 35(7)",
+        "quote": "The assessment shall contain at least: (7)(d) the measures envisaged to address the risks, including safeguards, security measures and mechanisms to ensure the protection of personal data and to demonstrate compliance with this Regulation taking into account the rights and legitimate interests of data subjects and other persons concerned."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q049",
@@ -1489,7 +2300,14 @@
    ],
    "abstention": "model_abstained",
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q054",
@@ -1542,7 +2360,14 @@
    ],
    "abstention": "model_abstained",
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   },
   {
    "id": "q063",
@@ -1641,7 +2466,60 @@
    ],
    "abstention": null,
    "provider": "ollama",
-   "model": "qwen3.5:4b"
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "A data protection impact assessment is required if the use of new technologies is likely to result in a high risk to the rights and freedoms of natural persons.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 35(1)",
+        "quote": "Where a type of processing in particular using new technologies, and taking into account the nature, scope, context and purposes of the processing, is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall, prior to the processing, carry out an assessment of the impact of the envisaged processing operations on the protection of personal data."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504",
+       "version_date": "2016-05-04"
+      }
+     ]
+    },
+    {
+     "text": "The AI Act requires deployers of high-risk AI systems to use information provided under Article 13 of the Regulation to comply with their obligation to carry out a data protection impact assessment.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 26(9)",
+        "quote": "Where applicable, deployers of high-risk AI systems shall use the information provided under Article 13 of this Regulation to comply with their obligation to carry out a data protection impact assessment under Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+       "version_date": "2026-07-27"
+      }
+     ]
+    },
+    {
+     "text": "A data protection impact assessment must be carried out by the controller prior to the processing in order to assess the particular likelihood and severity of the high risk.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Recital 90",
+        "quote": "In such cases, a data protection impact assessment should be carried out by the controller prior to the processing in order to assess the particular likelihood and severity of the high risk, taking into account the nature, scope, context and purposes of the processing and the sources of the risk."
+       },
+       "problem": null,
+       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+       "version_date": "2016-05-04"
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": null,
+    "input_tokens": null,
+    "output_tokens": null
+   }
   }
  ]
 }

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The AI Act requires a fundamental rights impact assessment for high-risk AI systems, which is a distinct requirement from the Data Protection Impact Assessment mandated by the GDPR.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 63\",\n          \"quote\": \"The provider of a high-risk AI system shall, before placing the system on the market or putting it into service, carry out a fundamental rights impact assessment.\"\n        },\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 35\",\n          \"quote\": \"Where the processing of personal data is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall, before processing, conduct an assessment of the risks posed by the processing to the rights and freedoms of natural persons.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 12.35,
+ "input_tokens": 252,
+ "output_tokens": 220
+}

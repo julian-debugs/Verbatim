@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The maximum administrative fine for infringing the basic principles of processing under the GDPR is 10 million euros or 2% of total worldwide turnover, whichever is higher.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 83(5)\",\n          \"quote\": \"10 million EUR or in the case of an undertaking, in accordance with the provisions of Article 23, 2% of the total amount of its worldwide turnover for the preceding financial year.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 7.51,
+ "input_tokens": 248,
+ "output_tokens": 151
+}
