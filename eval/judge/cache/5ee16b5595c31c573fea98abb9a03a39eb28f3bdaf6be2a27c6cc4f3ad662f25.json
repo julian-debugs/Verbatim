@@ -1,0 +1,6 @@
+{
+ "content": "{\"points\":[{\"reason\":\"Point 1 is not mentioned in any of the statements.\",\"statements\":[],\"covered\":false},{\"reason\":\"Point 2 is not mentioned in any of the statements.\",\"statements\":[],\"covered\":false},{\"reason\":\"Point 3 is covered by statement 1 and 2.\",\"statements\":[1,2],\"covered\":true},{\"reason\":\"Point 4 is covered by statement 1.\",\"statements\":[1],\"covered\":true}],\"statements\":[{\"reason\":\"Statement 1 is fully supported by the quoted passage.\",\"unsupported\":\"\",\"supported\":true},{\"reason\":\"Statement 2 is fully supported by the quoted passage.\",\"unsupported\":\"\",\"supported\":true},{\"reason\":\"Statement 3 is fully supported by the quoted passage.\",\"unsupported\":\"\",\"supported\":true}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop"
+}

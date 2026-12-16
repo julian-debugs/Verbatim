@@ -1,0 +1,6 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The maximum administrative fine for infringing the basic principles of processing is 20,000,000 EUR or 4% of total worldwide annual turnover, whichever is higher.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 83(5)\",\n          \"quote\": \"Infringements of the following provisions shall, in accordance with paragraph 2, be subject to administrative fines up to 20 000 000 EUR, or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher:\"\n        }\n      ]\n    },\n    {\n      \"text\": \"This fine applies specifically to infringements of the basic principles for processing, including conditions for consent, pursuant to Articles 5, 6, 7 and 9.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 83(5)\",\n          \"quote\": \"(5)(a) the basic principles for processing, including conditions for consent, pursuant to Articles 5, 6, 7 and 9;\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop"
+}

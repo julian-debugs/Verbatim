@@ -1,0 +1,6 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"The statements do not mention Chapter V applying from 2 August 2025.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Statement 1 explicitly states that providers of general-purpose AI models placed on the market before 2 August 2025 must comply by 2 August 2027.\",\n      \"statements\": [\n        1\n      ],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage matches every part of the statement regarding models placed on the market before 2 August 2025 and the compliance deadline of 2 August 2027.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop"
+}

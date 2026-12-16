@@ -3,6 +3,7 @@
 VERBATIM_PROVIDERS       comma separated chain, tried in order (default "ollama")
 VERBATIM_<NAME>_MODEL    model of a provider, required for the online providers
 <NAME>_API_KEY           key of an online provider
+VERBATIM_PROVIDERS_JUDGE chain of the judge, no default and never the local generator
 VERBATIM_OLLAMA_URL      base URL of a local Ollama server
 """
 
@@ -17,6 +18,9 @@ ONLINE_URLS = {
     "mistral": "https://api.mistral.ai/v1",
     "openrouter": "https://openrouter.ai/api/v1",
 }
+# Gemini models think before they answer, and the thinking counts against the token limit. A
+# verdict of the judge is short, so a low effort leaves room for it.
+GEMINI_EXTRA: Mapping[str, Any] = {"reasoning_effort": "low"}
 OLLAMA_URL = "http://localhost:11434/v1"
 OLLAMA_MODEL = "qwen3.5:4b"
 # The local model thinks at length by default, and its presence penalty of 1.5 discourages
@@ -39,11 +43,27 @@ def _provider(name: str, env: Mapping[str, str]) -> Provider:
     key = env.get(f"{name.upper()}_API_KEY")
     if not model or not key:
         raise ConfigError(f"{name} needs VERBATIM_{name.upper()}_MODEL and {name.upper()}_API_KEY")
-    return Provider(name, ONLINE_URLS[name], model, api_key=key)
+    extra: Mapping[str, Any] = GEMINI_EXTRA if name == "gemini" else {}
+    return Provider(name, ONLINE_URLS[name], model, api_key=key, extra=extra)
 
 
 def load_providers(env: Mapping[str, str]) -> list[Provider]:
     names = [n.strip() for n in env.get("VERBATIM_PROVIDERS", "ollama").split(",") if n.strip()]
     if not names:
         raise ConfigError("VERBATIM_PROVIDERS names no provider")
+    return [_provider(name, env) for name in names]
+
+
+def load_judge_providers(env: Mapping[str, str]) -> list[Provider]:
+    """The chain of the judge. It has no default, and the local generator is not allowed.
+
+    A judge from the family of the generator would grade its own answers, and a silent fallback
+    to the local model would hide that. When the online provider is limited, the run fails and
+    is repeated later.
+    """
+    names = [n.strip() for n in env.get("VERBATIM_PROVIDERS_JUDGE", "").split(",") if n.strip()]
+    if not names:
+        raise ConfigError("VERBATIM_PROVIDERS_JUDGE names no provider")
+    if "ollama" in names:
+        raise ConfigError("the judge must not be the local generator, remove ollama")
     return [_provider(name, env) for name in names]

@@ -23,7 +23,12 @@ from verbatim.agent.loop import MAX_CALLS, AgentRun, render_run, run_agent
 from verbatim.agent.tools import Toolbox
 from verbatim.answering.search import build_retriever
 from verbatim.config import ConfigError, load_providers
-from verbatim.evaluation.answer_metrics import render_comparison, score_row, summarise
+from verbatim.evaluation.answer_metrics import (
+    render_comparison,
+    score_row,
+    summarise,
+    trace_stats,
+)
 from verbatim.evaluation.retrieval_eval import corpus_versions
 from verbatim.evaluation.testset import Corpus, Question, load_testset
 from verbatim.ingestion.models import load_document
@@ -86,6 +91,7 @@ def _run() -> None:
         "models": {"embedding": EMBEDDING_MODEL, "reranker": RERANKER_MODEL},
         "corpus": corpus_versions(documents, questions),
         "summary": {name: summarise(r, questions) for name, r in compared.items()},
+        "agent_trace": trace_stats(rows),
         "questions": rows,
     }
     RUN.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

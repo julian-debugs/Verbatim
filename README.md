@@ -30,6 +30,9 @@ make ask Q='What is an AI system?'   # answer with checked citations
 make answers                         # the dev questions, cached answers are reused
 make ask-agent Q='Since when do the prohibitions in Article 5 apply?'   # the agent with tools
 make agent-eval                      # the agent on the dev questions, compared with the pipeline
+make judge                           # rate the stored dev answers with the judge (needs its key, ADR 0011)
+make judge-label                     # rate a sample of answers by hand, for the calibration
+make judge-calibration               # compare the hand ratings with the judge
 ```
 
 ## Architecture
@@ -79,6 +82,7 @@ Architecture decision records live in [docs/adr](docs/adr):
 - [0008 Language model access](docs/adr/0008-llm-access.md)
 - [0009 Chunk size](docs/adr/0009-chunk-size.md)
 - [0010 Agent as a state machine](docs/adr/0010-agent-state-machine.md)
+- [0011 Judge for answer quality](docs/adr/0011-judge.md)
 
 ## Licence and data sources
 

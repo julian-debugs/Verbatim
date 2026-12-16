@@ -13,6 +13,8 @@ precision. The metric does not reward pointing at the exact passage.
 Whether the statements are right is not measured here. That needs the judge of phase 6.
 """
 
+import datetime
+import re
 from collections.abc import Sequence
 from dataclasses import dataclass
 from typing import Any
@@ -72,6 +74,64 @@ def score_row(row: dict[str, Any], question: Question) -> AnswerScores:
     )
 
 
+_MONTHS = {
+    name: number
+    for number, names in enumerate(
+        [
+            ("january", "jan"),
+            ("february", "feb"),
+            ("march", "mar"),
+            ("april", "apr"),
+            ("may",),
+            ("june", "jun"),
+            ("july", "jul"),
+            ("august", "aug"),
+            ("september", "sep", "sept"),
+            ("october", "oct"),
+            ("november", "nov"),
+            ("december", "dec"),
+        ],
+        start=1,
+    )
+    for name in names
+}
+_MONTH = "|".join(sorted(_MONTHS, key=len, reverse=True))
+_DAY_FIRST = re.compile(rf"\b(\d{{1,2}})(?:st|nd|rd|th)?\s+({_MONTH})\.?,?\s+(\d{{4}})\b", re.I)
+_MONTH_FIRST = re.compile(rf"\b({_MONTH})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?,?\s+(\d{{4}})\b", re.I)
+_ISO = re.compile(r"\b(\d{4})-(\d{2})-(\d{2})\b")
+
+
+def dates_in(text: str) -> set[datetime.date]:
+    """Every calendar date in `text`, whether written as 2 August 2025, August 2, 2025 or ISO."""
+    found: set[tuple[int, int, int]] = set()
+    for day, month, year in _DAY_FIRST.findall(text):
+        found.add((int(year), _MONTHS[month.lower()], int(day)))
+    for month, day, year in _MONTH_FIRST.findall(text):
+        found.add((int(year), _MONTHS[month.lower()], int(day)))
+    for year, month, day in _ISO.findall(text):
+        found.add((int(year), int(month), int(day)))
+    dates: set[datetime.date] = set()
+    for year, month, day in found:
+        try:
+            dates.add(datetime.date(year, month, day))
+        except ValueError:
+            continue
+    return dates
+
+
+def date_hit(row: dict[str, Any], question: Question) -> bool | None:
+    """Does the answer name every date that the required points name?
+
+    None if the required points contain no date. An abstention names none. Only the text of the
+    statements counts, since the validator already vouches for the quotes.
+    """
+    required = {d for point in question.answer_points for d in dates_in(point)}
+    if not required:
+        return None
+    named = {d for s in row["statements"] for d in dates_in(s["text"])}
+    return required <= named
+
+
 def _mean(values: list[float]) -> float | None:
     return sum(values) / len(values) if values else None
 
@@ -90,8 +150,22 @@ def summarise(rows: list[dict[str, Any]], questions: list[Question]) -> dict[str
             [s.citation_precision for s in scores if s.citation_precision is not None]
         ),
         "abstention_accuracy": _mean([float(s.abstention_correct) for s in scores]),
+        "date_hit": _mean(
+            [float(hit) for row in rows if (hit := date_hit(row, by_id[row["id"]])) is not None]
+        ),
         "citations_valid": valid,
         "citations_proposed": valid + rejected,
+    }
+
+
+def trace_stats(rows: list[dict[str, Any]]) -> dict[str, float]:
+    """What the agent did: tool calls and model calls per question, and how often it ran out."""
+    n = len(rows)
+    return {
+        "questions": n,
+        "mean_tool_calls": sum(len(r["steps"]) for r in rows) / n,
+        "mean_model_calls": sum(r["model_calls"] for r in rows) / n,
+        "step_limit_rate": sum(r["abstention"] == "step_limit" for r in rows) / n,
     }
 
 

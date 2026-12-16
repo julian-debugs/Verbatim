@@ -1,0 +1,6 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"Art. 83\",\n  \"act\": \"gdpr\"\n,\n  \"ref\": \"Art. 83\"\n,\n  \"description\": \"none\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop"
+}

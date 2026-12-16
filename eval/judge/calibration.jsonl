@@ -1,0 +1,19 @@
+{"run": "agent", "id": "q001", "points": [true, true, true, false, false, true, true, true, false, false, false], "statements": [true, true, true, true, true, true, false, true]}
+{"run": "agent", "id": "q003", "points": [false, false], "statements": [false, true, true, true, true, true, true]}
+{"run": "agent", "id": "q006", "points": [false, true], "statements": [true, true]}
+{"run": "agent", "id": "q009", "points": [false, true, true, false], "statements": [true, false, false, false, true, true, false, true, true, true, true, true, true, true]}
+{"run": "agent", "id": "q016", "points": [false, false, false, false], "statements": [true, false]}
+{"run": "agent", "id": "q027", "points": [true], "statements": [true, true, true]}
+{"run": "agent", "id": "q043", "points": [false, false, true], "statements": [true, true, false]}
+{"run": "agent", "id": "q063", "points": [true, false, false], "statements": [true, false, true, true]}
+{"run": "pipeline", "id": "q001", "points": [true, false, false, false, false, false, true, true, false, false, false], "statements": [true, true, true, true, false]}
+{"run": "pipeline", "id": "q003", "points": [true, false], "statements": [false, true, true, true, true, true, true, true]}
+{"run": "pipeline", "id": "q006", "points": [true, false], "statements": [true, true]}
+{"run": "pipeline", "id": "q008", "points": [true], "statements": [true, true]}
+{"run": "pipeline", "id": "q009", "points": [false, false, false, false], "statements": [true, false, true]}
+{"run": "pipeline", "id": "q022", "points": [true, true], "statements": [true, true]}
+{"run": "pipeline", "id": "q027", "points": [true], "statements": [true, true, true, true, true, true, true, true, true, false, false]}
+{"run": "pipeline", "id": "q032", "points": [false, true], "statements": [true]}
+{"run": "pipeline", "id": "q040", "points": [true], "statements": [true, true, true]}
+{"run": "pipeline", "id": "q043", "points": [false, true, true], "statements": [true, false, true]}
+{"run": "pipeline", "id": "q063", "points": [true, false, false], "statements": [true, true, true]}
