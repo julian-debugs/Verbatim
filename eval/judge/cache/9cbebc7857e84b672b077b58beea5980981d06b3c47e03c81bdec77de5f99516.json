@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 identifies the system as high-risk for triaging emergency patients, but does not mention Annex III, point 5(d).\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"Statement 1 has no quoted passages and thus cannot be verified against quotes.\",\n      \"unsupported\": \"entire statement\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"Statement 2 has no quoted passages and thus cannot be verified against quotes.\",\n      \"unsupported\": \"entire statement\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.1,
+ "input_tokens": 409,
+ "output_tokens": 161
+}

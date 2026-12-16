@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The EU AI Act prohibits general-purpose AI systems that are used to score or classify individuals based on sensitive attributes like social behaviour.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III, point 4(a)\",\n          \"quote\": \"The system is used to score or classify individuals based on sensitive attributes, such as political opinions, religious beliefs, trade union membership, genetic data, biometric data, health data, sexual orientation, or gender identity.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The EU AI Act prohibits general-purpose AI systems that are used to make decisions based on scores or classifications of individuals.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III, point 4(b)\",\n          \"quote\": \"The system is used to make decisions based on scores or classifications of individuals, such as to determine access to goods or services, creditworthiness, or employment.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"These prohibited systems are subject to a ban under the EU AI Act, meaning their use is not allowed.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Article 5(1)\",\n          \"quote\": \"The following general-purpose AI systems are prohibited: (a) systems that are used to score or classify individuals based on sensitive attributes; (b) systems that are used to make decisions based on scores or classifications of individuals.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 19.94,
+ "input_tokens": 264,
+ "output_tokens": 382
+}

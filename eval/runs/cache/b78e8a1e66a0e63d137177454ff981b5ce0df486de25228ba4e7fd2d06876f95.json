@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"Pseudonymisation is the processing of personal data in such a way that the data can no longer be attributed to a specific data subject without the use of additional information.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 4(5)\",\n          \"quote\": \"Pseudonymisation means the processing of personal data in such a way that the personal data can no longer be attributed to a specific data subject without the use of additional information, which is held separately and is subject to technical and organisational measures to ensure that the personal data are not attributable to an identified or identifiable natural person.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 9.1,
+ "input_tokens": 242,
+ "output_tokens": 175
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Both statements mention that filtering job applications is classified as high-risk under the AI Act.\",\n      \"statements\": [\n        1,\n        2\n      ],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage fully supports the classification of the system as high-risk for filtering job applications.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage explicitly covers systems intended to analyse and filter job applications.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 0.82,
+ "input_tokens": 460,
+ "output_tokens": 156
+}

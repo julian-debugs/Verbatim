@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"search_law\",\n  \"query\": \"Why does the GDPR require consent for every processing of personal data?\",\n  \"act\": \"gdpr\"\n,\n  \"ref\": \"\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 6.91,
+ "input_tokens": 385,
+ "output_tokens": 57
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"No statement mentions the market surveillance authorities or Art. 73(1).\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"No statement mentions the 15-day deadline under Art. 73(2).\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Statement 2 correctly covers the GDPR controller notification requirement within 72 hours.\",\n      \"statements\": [2],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"Statement 1 has no quoted passages and provides an incorrect deadline.\",\n      \"unsupported\": \"The entire statement is unsupported due to missing quotes and wrong deadline.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"Statement 2 has no quoted passages.\",\n      \"unsupported\": \"The entire statement is unsupported due to missing quotes.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"Statement 3 has no quoted passages.\",\n      \"unsupported\": \"The entire statement is unsupported due to missing quotes.\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.54,
+ "input_tokens": 589,
+ "output_tokens": 285
+}

@@ -17,6 +17,63 @@ V0 is scored on everything the model claimed, because with the check applied an 
 without a verified quote would count as refused. Quotes in the text is what the
 validator says about the proposed quotes.
 
+## Test split
+
+48 questions, 42 of them answerable.
+
+### Search
+
+| Variant | recall@1 | recall@5 | recall@10 | mrr@10 | ndcg@10 | ms/query |
+| --- | --- | --- | --- | --- | --- | --- |
+| V1 BM25 | 0.21 [0.10, 0.33] n=42 | 0.47 [0.32, 0.61] n=42 | 0.50 [0.36, 0.64] n=42 | 0.37 [0.25, 0.49] n=42 | 0.38 [0.26, 0.49] n=42 | 3 |
+| V2 Dense | 0.39 [0.25, 0.53] n=42 | 0.55 [0.42, 0.68] n=42 | 0.58 [0.44, 0.71] n=42 | 0.56 [0.43, 0.69] n=42 | 0.52 [0.40, 0.65] n=42 | 5 |
+| V3 Hybrid | 0.31 [0.18, 0.45] n=42 | 0.45 [0.31, 0.58] n=42 | 0.62 [0.49, 0.75] n=42 | 0.47 [0.34, 0.61] n=42 | 0.47 [0.35, 0.59] n=42 | 7 |
+| V4 Hybrid + reranker | 0.42 [0.27, 0.56] n=42 | 0.63 [0.49, 0.76] n=42 | 0.68 [0.54, 0.80] n=42 | 0.58 [0.45, 0.71] n=42 | 0.56 [0.44, 0.68] n=42 | 1993 |
+| V5 V4 with fixed chunk length | 0.29 [0.15, 0.43] n=42 | 0.48 [0.34, 0.63] n=42 | 0.55 [0.41, 0.69] n=42 | 0.42 [0.29, 0.55] n=42 | 0.43 [0.31, 0.56] n=42 | 459 |
+
+| Paired difference | recall@10 | mrr@10 | ndcg@10 |
+| --- | --- | --- | --- |
+| V2 Dense minus V1 BM25 | +0.08 [-0.06, +0.21] n=42 | +0.20 [+0.05, +0.34] n=42 * | +0.14 [+0.02, +0.27] n=42 * |
+| V3 Hybrid minus V1 BM25 | +0.12 [+0.04, +0.22] n=42 * | +0.10 [+0.02, +0.18] n=42 * | +0.09 [+0.03, +0.15] n=42 * |
+| V3 Hybrid minus V2 Dense | +0.05 [-0.07, +0.17] n=42 | -0.10 [-0.22, +0.03] n=42 | -0.05 [-0.16, +0.04] n=42 |
+| V4 Hybrid + reranker minus V3 Hybrid | +0.05 [-0.06, +0.17] n=42 | +0.11 [-0.02, +0.24] n=42 | +0.10 [-0.01, +0.21] n=42 |
+| V4 Hybrid + reranker minus V5 V4 with fixed chunk length | +0.13 [-0.01, +0.27] n=42 | +0.16 [+0.02, +0.30] n=42 * | +0.13 [+0.00, +0.26] n=42 * |
+
+### Answers
+
+| Variant | Quotes in the text | Citation recall | Citation precision | Abstention right | Date hit | Nugget recall | Statements supported (upper bound) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| V0 model without search, unchecked | 0.00 [0.00, 0.00] n=32 | 0.20 [0.09, 0.32] n=42 | 0.23 [0.11, 0.36] n=32 | 0.79 [0.67, 0.90] n=48 | 0.14 [0.00, 0.43] n=7 | 0.27 [0.15, 0.39] n=42 | - |
+| V6 without the citation check | 0.97 [0.90, 1.00] n=30 | 0.53 [0.39, 0.68] n=42 | 0.55 [0.42, 0.69] n=29 | 0.71 [0.58, 0.83] n=48 | 0.57 [0.14, 0.86] n=7 | 0.50 [0.36, 0.64] n=42 | - |
+| V6 RAG with citation check | - | 0.51 [0.37, 0.65] n=42 | 0.53 [0.40, 0.67] n=29 | 0.71 [0.58, 0.83] n=48 | 0.57 [0.14, 0.86] n=7 | 0.48 [0.34, 0.62] n=42 | 0.87 [0.76, 0.96] n=29 |
+| V7 agent | 0.94 [0.90, 0.98] n=21 | 0.43 [0.29, 0.58] n=42 | 0.66 [0.52, 0.79] n=21 | 0.53 [0.40, 0.67] n=48 | 0.71 [0.43, 0.95] n=7 | 0.40 [0.26, 0.53] n=42 | 0.90 [0.80, 0.99] n=21 |
+
+| Paired difference | Citation recall | Citation precision | Abstention right | Date hit | Nugget recall |
+| --- | --- | --- | --- | --- | --- |
+| V6 RAG with citation check minus V0 model without search, unchecked | +0.31 [+0.14, +0.48] n=42 * | +0.28 [+0.04, +0.50] n=26 * | -0.08 [-0.21, +0.04] n=48 | +0.43 [+0.14, +0.86] n=7 * | +0.21 [+0.06, +0.37] n=42 * |
+| V6 RAG with citation check minus V6 without the citation check | -0.02 [-0.07, +0.00] n=42 | -0.02 [-0.05, +0.00] n=29 | +0.00 [+0.00, +0.00] n=48 | +0.00 [+0.00, +0.00] n=7 | -0.02 [-0.07, +0.00] n=42 |
+| V7 agent minus V6 RAG with citation check | -0.08 [-0.25, +0.09] n=42 | +0.10 [-0.12, +0.33] n=19 | -0.17 [-0.32, -0.03] n=48 * | +0.14 [-0.19, +0.52] n=7 | -0.08 [-0.24, +0.08] n=42 |
+
+#### Agent repetitions
+
+| Agent repetition | Citation recall | Citation precision | Abstention right | Date hit | Nugget recall |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 0.44 | 0.64 | 0.54 | 0.71 | 0.41 |
+| 2 | 0.42 | 0.64 | 0.52 | 0.57 | 0.37 |
+| 3 | 0.44 | 0.67 | 0.54 | 0.86 | 0.41 |
+
+#### Cost per question
+
+Time of the model calls on the machine that ran them, without the search.
+
+| Variant | Model calls | p50 s | p95 s | Input tokens | Output tokens | Questions measured |
+| --- | --- | --- | --- | --- | --- | --- |
+| V0 model without search, unchecked | 1.0 | 12.8 | 39.6 | 248 | 328 | 48 of 48 |
+| V6 RAG with citation check | 1.0 | 21.9 | 76.5 | 1760 | 353 | 48 of 48 |
+| V7 agent | 6.4 | 57.9 | 162.1 | 18805 | 675 | 144 of 144 |
+
+Agent: 4.6 tool calls per question, 39% of the questions end at the step limit.
+
 ## Dev split
 
 16 questions, 14 of them answerable.
@@ -46,13 +103,20 @@ validator says about the proposed quotes.
 | V0 model without search, unchecked | 0.00 [0.00, 0.00] n=12 | 0.39 [0.18, 0.61] n=14 | 0.46 [0.24, 0.68] n=11 | 0.75 [0.50, 0.94] n=16 | 0.00 [0.00, 0.00] n=3 | - | - |
 | V6 without the citation check | 0.92 [0.81, 1.00] n=11 | 0.61 [0.40, 0.81] n=14 | 0.54 [0.39, 0.71] n=11 | 0.81 [0.62, 1.00] n=16 | 0.67 [0.00, 1.00] n=3 | - | - |
 | V6 RAG with citation check | - | 0.58 [0.36, 0.79] n=14 | 0.56 [0.40, 0.72] n=11 | 0.81 [0.62, 1.00] n=16 | 0.67 [0.00, 1.00] n=3 | 0.54 [0.34, 0.74] n=14 | 0.98 [0.95, 1.00] n=11 |
-| V7 agent | 0.89 [0.76, 0.98] n=8 | 0.38 [0.17, 0.62] n=14 | 0.55 [0.35, 0.76] n=8 | 0.62 [0.38, 0.88] n=16 | 0.00 [0.00, 0.00] n=3 | 0.33 [0.14, 0.53] n=14 | 0.97 [0.91, 1.00] n=8 |
+| V7 agent | 0.86 [0.74, 0.97] n=9 | 0.38 [0.17, 0.61] n=14 | 0.64 [0.43, 0.84] n=9 | 0.62 [0.41, 0.84] n=16 | 0.00 [0.00, 0.00] n=3 | 0.33 [0.14, 0.53] n=14 | 0.97 [0.91, 1.00] n=8 |
 
 | Paired difference | Citation recall | Citation precision | Abstention right | Date hit | Nugget recall |
 | --- | --- | --- | --- | --- | --- |
 | V6 RAG with citation check minus V0 model without search, unchecked | +0.19 [-0.04, +0.46] n=14 | +0.08 [-0.21, +0.37] n=10 | +0.06 [-0.12, +0.25] n=16 | +0.67 [+0.00, +1.00] n=3 | - |
 | V6 RAG with citation check minus V6 without the citation check | -0.04 [-0.11, +0.00] n=14 | +0.01 [+0.00, +0.03] n=11 | +0.00 [+0.00, +0.00] n=16 | +0.00 [+0.00, +0.00] n=3 | - |
-| V7 agent minus V6 RAG with citation check | -0.20 [-0.46, +0.05] n=14 | +0.19 [+0.06, +0.33] n=7 * | -0.19 [-0.44, +0.06] n=16 | -0.67 [-1.00, +0.00] n=3 | -0.21 [-0.48, +0.04] n=14 |
+| V7 agent minus V6 RAG with citation check | -0.20 [-0.45, +0.05] n=14 | +0.21 [+0.07, +0.37] n=8 * | -0.19 [-0.44, +0.06] n=16 | -0.67 [-1.00, +0.00] n=3 | -0.21 [-0.48, +0.04] n=14 |
+
+#### Agent repetitions
+
+| Agent repetition | Citation recall | Citation precision | Abstention right | Date hit | Nugget recall |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 0.38 | 0.55 | 0.62 | 0.00 | 0.33 |
+| 2 | 0.38 | 0.64 | 0.62 | 0.00 | - |
 
 #### Cost per question
 
@@ -61,5 +125,6 @@ Time of the model calls on the machine that ran them, without the search.
 | Variant | Model calls | p50 s | p95 s | Input tokens | Output tokens | Questions measured |
 | --- | --- | --- | --- | --- | --- | --- |
 | V0 model without search, unchecked | 1.0 | 12.3 | 31.9 | 246 | 239 | 16 of 16 |
+| V7 agent | 6.5 | 52.3 | 199.7 | 19810 | 738 | 16 of 32 |
 
 Agent: 4.9 tool calls per question, 50% of the questions end at the step limit.

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The obligations for providers of general-purpose AI models apply from 2 August 2025.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 113(b)\",\n          \"quote\": \"Chapter III Section 4, Chapter V, Chapter VII and Chapter XII and Article 78 shall apply from 2 August 2025, with the exception of Article 101;\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 16.82,
+ "input_tokens": 1862,
+ "output_tokens": 139
+}

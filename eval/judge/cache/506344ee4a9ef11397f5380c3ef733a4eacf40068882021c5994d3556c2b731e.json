@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 mentions that the obligations for high-risk AI systems listed in Annex III apply from 2 December 2027, matching the required point.\",\n      \"statements\": [\n        1\n      ],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage directly supports the statement that the obligations apply from 2 December 2027 for AI systems classified as high-risk pursuant to Annex III.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 2.96,
+ "input_tokens": 415,
+ "output_tokens": 142
+}

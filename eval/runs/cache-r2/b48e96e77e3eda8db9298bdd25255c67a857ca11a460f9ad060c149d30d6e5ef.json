@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"check_date\",\n  \"query\": \"Art. 22 gdpr\",\n  \"act\": \"gdpr\"\n,\n  \"ref\": \"Art. 22\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 7.12,
+ "input_tokens": 5340,
+ "output_tokens": 57
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 matches the point regarding the right to obtain explanations from the deployer.\",\n      \"statements\": [\n        1\n      ],\n      \"covered\": true\n    },\n    {\n      \"reason\": \"None of the statements mention the right to meaningful information about the logic, significance, and envisaged consequences under GDPR Arts 13, 14, or 15.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Statement 2 matches the point about the right not to be subject to solely automated decision-making.\",\n      \"statements\": [\n        2\n      ],\n      \"covered\": true\n    },\n    {\n      \"reason\": \"None of the statements mention the right to obtain human intervention, express a point of view, and contest the decision under GDPR Art. 22(3).\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"All parts of statement 1 are supported by the quoted passage.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"All parts of statement 2 are supported by the quoted passage.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"All parts of statement 3 are supported by the quoted passage.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"All parts of statement 4 are supported by the quoted passage.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"All parts of statement 5 are supported by the quoted passage.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 4.86,
+ "input_tokens": 1096,
+ "output_tokens": 424
+}

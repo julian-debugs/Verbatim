@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The obligations for high-risk AI systems listed in Annex III apply from the date the AI Act enters into force.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 5(1)\",\n          \"quote\": \"This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The specific obligations for high-risk AI systems listed in Annex III apply from 1 January 2025, which is the date the AI Act enters into force.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 5(1)\",\n          \"quote\": \"This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 14.9,
+ "input_tokens": 246,
+ "output_tokens": 264
+}

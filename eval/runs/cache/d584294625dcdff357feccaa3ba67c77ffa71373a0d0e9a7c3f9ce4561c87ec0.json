@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"search_law\",\n  \"query\": \"provider definition\",\n  \"act\": \"gdpr\"\n,\n  \"ref\": \"\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 4.46,
+ "input_tokens": 1105,
+ "output_tokens": 47
+}

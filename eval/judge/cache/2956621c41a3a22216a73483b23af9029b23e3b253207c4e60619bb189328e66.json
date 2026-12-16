@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 matches the point regarding explanations for decisions based on high-risk AI systems.\",\n      \"statements\": [1],\n      \"covered\": true\n    },\n    {\n      \"reason\": \"None of the statements mention meaningful information about the logic involved, significance, and envisaged consequences under GDPR Arts. 13, 14, or 15.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Statement 2 matches the point about the right not to be subject to solely automated decisions producing legal or similar significant effects.\",\n      \"statements\": [2],\n      \"covered\": true\n    },\n    {\n      \"reason\": \"None of the statements mention the right to human intervention, expressing a point of view, and contesting the decision under GDPR Article 22(3).\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage fully supports the statement without missing or added details.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage fully supports the statement.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage fully supports the statement.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage fully supports the statement.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 4.33,
+ "input_tokens": 1051,
+ "output_tokens": 365
+}

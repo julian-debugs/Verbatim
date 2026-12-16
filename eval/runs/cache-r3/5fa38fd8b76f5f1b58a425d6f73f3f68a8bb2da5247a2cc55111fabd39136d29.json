@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"classify_risk\",\n  \"query\": \"pre-screening applicants for jobs\",\n  \"act\": \"ai-act\",\n  \"ref\": \"\",\n  \"description\": \"AI system used to filter or select job applicants based on their profiles or data.\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 4.95,
+ "input_tokens": 467,
+ "output_tokens": 64
+}

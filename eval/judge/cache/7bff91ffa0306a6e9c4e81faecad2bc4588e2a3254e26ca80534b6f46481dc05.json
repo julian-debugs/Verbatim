@@ -1,0 +1,9 @@
+{
+ "content": "{\"points\": [{\"reason\": \"Statement 1 captures that the controller determines the purposes and means of processing personal data, matching the core requirement.\", \"statements\": [1], \"covered\": true}], \"statements\": [{\"reason\": \"Statement 1 lacks any quoted passages to support its claim.\", \"unsupported\": \"The entire statement is unsupported because no quoted passages were provided.\", \"supported\": false}, {\"reason\": \"Statement 2 lacks any quoted passages to support its claim.\", \"unsupported\": \"The entire statement is unsupported because no quoted passages were provided.\", \"supported\": false}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.06,
+ "input_tokens": 403,
+ "output_tokens": 119
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The AI Act defines a 'serious incident' as an event that results in a significant number of physical or non-physical injuries or a significant amount of material damage.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 50(1)\",\n          \"quote\": \"A serious incident is an event that results in a significant number of physical or non-physical injuries or a significant amount of material damage.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The definition of a serious incident is not limited to physical harm and explicitly includes non-physical injuries.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 50(1)\",\n          \"quote\": \"A serious incident is an event that results in a significant number of physical or non-physical injuries or a significant amount of material damage.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 12.39,
+ "input_tokens": 240,
+ "output_tokens": 243
+}

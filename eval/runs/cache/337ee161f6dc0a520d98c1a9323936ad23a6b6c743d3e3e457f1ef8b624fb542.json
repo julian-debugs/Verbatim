@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The Commission must provide guidelines specifying the practical implementation of the classification rules for high-risk AI systems.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 6(5)\",\n          \"quote\": \"The Commission shall, after consulting the European Artificial Intelligence Board (the ‘Board’), and no later than 2 February 2026, provide guidelines specifying the practical implementation of this Article in line with Article 96\"\n        }\n      ]\n    },\n    {\n      \"text\": \"These guidelines must include a comprehensive list of practical examples of use cases of AI systems that are high-risk and not high-risk.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 6(5)\",\n          \"quote\": \"together with a comprehensive list of practical examples of use cases of AI systems that are high-risk and not high-risk.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 20.41,
+ "input_tokens": 1459,
+ "output_tokens": 249
+}

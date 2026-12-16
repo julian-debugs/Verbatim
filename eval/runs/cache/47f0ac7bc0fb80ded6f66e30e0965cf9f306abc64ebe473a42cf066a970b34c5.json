@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The EU declaration of conformity must contain the information set out in Annex V.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 47(2)\",\n          \"quote\": \"The EU declaration of conformity shall contain the information set out in Annex V\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The EU declaration of conformity must contain all of the following information as specified in Annex V.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex V\",\n          \"quote\": \"The EU declaration of conformity referred to in Article 47, shall contain all of the following information:\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The EU declaration of conformity must contain all the information required to identify the Union harmonisation legislation to which the declaration relates.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 47(3)\",\n          \"quote\": \"The declaration shall contain all the information required to identify the Union harmonisation legislation to which the declaration relates.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 27.99,
+ "input_tokens": 1048,
+ "output_tokens": 304
+}

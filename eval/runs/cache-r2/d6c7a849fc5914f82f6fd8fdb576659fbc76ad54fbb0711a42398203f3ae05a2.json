@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"search_law\",\n  \"query\": \"high-risk AI systems obligations apply date\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.74,
+ "input_tokens": 394,
+ "output_tokens": 53
+}

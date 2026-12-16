@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The rules on penalties under the EU AI Act apply from the date the Act enters into force, which is 3 months after its publication in the Official Journal of the European Union.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 50(1)\",\n          \"quote\": \"This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union and shall apply three years after that date.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The specific rules on administrative fines and penalties are set out in Chapter IV of the Act, which became applicable on 18 January 2025.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Recital 12\",\n          \"quote\": \"The provisions on administrative fines and penalties in Chapter IV shall apply from 18 January 2025.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 13.45,
+ "input_tokens": 243,
+ "output_tokens": 257
+}

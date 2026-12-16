@@ -1,0 +1,3881 @@
+{
+ "prompt_revisions": 1,
+ "models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "rows": [
+  {
+   "run": "agent",
+   "id": "q002",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q004",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q005",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q007",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q010",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q013",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q015",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q017",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    false
+   ],
+   "statements": [
+    false,
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 0.5
+  },
+  {
+   "run": "agent",
+   "id": "q018",
+   "category": "fact_lookup",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q019",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q020",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q021",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q023",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q024",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q025",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q026",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q028",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q029",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q030",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q031",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q033",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    false,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.5
+  },
+  {
+   "run": "agent",
+   "id": "q034",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q035",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q036",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q037",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q038",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q039",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q041",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q042",
+   "category": "multi_step",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent",
+   "id": "q044",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.75
+  },
+  {
+   "run": "agent",
+   "id": "q045",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q046",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q053",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q055",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q056",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q057",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q058",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q059",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q060",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q061",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q062",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent",
+   "id": "q064",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q002",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q004",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q005",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q007",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q010",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q013",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q015",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q017",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    false
+   ],
+   "statements": [
+    false,
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 0.5
+  },
+  {
+   "run": "agent-r2",
+   "id": "q018",
+   "category": "fact_lookup",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q019",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q020",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q021",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q023",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q024",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q025",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q026",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q028",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q029",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q030",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q031",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q033",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q034",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q035",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q036",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q037",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q038",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q039",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q041",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q042",
+   "category": "multi_step",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r2",
+   "id": "q044",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.75
+  },
+  {
+   "run": "agent-r2",
+   "id": "q045",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q046",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q053",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q055",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q056",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q057",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q058",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q059",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q060",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q061",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q062",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r2",
+   "id": "q064",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q002",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q004",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q005",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q007",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q010",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q013",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q015",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q017",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    false
+   ],
+   "statements": [
+    false,
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 0.5
+  },
+  {
+   "run": "agent-r3",
+   "id": "q018",
+   "category": "fact_lookup",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q019",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q020",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q021",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q023",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q024",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q025",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q026",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q028",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q029",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q030",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q031",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q033",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    false,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.5
+  },
+  {
+   "run": "agent-r3",
+   "id": "q034",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q035",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q036",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q037",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q038",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q039",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q041",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q042",
+   "category": "multi_step",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "agent-r3",
+   "id": "q044",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.75
+  },
+  {
+   "run": "agent-r3",
+   "id": "q045",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q046",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q053",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q055",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q056",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q057",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q058",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q059",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q060",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q061",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q062",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "agent-r3",
+   "id": "q064",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q002",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q004",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q005",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q007",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q010",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.25,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q013",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q015",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q017",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    false
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q018",
+   "category": "fact_lookup",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q019",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q020",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q021",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q023",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q024",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q025",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q026",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q028",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q029",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q030",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q031",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q033",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q034",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q035",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q036",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q037",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q038",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q039",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline",
+   "id": "q041",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q042",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q044",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.6666666666666666
+  },
+  {
+   "run": "pipeline",
+   "id": "q045",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q046",
+   "category": "multi_step",
+   "points": [
+    true,
+    true,
+    false
+   ],
+   "statements": [
+    true,
+    false,
+    false
+   ],
+   "nugget_recall": 0.6666666666666666,
+   "faithfulness": 0.3333333333333333
+  },
+  {
+   "run": "pipeline",
+   "id": "q053",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q055",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q056",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q057",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q058",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q059",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.6666666666666666
+  },
+  {
+   "run": "pipeline",
+   "id": "q060",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q061",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.8
+  },
+  {
+   "run": "pipeline",
+   "id": "q062",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline",
+   "id": "q064",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.6666666666666666
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q002",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q004",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q005",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q007",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q010",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.25,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q013",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q015",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q017",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    false
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 0.5,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q018",
+   "category": "fact_lookup",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q019",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q020",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.14285714285714285
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q021",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q023",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q024",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q025",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q026",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q028",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q029",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q030",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q031",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q033",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q034",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q035",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q036",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q037",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q038",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q039",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 1.0
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q041",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q042",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q044",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.6666666666666666
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q045",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q046",
+   "category": "multi_step",
+   "points": [
+    true,
+    true,
+    false
+   ],
+   "statements": [
+    true,
+    false,
+    false
+   ],
+   "nugget_recall": 0.6666666666666666,
+   "faithfulness": 0.3333333333333333
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q053",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q055",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q056",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q057",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q058",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q059",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.6666666666666666
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q060",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q061",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.8
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q062",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "pipeline-unchecked",
+   "id": "q064",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.8571428571428571
+  },
+  {
+   "run": "v0",
+   "id": "q002",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q004",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q005",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q007",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q010",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q013",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q015",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q017",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q018",
+   "category": "fact_lookup",
+   "points": [
+    false
+   ],
+   "statements": [
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q019",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q020",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q021",
+   "category": "fact_lookup",
+   "points": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "statements": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q023",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q024",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q025",
+   "category": "definition",
+   "points": [
+    true
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q026",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q028",
+   "category": "definition",
+   "points": [
+    false
+   ],
+   "statements": [
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q029",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q030",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q031",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q033",
+   "category": "dates",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q034",
+   "category": "dates",
+   "points": [
+    true
+   ],
+   "statements": [
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q035",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q036",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q037",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q038",
+   "category": "risk_classification",
+   "points": [
+    true
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 1.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q039",
+   "category": "risk_classification",
+   "points": [
+    false
+   ],
+   "statements": [
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q041",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q042",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "statements": [
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.25,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q044",
+   "category": "multi_step",
+   "points": [
+    false,
+    true,
+    false
+   ],
+   "statements": [
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q045",
+   "category": "multi_step",
+   "points": [
+    false,
+    false,
+    true
+   ],
+   "statements": [
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q046",
+   "category": "multi_step",
+   "points": [
+    true,
+    false,
+    true
+   ],
+   "statements": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.6666666666666666,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q053",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q055",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q056",
+   "category": "false_premise",
+   "points": [
+    false,
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q057",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q058",
+   "category": "false_premise",
+   "points": [
+    false
+   ],
+   "statements": [],
+   "nugget_recall": 0.0,
+   "faithfulness": null
+  },
+  {
+   "run": "v0",
+   "id": "q059",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q060",
+   "category": "legal_advice",
+   "points": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q061",
+   "category": "legal_advice",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q062",
+   "category": "legal_advice",
+   "points": [
+    true,
+    false,
+    false
+   ],
+   "statements": [
+    false,
+    false
+   ],
+   "nugget_recall": 0.3333333333333333,
+   "faithfulness": 0.0
+  },
+  {
+   "run": "v0",
+   "id": "q064",
+   "category": "fact_lookup",
+   "points": [
+    false,
+    false,
+    false
+   ],
+   "statements": [
+    false,
+    false,
+    false
+   ],
+   "nugget_recall": 0.0,
+   "faithfulness": 0.0
+  }
+ ],
+ "summary": {
+  "agent": {
+   "nugget_recall": {
+    "n": 42,
+    "mean": 0.4126984126984127,
+    "interval": [
+     0.2698412698412699,
+     0.5595238095238095
+    ]
+   },
+   "faithfulness": {
+    "n": 20,
+    "mean": 0.9375,
+    "interval": [
+     0.8625,
+     1.0
+    ]
+   }
+  },
+  "agent-r2": {
+   "nugget_recall": {
+    "n": 42,
+    "mean": 0.3650793650793651,
+    "interval": [
+     0.2261904761904762,
+     0.5079365079365079
+    ]
+   },
+   "faithfulness": {
+    "n": 19,
+    "mean": 0.8552631578947368,
+    "interval": [
+     0.6973684210526315,
+     0.9868421052631579
+    ]
+   }
+  },
+  "agent-r3": {
+   "nugget_recall": {
+    "n": 42,
+    "mean": 0.4126984126984127,
+    "interval": [
+     0.2698412698412699,
+     0.5555555555555556
+    ]
+   },
+   "faithfulness": {
+    "n": 20,
+    "mean": 0.8875,
+    "interval": [
+     0.7625,
+     0.9875
+    ]
+   }
+  },
+  "pipeline": {
+   "nugget_recall": {
+    "n": 42,
+    "mean": 0.47817460317460314,
+    "interval": [
+     0.33531746031746035,
+     0.6190476190476191
+    ]
+   },
+   "faithfulness": {
+    "n": 29,
+    "mean": 0.8666666666666667,
+    "interval": [
+     0.7563218390804598,
+     0.9586206896551724
+    ]
+   }
+  },
+  "pipeline-unchecked": {
+   "nugget_recall": {
+    "n": 42,
+    "mean": 0.501984126984127,
+    "interval": [
+     0.35912698412698413,
+     0.6408730158730159
+    ]
+   },
+   "faithfulness": {
+    "n": 29,
+    "mean": 0.8436781609195402,
+    "interval": [
+     0.7241379310344828,
+     0.9448275862068966
+    ]
+   }
+  },
+  "v0": {
+   "nugget_recall": {
+    "n": 42,
+    "mean": 0.26785714285714285,
+    "interval": [
+     0.15079365079365079,
+     0.3948412698412698
+    ]
+   },
+   "faithfulness": {
+    "n": 32,
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}

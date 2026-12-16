@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"right to explanation\",\n  \"act\": \"gdpr\"\n,\n  \"ref\": \"Art. 22\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 9.92,
+ "input_tokens": 4313,
+ "output_tokens": 53
+}

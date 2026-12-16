@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"definition SME\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Annex to Recommendation (EU) 2025/1099\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 9.35,
+ "input_tokens": 2799,
+ "output_tokens": 65
+}

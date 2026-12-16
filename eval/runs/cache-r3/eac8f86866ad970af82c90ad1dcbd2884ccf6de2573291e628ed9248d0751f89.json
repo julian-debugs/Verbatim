@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"Article 50(3) AI Act\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Art. 50(3)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 10.17,
+ "input_tokens": 3422,
+ "output_tokens": 62
+}

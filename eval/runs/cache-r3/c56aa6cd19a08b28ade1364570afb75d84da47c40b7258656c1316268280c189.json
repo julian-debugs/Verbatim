@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"Article 14(4) AI Act\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Art. 14(4)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.38,
+ "input_tokens": 3577,
+ "output_tokens": 62
+}

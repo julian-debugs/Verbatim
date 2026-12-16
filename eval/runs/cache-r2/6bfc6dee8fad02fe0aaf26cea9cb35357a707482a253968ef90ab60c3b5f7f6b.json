@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"chatbot\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Art. 5(1)(c)\"\n,\n  \"description\": \"Why does Article 99 of the AI Act ban chatbots?\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 15.41,
+ "input_tokens": 4054,
+ "output_tokens": 70
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\"points\":[{\"reason\":\"Statement 1 mentions entry into force and statement 2 mentions 1 January 2025, but the required point specifies 2 August 2028.\",\"statements\":[],\"covered\":false}],\"statements\":[{\"reason\":\"Statement 1 has no quoted passages and makes claims not supported by any text.\",\"unsupported\":\"The entire statement is unsupported due to missing quotes.\",\"supported\":false},{\"reason\":\"Statement 2 has no quoted passages and makes claims not supported by any text.\",\"unsupported\":\"The entire statement is unsupported due to missing quotes.\",\"supported\":false}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 0.72,
+ "input_tokens": 437,
+ "output_tokens": 125
+}

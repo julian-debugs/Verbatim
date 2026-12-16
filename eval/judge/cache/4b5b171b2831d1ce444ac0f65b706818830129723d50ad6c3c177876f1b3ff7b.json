@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 6 covers the fine amount of up to EUR 35,000,000 or 7% of worldwide annual turnover for prohibitions in Article 5.\",\n      \"statements\": [\n        6\n      ],\n      \"covered\": true\n    },\n    {\n      \"reason\": \"None of the statements mention the fine for most obligations of providers, deployers and others up to EUR 15,000,000 or 3%.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"None of the statements mention supplying incorrect information up to EUR 7,500,000 or 1%.\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage fully supports statement 1.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"Statement 2 has no quoted passage.\",\n      \"unsupported\": \"The entire statement is unsupported because there are no quoted passages.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"The quoted passage supports statement 3.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage fully supports statement 4.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage fully supports statement 5.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage fully supports statement 6.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage fully supports statement 7.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 3.06,
+ "input_tokens": 1135,
+ "output_tokens": 446
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"Small companies are not automatically exempt from the EU AI Act if they deploy high-risk AI systems or act as AI service providers.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex I, point 1\",\n          \"quote\": \"AI system that is deployed in the context of an economic activity and is used for the purpose of providing a service or product to end users, including where the end users are not natural persons\"\n        },\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex I, point 2\",\n          \"quote\": \"AI system that is deployed in the context of an economic activity and is used for the purpose of providing a service or product to end users, including where the end users are not natural persons, where the AI system is used for the purpose of providing a service or product to end users, including where the end users are not natural persons\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The Act applies to all providers of AI systems, regardless of company size, unless the system falls outside the scope of the Act.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Article 3(1)\",\n          \"quote\": \"This Act applies to providers of AI systems and importers of AI systems, as well as users of AI systems, where the AI system is deployed in the context of an economic activity and is used for the purpose of providing a service or product to end users, including where the end users are not natural persons\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 20.48,
+ "input_tokens": 244,
+ "output_tokens": 388
+}

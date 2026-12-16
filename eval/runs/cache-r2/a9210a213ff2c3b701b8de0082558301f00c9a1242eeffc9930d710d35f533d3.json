@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"high-risk AI systems definition\",\n  \"act\": \"ai-act\",\n  \"ref\": \"Art. 1(2)(c)\"\n,\n  \"description\": \"Definition of high-risk AI systems\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.82,
+ "input_tokens": 953,
+ "output_tokens": 64
+}

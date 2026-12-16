@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"All elements of the definition including death/health harm, critical infrastructure disruption, fundamental rights obligations infringement, and property/environment harm are covered across statements 1, 2, 3, and 4.\",\n      \"statements\": [1, 2, 3, 4],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passages directly support the statement about death or serious harm to health.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage directly supports the disruption of critical infrastructure.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage directly supports the infringement of obligations under Union law intended to protect fundamental rights.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage directly supports serious harm to property or the environment.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 3.33,
+ "input_tokens": 576,
+ "output_tokens": 255
+}

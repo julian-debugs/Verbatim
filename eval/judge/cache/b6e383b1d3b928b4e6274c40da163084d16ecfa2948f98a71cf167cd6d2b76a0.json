@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 gives 2 December 2027, whereas the required point specifies 2 August 2028.\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage states 2 August 2028, but the statement claims 2 December 2027.\",\n      \"unsupported\": \"2 December 2027\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 0.88,
+ "input_tokens": 420,
+ "output_tokens": 131
+}

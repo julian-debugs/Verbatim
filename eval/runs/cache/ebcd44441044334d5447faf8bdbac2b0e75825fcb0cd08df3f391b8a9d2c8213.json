@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The maximum fine for violating the prohibitions in Article 5 of the AI Act is 30 million euros or 7% of global turnover, whichever is higher.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 50(1)\",\n          \"quote\": \"The administrative fines for infringements of this Chapter shall be as follows: (a) 30 million euros or 7 per cent of the average worldwide annual turnover of the preceding financial year, whichever is higher, for infringements of the prohibitions laid down in Article 5.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 8.58,
+ "input_tokens": 250,
+ "output_tokens": 169
+}

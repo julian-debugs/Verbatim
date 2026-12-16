@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"classify_risk\",\n  \"query\": \"AI system to rate residents by social behaviour and restrict access to public services\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.38,
+ "input_tokens": 406,
+ "output_tokens": 60
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\"points\":[{\"reason\":\"Statement 1 and 2 partially mention the elements of consent, but no statement covers the complete point including the reference to Art 4(11) and processing of personal data by a statement or clear affirmative action comprehensively as stated.\",\"statements\":[],\"covered\":false}],\"statements\":[{\"reason\":\"Statement 1 has no quoted passages to support it.\",\"unsupported\":\"The entire statement lacks support due to missing quotes.\",\"supported\":false},{\"reason\":\"Statement 2 has no quoted passages to support it.\",\"unsupported\":\"The entire statement lacks support due to missing quotes.\",\"supported\":false}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.09,
+ "input_tokens": 412,
+ "output_tokens": 127
+}

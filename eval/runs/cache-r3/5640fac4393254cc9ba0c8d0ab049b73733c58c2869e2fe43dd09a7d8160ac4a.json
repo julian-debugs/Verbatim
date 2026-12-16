@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"consent requirements\",\n  \"act\": \"gdpr\",\n  \"ref\": \"Art. 7\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 4.33,
+ "input_tokens": 817,
+ "output_tokens": 50
+}

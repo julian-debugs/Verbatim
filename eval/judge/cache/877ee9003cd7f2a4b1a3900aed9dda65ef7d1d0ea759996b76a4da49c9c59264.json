@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 mentions €30 million or 7%, but the point specifies up to EUR 35 000 000 or 7%.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"None of the statements mention EUR 15 000 000 or 3% for transparency or other obligations.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"None of the statements mention the GDPR fines of up to EUR 20 000 000 or 4%.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Statement 2 covers the GDPR fines of up to €10 million or 2% for obligations of controllers.\",\n      \"statements\": [\n        2\n      ],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"Statement 1 has no quoted passages to support its claims.\",\n      \"unsupported\": \"The entire statement is unsupported due to lack of quotes.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"Statement 2 has no quoted passages to support its claims.\",\n      \"unsupported\": \"The entire statement is unsupported due to lack of quotes.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"Statement 3 has no quoted passages to support its claims.\",\n      \"unsupported\": \"The entire statement is unsupported due to lack of quotes.\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.75,
+ "input_tokens": 626,
+ "output_tokens": 380
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The AI Act requires AI systems placed on the market in the EU to be registered in the Union database to ensure transparency and traceability of high-risk AI systems.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 60(1)\",\n          \"quote\": \"The Union database shall be established by the Commission to facilitate the registration of AI systems that are subject to the requirements of this Regulation.\"\n        },\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 60(2)\",\n          \"quote\": \"The responsible person of an AI system subject to the requirements of this Regulation shall register the AI system in the Union database.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 10.37,
+ "input_tokens": 247,
+ "output_tokens": 196
+}

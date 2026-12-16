@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"search_law\",\n  \"query\": \"exemption small company AI Act\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 4.28,
+ "input_tokens": 386,
+ "output_tokens": 52
+}

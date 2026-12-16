@@ -1,0 +1,9 @@
+{
+ "content": "{\"points\":[{\"reason\":\"The answer statements do not mention that the provider can be a public authority, agency or other body, nor the specific details about placing it on the market or putting it into service under its own name or trademark.\",\"statements\":[],\"covered\":false}], \"statements\":[{\"reason\":\"Statement 1 lacks any quoted passage supporting its claims.\",\"unsupported\":\"The entire statement is unsupported because no quotes were provided.\",\"supported\":false},{\"reason\":\"Statement 2 lacks any quoted passage supporting its claims.\",\"unsupported\":\"The entire statement is unsupported because no quotes were provided.\",\"supported\":false}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 0.92,
+ "input_tokens": 444,
+ "output_tokens": 124
+}

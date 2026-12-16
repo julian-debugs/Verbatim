@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The obligation under Article 4 of the AI Act applies from 2 February 2025.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 113(a)\",\n          \"quote\": \"Chapters I and II shall apply from 2 February 2025\"\n        }\n      ]\n    },\n    {\n      \"text\": \"Article 4 is part of Chapters I and II, which are subject to the application date specified in Article 113(a).\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 113(a)\",\n          \"quote\": \"Chapters I and II shall apply from 2 February 2025\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 16.33,
+ "input_tokens": 605,
+ "output_tokens": 219
+}

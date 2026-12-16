@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"high-risk AI systems\",\n  \"act\": \"gdpr\",\n  \"ref\": \"Art. 22(1)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.25,
+ "input_tokens": 1283,
+ "output_tokens": 54
+}

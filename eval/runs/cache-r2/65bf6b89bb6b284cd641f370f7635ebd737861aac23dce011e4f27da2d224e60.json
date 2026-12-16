@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"definition SME\",\n  \"act\": \"gdpr\"\n,\n  \"ref\": \"Annex to Recommendation 2003/361/EC\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.65,
+ "input_tokens": 2921,
+ "output_tokens": 62
+}

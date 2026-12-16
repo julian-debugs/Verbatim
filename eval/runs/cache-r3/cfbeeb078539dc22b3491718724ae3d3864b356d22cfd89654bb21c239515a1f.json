@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"risk_class\": \"high_risk\",\n  \"statements\": [\n    {\n      \"text\": \"The use of AI to evaluate learning outcomes is explicitly listed as a high-risk use case in Annex III.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III\",\n          \"quote\": \"AI systems intended to be used to evaluate learning outcomes, including when those outcomes are used to steer the learning process of natural persons in educational and vocational training institutions at all levels;\"\n        }\n      ]\n    },\n    {\n      \"text\": \"This use case falls under the 'Education and vocational training' category in Annex III, which defines high-risk systems.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III\",\n          \"quote\": \"(3) Education and vocational training:\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 32.11,
+ "input_tokens": 4792,
+ "output_tokens": 217
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\"points\": [{\"reason\": \"The answer claims every AI system must be registered, but the checklist specifies registration is only for high-risk AI systems in Annex III with an exception.\", \"statements\": [], \"covered\": false}], \"statements\": [{\"reason\": \"The statement lacks any quoted passages to support it.\", \"unsupported\": \"The entire statement lacks supporting quotes.\", \"supported\": false}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 0.8,
+ "input_tokens": 396,
+ "output_tokens": 80
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"search_law\",\n  \"query\": \"definition SME Recommendation 2003/361/EC\",\n  \"act\": \"gdpr\"\n,\n  \"ref\": \"\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 6.48,
+ "input_tokens": 3037,
+ "output_tokens": 59
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 states that the system is high-risk for grading student exams, which corresponds to evaluating learning outcomes under Annex III, point 3(b).\",\n      \"statements\": [\n        1\n      ],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The statement has no quoted passages to support it.\",\n      \"unsupported\": \"All parts lack support due to missing quotes.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"The statement has no quoted passages to support it.\",\n      \"unsupported\": \"All parts lack support due to missing quotes.\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 2.12,
+ "input_tokens": 406,
+ "output_tokens": 172
+}
