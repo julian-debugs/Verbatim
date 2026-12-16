@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"high-risk-ai-systems-instructions-use\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Art. 6\"\n,\n  \"description\": \"requirements-for-instructions-use\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 9.97,
+ "input_tokens": 1960,
+ "output_tokens": 65
+}

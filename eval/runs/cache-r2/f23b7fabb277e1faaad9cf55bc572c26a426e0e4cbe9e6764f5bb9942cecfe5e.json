@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"classify_risk\",\n  \"query\": \"hospital AI system triage emergency patients\",\n  \"act\": \"ai-act\"\n  ,\n  \"ref\": \"\"\n  ,\n  \"description\": \"A hospital uses an AI system to triage emergency patients.\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 6.22,
+ "input_tokens": 393,
+ "output_tokens": 67
+}

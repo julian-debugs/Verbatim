@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"right to explanation\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Art. 86(1)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 6.27,
+ "input_tokens": 4690,
+ "output_tokens": 56
+}

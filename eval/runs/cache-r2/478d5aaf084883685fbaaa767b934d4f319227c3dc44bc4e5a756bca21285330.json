@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": false,\n  \"statements\": [\n    {\n      \"text\": \"The provided sources do not list any specific harmonised standards published by CEN or CENELEC for the AI Act.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex IV, point 7\",\n          \"quote\": \"A list of the harmonised standards applied in full or in part the references of which have been published in the Official Journal of the European Union;\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 30.05,
+ "input_tokens": 4159,
+ "output_tokens": 131
+}

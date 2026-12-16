@@ -1,0 +1,9 @@
+{
+ "content": "{\"points\": [{\"reason\": \"Statement 1 matches the definition of consent in Article 4(11) of the GDPR.\", \"statements\": [1], \"covered\": true}], \"statements\": [{\"reason\": \"The statement matches the quoted passage regarding the definition of consent.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"The statement matches the quoted passage regarding affirmative acts.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"The statement matches the quoted passage on silence, pre-ticked boxes, and inactivity.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"The statement matches the quoted passage regarding processing purposes.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"The statement matches the quoted passage regarding freely given consent and contracts.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"The statement matches the quoted passage regarding separate consent for different operations.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"The statement matches the quoted passage regarding contracts and unnecessary consent.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"The statement matches the quoted passage regarding the right to withdraw consent.\", \"unsupported\": \"\", \"supported\": true}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.32,
+ "input_tokens": 1058,
+ "output_tokens": 254
+}

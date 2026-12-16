@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 explicitly classifies the AI system for filtering job applications as high-risk under the EU AI Act.\",\n      \"statements\": [1],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"Statement 1 has no quoted passage and therefore cannot be verified against quotes.\",\n      \"unsupported\": \"All parts of the statement are unsupported due to the lack of quotes.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"Statement 2 has no quoted passage and therefore cannot be verified against quotes.\",\n      \"unsupported\": \"All parts of the statement are unsupported due to the lack of quotes.\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 5.63,
+ "input_tokens": 401,
+ "output_tokens": 177
+}

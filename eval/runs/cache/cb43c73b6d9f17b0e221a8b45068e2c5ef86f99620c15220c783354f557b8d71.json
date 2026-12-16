@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"classify_risk\",\n  \"query\": \"monitor and evaluate the performance of its employees\",\n  \"act\": \"ai-act\",\n  \"ref\": \"\",\n  \"description\": \"AI system used to monitor and evaluate employee performance\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 4.35,
+ "input_tokens": 479,
+ "output_tokens": 60
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 explicitly covers the definition of a controller including natural or legal person, public authority, agency or other body determining purposes and means.\",\n      \"statements\": [1],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage matches statement 1 completely.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage matches statement 2 completely.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 2.66,
+ "input_tokens": 501,
+ "output_tokens": 143
+}

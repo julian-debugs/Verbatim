@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"The statements do not mention death, health harm, critical infrastructure disruption, fundamental rights infringements, or environmental harm as specified in the point.\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"Statement 1 has no quoted passages to support its claims.\",\n      \"unsupported\": \"The entire statement is unsupported because no quotes were provided.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"Statement 2 has no quoted passages to support its claims.\",\n      \"unsupported\": \"The entire statement is unsupported because no quotes were provided.\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.33,
+ "input_tokens": 442,
+ "output_tokens": 169
+}

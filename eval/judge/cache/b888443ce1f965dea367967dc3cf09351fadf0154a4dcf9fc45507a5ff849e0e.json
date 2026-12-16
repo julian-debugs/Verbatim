@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Point 1 is not mentioned in any of the statements.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Point 2 is not mentioned in any of the statements.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Point 3 is not mentioned in any of the statements.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Point 4 is not mentioned in any of the statements.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Point 5 is not mentioned in any of the statements.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Point 6 is not mentioned in any of the statements.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Point 7 is not mentioned in any of the statements.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Point 8 is not mentioned in any of the statements.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"Point 9 is not mentioned in any of the statements.\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage fully supports the statement.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage matches the statement.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage matches the statement.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.33,
+ "input_tokens": 716,
+ "output_tokens": 442
+}

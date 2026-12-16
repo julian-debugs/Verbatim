@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"Art. 27(1)\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Art. 27(1)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.66,
+ "input_tokens": 3621,
+ "output_tokens": 60
+}

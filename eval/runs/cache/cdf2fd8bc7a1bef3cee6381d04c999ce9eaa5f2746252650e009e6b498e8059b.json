@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"classify_risk\",\n  \"query\": \"AI system used by a school to grade exams of students\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"\"\n,\n  \"description\": \"AI system used by a school to grade exams of its students\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.66,
+ "input_tokens": 395,
+ "output_tokens": 70
+}

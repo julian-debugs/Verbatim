@@ -65,6 +65,22 @@ def cited_refs(row: dict[str, Any]) -> list[tuple[str, str]]:
     return list(dict.fromkeys(refs))
 
 
+def unchecked(row: dict[str, Any]) -> dict[str, Any]:
+    """A run row as it would be without the validator: every claim with every citation."""
+    abstention = row["abstention"]
+    return row | {
+        "statements": row["draft"],
+        "rejected": [],
+        "abstention": None if abstention == "no_valid_citation" else abstention,
+    }
+
+
+def quote_validity(row: dict[str, Any]) -> float | None:
+    """Share of the proposed quotes that are in the cited provision, None without quotes."""
+    checks = [not c["problem"] for s in row["draft"] for c in s["citations"]]
+    return sum(checks) / len(checks) if checks else None
+
+
 def score_row(row: dict[str, Any], question: Question) -> AnswerScores:
     return score_answer(
         cited_refs(row),

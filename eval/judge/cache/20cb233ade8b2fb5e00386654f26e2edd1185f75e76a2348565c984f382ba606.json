@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statements 1, 2, and 3 together cover all the listed components of a serious incident, including disruption of critical infrastructure, infringement of fundamental rights obligations, and harm to property or the environment, matching the definition.\",\n      \"statements\": [1, 2, 3],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage matches the statement exactly.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage matches the statement exactly.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage matches the statement exactly.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.29,
+ "input_tokens": 487,
+ "output_tokens": 197
+}

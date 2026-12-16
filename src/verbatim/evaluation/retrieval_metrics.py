@@ -6,6 +6,9 @@ chunk ("Art. 5(1)(a)" inside the chunk "Art. 5(1)"). The last case does not appl
 that hold only the text directly under an article or annex, or only the heading of an annex
 section, because their text does not include the provisions below them.
 
+A chunk of fixed length (`fixed_chunks`) holds parts of several provisions. It covers a gold
+reference if it holds text of it.
+
 Relevance is binary. A chunk earns a gain only for the first time it covers a gold reference,
 so a second chunk of the same provision adds nothing and nDCG stays within 0 to 1. The ideal
 ranking has one chunk per gold reference.
@@ -31,6 +34,8 @@ def _inside(inner: str, outer: str) -> bool:
 def covers(chunk: Chunk, gold: GoldRef) -> bool:
     if chunk.act != gold.act:
         return False
+    if chunk.covered:  # a chunk of fixed length holds text of several references
+        return any(_inside(ref, gold.ref) for ref in chunk.covered)
     if _inside(chunk.ref, gold.ref):
         return True
     return not _SHALLOW.match(chunk.ref) and _inside(gold.ref, chunk.ref)

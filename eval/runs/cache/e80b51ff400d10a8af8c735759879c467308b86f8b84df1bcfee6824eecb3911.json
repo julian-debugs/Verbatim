@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"Consent under the GDPR must be a freely given, specific, informed, and unambiguous indication of the data subject's wishes.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 4(11)\",\n          \"quote\": \"consent means any free, specific and informed indication of the data subject's wishes by which he or she signifies agreement to the processing of personal data relating to him or her.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The law requires that consent be given by an explicit declaration or an explicit opt-in action.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 4(11)\",\n          \"quote\": \"consent means any free, specific and informed indication of the data subject's wishes by which he or she signifies agreement to the processing of personal data relating to him or her.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 12.63,
+ "input_tokens": 241,
+ "output_tokens": 248
+}

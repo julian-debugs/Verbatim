@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"Art. 60(4) AI Act\",\n  \"act\": \"ai-act\",\n  \"ref\": \"Art. 60(4)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.65,
+ "input_tokens": 2548,
+ "output_tokens": 61
+}

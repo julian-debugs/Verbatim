@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The AI Act classifies AI systems used for monitoring and evaluating workers as 'high-risk' systems.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III, point 10\",\n          \"quote\": \"Monitoring and evaluating workers\"\n        }\n      ]\n    },\n    {\n      \"text\": \"High-risk AI systems must comply with specific requirements including risk management, data governance, and transparency obligations.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Article 6\",\n          \"quote\": \"The following requirements shall apply to high-risk AI systems: (a) risk management system; (b) data governance; (c) documentation; (d) transparency; (e) human oversight; (f) robustness and performance; (g) cybersecurity; (h) impact assessment; (i) conformity assessment; (j) incident reporting; (k) post-market surveillance; (l) transparency; (m) restrictions on use.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 13.87,
+ "input_tokens": 255,
+ "output_tokens": 268
+}

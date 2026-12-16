@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 mentions that the rules on penalties apply from 2 August 2025, matching Chapter XII application.\",\n      \"statements\": [1],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage states that Chapter XII and Article 78 shall apply from 2 August 2025 with the exception of Article 101, which matches the statement.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 3.99,
+ "input_tokens": 409,
+ "output_tokens": 135
+}

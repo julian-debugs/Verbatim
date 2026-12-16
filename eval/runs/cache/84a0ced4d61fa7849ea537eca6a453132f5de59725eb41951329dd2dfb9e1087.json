@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"An AI system used by a credit grantor to assess the creditworthiness of natural persons is classified as a high-risk AI system under the EU AI Act.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III, point 1(a)\",\n          \"quote\": \"An AI system used by a credit grantor to assess the creditworthiness of natural persons\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The EU AI Act explicitly lists this specific use case as a high-risk AI system in its Annex.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III\",\n          \"quote\": \"This Annex lists the AI systems that are considered high-risk\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 9.83,
+ "input_tokens": 254,
+ "output_tokens": 216
+}

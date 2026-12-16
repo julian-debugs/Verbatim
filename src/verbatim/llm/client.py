@@ -6,11 +6,12 @@ the provider and the status code only, never the request or the response body.
 
 import http.client
 import json
+import time
 import urllib.error
 import urllib.request
 from collections.abc import Callable, Mapping
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any, cast
 
 MAX_TOKENS = 4000
 TIMEOUT_SECONDS = 600.0  # a local model on a laptop can take minutes
@@ -43,6 +44,10 @@ class Completion:
     provider: str
     model: str
     finish_reason: str
+    # What the call cost, if known. Two completions with the same answer are equal.
+    seconds: float | None = field(default=None, compare=False)
+    input_tokens: int | None = field(default=None, compare=False)
+    output_tokens: int | None = field(default=None, compare=False)
 
 
 def request_body(provider: Provider, messages: Messages, schema: dict[str, Any]) -> dict[str, Any]:
@@ -87,15 +92,32 @@ def complete(
         headers["Authorization"] = f"Bearer {provider.api_key}"
     url = f"{provider.base_url.rstrip('/')}/chat/completions"
     body = json.dumps(request_body(provider, messages, schema)).encode()
+    start = time.perf_counter()
     status, response = transport(url, headers, body, TIMEOUT_SECONDS)
+    seconds = round(time.perf_counter() - start, 2)
     if status == 429 or status >= 500:
         raise ProviderUnavailableError(f"HTTP {status}")
     if status != 200:
         raise ProviderError(f"{provider.name}: HTTP {status}")
     try:
-        choice = json.loads(response)["choices"][0]
+        data = json.loads(response)
+        choice = data["choices"][0]
         content = choice["message"]["content"]
         finish = str(choice.get("finish_reason"))
     except (ValueError, LookupError, TypeError, AttributeError):
         raise ProviderError(f"{provider.name}: unexpected response format") from None
-    return Completion(str(content or ""), provider.name, provider.model, finish)
+    usage: Any = data.get("usage")
+    return Completion(
+        str(content or ""),
+        provider.name,
+        provider.model,
+        finish,
+        seconds,
+        _count(usage, "prompt_tokens"),
+        _count(usage, "completion_tokens"),
+    )
+
+
+def _count(usage: Any, key: str) -> int | None:
+    value: Any = cast("dict[str, Any]", usage).get(key) if isinstance(usage, dict) else None
+    return value if isinstance(value, int) else None

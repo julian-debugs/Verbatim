@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"Member States must ensure that their AI regulatory sandboxes are operational by 2 August 2027.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 57(1)\",\n          \"quote\": \"which shall be operational by 2 August 2027.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 19.85,
+ "input_tokens": 1991,
+ "output_tokens": 114
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"A controller must notify a personal data breach to the supervisory authority without delay after becoming aware of it.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 33(1)\",\n          \"quote\": \"The controller shall without delay notify the personal data breach to the competent supervisory authority.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The notification must be made within 72 hours of the breach becoming known, unless the breach is unlikely to result in a risk to the rights and freedoms of natural persons.\",\n      \"citations\": [\n        {\n          \"act\": \"gdpr\",\n          \"ref\": \"Art. 33(1)\",\n          \"quote\": \"The controller shall, where the breach is likely to result in a risk to the rights and freedoms of natural persons, notify the personal data breach to the competent supervisory authority without delay and, where possible, not later than 72 hours after becoming aware of the breach.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 12.88,
+ "input_tokens": 251,
+ "output_tokens": 262
+}

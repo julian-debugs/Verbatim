@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The obligations for providers of general-purpose AI models apply from the date the EU AI Act enters into force.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 60(1)\",\n          \"quote\": \"This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"Providers of general-purpose AI models must comply with the obligations set out in Chapter IV of the Act.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 60(2)\",\n          \"quote\": \"The obligations set out in Chapter IV apply to providers of general-purpose AI models.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 13.29,
+ "input_tokens": 244,
+ "output_tokens": 230
+}

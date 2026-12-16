@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 and Statement 2 both state that Chapter I, which contains Article 4, applies from 2 February 2025.\",\n      \"statements\": [1, 2],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage states that Chapters I and II shall apply from 2 February 2025, which supports the statement.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage supports the application date and the statement correctly links Article 4 to Chapter I.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 2.35,
+ "input_tokens": 434,
+ "output_tokens": 175
+}

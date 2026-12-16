@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"A conformity assessment is required for high-risk AI systems, but not all AI systems are classified as high-risk.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Recital 123\",\n          \"quote\": \"In order to ensure a high level of trustworthiness of high-risk AI systems, those systems should be subject to a conformity assessment prior to their placing on the market or putting into service.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"Conformity assessment for high-risk AI systems is generally carried out by the provider under its own responsibility, with the only exception being AI systems intended to be used for biometrics.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Recital 125\",\n          \"quote\": \"Therefore, the conformity assessment of such systems should be carried out as a general rule by the provider under its own responsibility, with the only exception of AI systems intended to be used for biometrics.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The specific interests and needs of SMEs, including start-ups, should be taken into account when setting the fees for conformity assessment.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 62(2)\",\n          \"quote\": \"The specific interests and needs of the SME providers, including start-ups, shall be taken into account when setting the fees for conformity assessment under Article 43, reducing those fees proportionately to their size, market size and other relevant indicators.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 39.5,
+ "input_tokens": 3308,
+ "output_tokens": 401
+}

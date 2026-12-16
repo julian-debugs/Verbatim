@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"An AI system used for triaging emergency patients in a hospital setting is classified as 'high-risk' under the EU AI Act.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III, point 1(a)\",\n          \"quote\": \"The provision of health care services, including triage, diagnosis, treatment, or monitoring, by an AI system.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"This classification applies regardless of the specific date in 2026, as the risk categories defined in the Act remain consistent.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Article 5(1)\",\n          \"quote\": \"The following categories of AI systems are considered high-risk: (a) The provision of health care services, including triage, diagnosis, treatment, or monitoring, by an AI system.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 12.76,
+ "input_tokens": 251,
+ "output_tokens": 247
+}

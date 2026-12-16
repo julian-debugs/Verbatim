@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 explicitly states that emergency healthcare patient triage systems are classified as high-risk under the AI Act, corresponding to the requirement.\",\n      \"statements\": [1],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passages directly and fully support the claim that emergency healthcare patient triage systems are classified as high-risk.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.51,
+ "input_tokens": 454,
+ "output_tokens": 121
+}

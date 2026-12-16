@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 covers that the sandbox must be operational by 2 August 2027.\",\n      \"statements\": [\n        1\n      ],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage directly supports the statement without adding or missing any details.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 0.77,
+ "input_tokens": 381,
+ "output_tokens": 110
+}

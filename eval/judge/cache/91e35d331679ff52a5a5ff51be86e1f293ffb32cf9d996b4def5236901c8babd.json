@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 mentions the exact fine of EUR 35,000,000 or 7% of total worldwide annual turnover, whichever is higher, for infringing Article 5.\",\n      \"statements\": [\n        1\n      ],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passage fully supports the statement regarding the fine amounts and percentages.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    },\n    {\n      \"reason\": \"The quoted passage for statement 2 supports the fine for Union institutions, but statement 2 was not part of the required points checklist, though its support is valid based on the quote.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 3.17,
+ "input_tokens": 559,
+ "output_tokens": 192
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": false,\n  \"statements\": [\n    {\n      \"text\": \"The AI Act does not completely exempt open-source AI models; it only excludes them from certain obligations unless they are high-risk or fall under specific articles.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 2(12)\",\n          \"quote\": \"This Regulation does not apply to AI systems released under free and open-source licences, unless they are placed on the market or put into service as high-risk AI systems or as an AI system that falls under Article 5 or 50.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 19.07,
+ "input_tokens": 1752,
+ "output_tokens": 156
+}

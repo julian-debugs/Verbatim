@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The use of AI to grade student exams in a school setting is classified as a high-risk activity under the EU AI Act.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III, point 1(a)\",\n          \"quote\": \"the provision of educational services, including the grading of students' work\"\n        }\n      ]\n    },\n    {\n      \"text\": \"This classification applies regardless of the specific date, as the risk class is defined by the nature of the application in the Annex.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III, point 1(a)\",\n          \"quote\": \"the provision of educational services, including the grading of students' work\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 11.33,
+ "input_tokens": 253,
+ "output_tokens": 216
+}

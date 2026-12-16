@@ -12,6 +12,7 @@ for example Art. 5(1) at its points, and each part repeats the lead-in. Text wit
 level stays whole, and so does a recital, which has no structure to split at (ADR 0009).
 """
 
+import statistics
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass
 
@@ -37,10 +38,15 @@ class Chunk:
     ref: str
     context: str
     text: str
+    # Only for chunks of fixed length, which cut across the structure: every reference they
+    # hold text of, and a number that keeps their ids apart.
+    covered: tuple[str, ...] = ()
+    part: int = 0
 
     @property
     def id(self) -> str:
-        return f"{self.act} {self.ref}"
+        suffix = f" #{self.part}" if self.part else ""
+        return f"{self.act} {self.ref}{suffix}"
 
     @property
     def index_text(self) -> str:
@@ -150,4 +156,48 @@ def build_chunks(documents: Iterable[Document], as_of: str) -> list[Chunk]:
     for doc in select_documents(list(documents), as_of):
         consolidated = doc.status == "consolidated"
         chunks.extend(chunk_document(doc, structure=consolidated, recitals=not consolidated))
+    return chunks
+
+
+def mean_words(documents: Iterable[Document], as_of: str) -> int:
+    """The mean length of the structured article and annex chunks, without their context."""
+    chunks = build_chunks(documents, as_of)
+    return round(statistics.mean(len(c.text.split()) for c in chunks if "Recital" not in c.ref))
+
+
+def _words(doc: Document) -> Iterable[tuple[str, str]]:
+    """Every word of the text in document order, with the reference it belongs to."""
+    if doc.status == "consolidated":
+        for article in doc.articles:
+            for block in article.blocks:
+                ref = article_ref(article.number, block.path)
+                yield from ((w, ref) for w in render_blocks([block]).split())
+        for annex in doc.annexes:
+            for block in annex.blocks:
+                ref = annex_ref(annex.number, block.path)
+                yield from ((w, ref) for w in render_blocks([block]).split())
+    else:
+        for recital in doc.recitals:
+            yield from ((w, recital_ref(recital.number)) for w in recital.text.split())
+
+
+def fixed_chunks(
+    documents: Iterable[Document], as_of: str, *, words: int, overlap: int
+) -> list[Chunk]:
+    """Chunks of `words` words that ignore the legal structure, for comparison (ADR 0012).
+
+    The windows run across paragraphs and articles and carry no titles, only the name of the
+    act. The texts are the same as in `build_chunks`.
+    """
+    chunks: list[Chunk] = []
+    for doc in select_documents(list(documents), as_of):
+        stream = list(_words(doc))
+        for start in range(0, len(stream), words - overlap):
+            window = stream[start : start + words]
+            covered = tuple(dict.fromkeys(ref for _, ref in window))
+            text = " ".join(word for word, _ in window)
+            part = len(chunks) + 1
+            chunks.append(Chunk(doc.act, covered[0], ACT_NAMES[doc.act], text, covered, part))
+            if start + words >= len(stream):
+                break
     return chunks

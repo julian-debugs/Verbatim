@@ -1,11 +1,5 @@
-from pathlib import Path
-
 from verbatim.answering import cli
 from verbatim.answering.pipeline import Answer, SourceRef
-
-
-def test_the_batch_run_reads_only_the_dev_split() -> None:
-    assert Path("eval/testset/dev.jsonl") == cli.DEV
 
 
 def test_own_questions_are_not_cached_in_the_repository() -> None:

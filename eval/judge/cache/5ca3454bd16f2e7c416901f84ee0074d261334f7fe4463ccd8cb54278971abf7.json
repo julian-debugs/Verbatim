@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"The statements discuss that small companies are not exempt and size does not matter, which matches the point.\",\n      \"statements\": [1, 2],\n      \"covered\": true\n    },\n    {\n      \"reason\": \"None of the statements mention Member States supporting SMEs or regulatory sandboxes.\",\n      \"statements\": [],\n      \"covered\": false\n    },\n    {\n      \"reason\": \"None of the statements contain a legal disclaimer.\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The statement has no quoted passages to support it.\",\n      \"unsupported\": \"Small companies are not automatically exempt from the EU AI Act if they deploy high-risk AI systems or act as AI service providers.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"The statement has no quoted passages to support it.\",\n      \"unsupported\": \"The Act applies to all providers of AI systems, regardless of company size, unless the system falls outside the scope of the Act.\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.78,
+ "input_tokens": 457,
+ "output_tokens": 263
+}

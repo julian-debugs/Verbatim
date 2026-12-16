@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"finish\",\n  \"query\": \"AI system to filter job applications before a recruiter sees them\",\n  \"act\": \"any\",\n  \"ref\": \"\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 4.7,
+ "input_tokens": 1428,
+ "output_tokens": 51
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"Annex III\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Annex III\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 6.61,
+ "input_tokens": 2525,
+ "output_tokens": 52
+}

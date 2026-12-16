@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The AI Act imposes fines of up to €30 million or 7% of global annual turnover for serious violations of obligations regarding high-risk AI systems.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 50(1)\",\n          \"quote\": \"The competent supervisory authority shall impose an administrative fine of up to 30 000 000 EUR or up to 7 % of the average worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The AI Act imposes fines of up to €7.5 million or 1% of global annual turnover for less serious violations related to high-risk AI systems.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 50(2)\",\n          \"quote\": \"The competent supervisory authority shall impose an administrative fine of up to 7 500 000 EUR or up to 1 % of the average worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The AI Act imposes fines of up to €15 million or 2% of global annual turnover for violations concerning general-purpose AI models and providers of AI systems.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 50(3)\",\n          \"quote\": \"The competent supervisory authority shall impose an administrative fine of up to 15 000 000 EUR or up to 2 % of the average worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 23.05,
+ "input_tokens": 241,
+ "output_tokens": 439
+}

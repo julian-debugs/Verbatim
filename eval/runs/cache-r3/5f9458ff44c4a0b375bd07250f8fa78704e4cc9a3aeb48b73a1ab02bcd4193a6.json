@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"Annex III declaration of conformity\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Annex III\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 3.45,
+ "input_tokens": 1955,
+ "output_tokens": 55
+}

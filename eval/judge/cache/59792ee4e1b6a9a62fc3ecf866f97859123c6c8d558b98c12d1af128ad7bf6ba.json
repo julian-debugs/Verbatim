@@ -1,0 +1,9 @@
+{
+ "content": "{\"points\": [{\"reason\": \"The point states that the AI system is high-risk because Annex III lists emergency healthcare patient triage systems, which is covered by statement 1 and 2.\", \"statements\": [1, 2], \"covered\": true}], \"statements\": [{\"reason\": \"Statement 1 is fully supported by the quoted passage regarding emergency healthcare patient triage systems being high-risk.\", \"unsupported\": \"\", \"supported\": true}, {\"reason\": \"Statement 2 is fully supported by the quoted passage specifically mentioning emergency healthcare patient triage systems.\", \"unsupported\": \"\", \"supported\": true}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.3,
+ "input_tokens": 492,
+ "output_tokens": 123
+}

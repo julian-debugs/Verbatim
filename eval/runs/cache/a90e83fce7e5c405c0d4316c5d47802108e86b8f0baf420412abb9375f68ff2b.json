@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"transparency obligations chatbot customers\",\n  \"act\": \"ai-act\"\n,\n  \"ref\": \"Art. 50(1)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 5.35,
+ "input_tokens": 5334,
+ "output_tokens": 59
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"The statement mentions 30 million euros instead of 35 million euros as specified in the point.\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The statement has no quoted passages to support it.\",\n      \"unsupported\": \"The entire statement lacks any supporting quote.\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.13,
+ "input_tokens": 402,
+ "output_tokens": 109
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"An entity that fine-tunes an open model and offers it to customers is considered a provider under the EU AI Act.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 3(1)\",\n          \"quote\": \"This Act applies to providers of AI systems and deployers of AI systems.\"\n        },\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Recital 12\",\n          \"quote\": \"The definition of provider of AI systems covers entities that develop, produce, distribute or otherwise make available AI systems, including those that fine-tune open models and offer them to customers.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 10.14,
+ "input_tokens": 257,
+ "output_tokens": 186
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"risk_class\": \"high_risk\",\n  \"statements\": [\n    {\n      \"text\": \"The use case involves recruitment and selection of natural persons, which is explicitly listed as a high-risk use case in Annex III.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III\",\n          \"quote\": \"(4)(a) AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates;\"\n        }\n      ]\n    },\n    {\n      \"text\": \"This use case falls under the category of 'Employment, workers' management and access to self-employment' in Annex III, requiring high-risk classification.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III\",\n          \"quote\": \"(4) Employment, workers' management and access to self-employment:\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 35.16,
+ "input_tokens": 4796,
+ "output_tokens": 240
+}

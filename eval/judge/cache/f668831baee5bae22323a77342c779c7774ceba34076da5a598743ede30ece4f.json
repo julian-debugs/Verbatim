@@ -1,0 +1,9 @@
+{
+ "content": "{\"points\": [{\"reason\": \"Statement 1 addresses the classification of AI systems monitoring and evaluating workers as high-risk.\", \"statements\": [1], \"covered\": true}], \"statements\": [{\"reason\": \"Statement 1 has no quotes provided to support it.\", \"unsupported\": \"The entire statement is unsupported due to missing quotes.\", \"supported\": false}, {\"reason\": \"Statement 2 has no quotes provided to support it.\", \"unsupported\": \"The entire statement is unsupported due to missing quotes.\", \"supported\": false}]}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 3.68,
+ "input_tokens": 409,
+ "output_tokens": 109
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 explicitly states that the GDPR applies from 25 May 2018.\",\n      \"statements\": [\n        1\n      ],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"Statement 1 lacks any quoted passages, so it cannot be supported by quotes.\",\n      \"unsupported\": \"The entire statement is unsupported due to missing quotes.\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 0.81,
+ "input_tokens": 342,
+ "output_tokens": 122
+}

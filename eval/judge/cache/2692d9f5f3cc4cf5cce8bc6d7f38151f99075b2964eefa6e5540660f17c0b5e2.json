@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 2 explicitly states that the obligations for high-risk AI systems covered by Annex I apply from 2 August 2028.\",\n      \"statements\": [\n        2\n      ],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quote refers to Article 6(2) and Annex III, whereas the statement refers to Annex I and Article 6(2) is missing.\",\n      \"unsupported\": \"Article 6(2) and Annex III\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"The quoted passage matches the statement completely.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.28,
+ "input_tokens": 487,
+ "output_tokens": 179
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"check_date\",\n  \"query\": \"obligations providers general-purpose AI models apply\",\n  \"act\": \"ai-act\",\n  \"ref\": \"Art. 53(1)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 9.04,
+ "input_tokens": 1918,
+ "output_tokens": 59
+}

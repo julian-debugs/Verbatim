@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"risk_class\": \"high_risk\",\n  \"statements\": [\n    {\n      \"text\": \"The use case falls under 'emergency healthcare patient triage systems' listed in Annex III.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III\",\n          \"quote\": \"(5)(d) AI systems intended to evaluate and classify emergency calls by natural persons or to be used to dispatch, or to establish priority in the dispatching of, emergency first response services, including by police, firefighters and medical aid, as well as of emergency healthcare patient triage systems.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"This system is high-risk because it is listed in Annex III, which overrides the general exclusions for preparatory tasks in Article 6(3).\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Art. 6\",\n          \"quote\": \"(2) In addition to the high-risk AI systems referred to in paragraph 1, AI systems referred to in Annex III shall be considered to be high-risk.\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 18.88,
+ "input_tokens": 4792,
+ "output_tokens": 271
+}

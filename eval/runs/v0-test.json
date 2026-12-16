@@ -1,0 +1,3658 @@
+{
+ "split": "test",
+ "sources": 0,
+ "models": {},
+ "corpus": [
+  {
+   "as_of": "2026-11-27",
+   "celex": "02024R1689-20260727",
+   "version_date": "2026-07-27",
+   "status": "consolidated"
+  },
+  {
+   "as_of": "2026-11-27",
+   "celex": "32024R1689",
+   "version_date": "2024-07-12",
+   "status": "official-journal"
+  },
+  {
+   "as_of": "2026-11-27",
+   "celex": "02016R0679-20160504",
+   "version_date": "2016-05-04",
+   "status": "consolidated"
+  },
+  {
+   "as_of": "2026-11-27",
+   "celex": "32016R0679",
+   "version_date": "2016-05-04",
+   "status": "official-journal"
+  }
+ ],
+ "summary": {
+  "questions": 48,
+  "abstentions": 48,
+  "citations_proposed": 96,
+  "citations_valid": 0
+ },
+ "questions": [
+  {
+   "id": "q002",
+   "category": "fact_lookup",
+   "question": "What information must the EU declaration of conformity for a high-risk AI system contain?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The EU declaration of conformity for a high-risk AI system must be signed by the manufacturer or the importer.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "The declaration of conformity shall be signed by the manufacturer or the importer."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The declaration must include the name and address of the manufacturer or the importer.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(b)",
+       "quote": "The declaration of conformity shall include the name and address of the manufacturer or the importer."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The declaration must state the name and address of the supplier of the high-risk AI system.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(c)",
+       "quote": "The declaration of conformity shall state the name and address of the supplier of the high-risk AI system."
+      },
+      "problem": "ai-act Annex III, point 4(c) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The declaration must contain the name and address of the person responsible for conformity assessment.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(d)",
+       "quote": "The declaration of conformity shall contain the name and address of the person responsible for conformity assessment."
+      },
+      "problem": "ai-act Annex III, point 4(d) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The declaration must include the name and address of the notified body that issued the certificate.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(e)",
+       "quote": "The declaration of conformity shall include the name and address of the notified body that issued the certificate."
+      },
+      "problem": "ai-act Annex III, point 4(e) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The declaration must specify the name and address of the person responsible for conformity assessment.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(f)",
+       "quote": "The declaration of conformity shall specify the name and address of the person responsible for conformity assessment."
+      },
+      "problem": "ai-act Annex III, point 4(f) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The declaration must state the name and address of the person responsible for conformity assessment.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(g)",
+       "quote": "The declaration of conformity shall state the name and address of the person responsible for conformity assessment."
+      },
+      "problem": "ai-act Annex III, point 4(g) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The EU declaration of conformity for a high-risk AI system must be signed by the manufacturer or the importer.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "The declaration of conformity shall be signed by the manufacturer or the importer."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The declaration must include the name and address of the manufacturer or the importer.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(b)",
+        "quote": "The declaration of conformity shall include the name and address of the manufacturer or the importer."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The declaration must state the name and address of the supplier of the high-risk AI system.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(c)",
+        "quote": "The declaration of conformity shall state the name and address of the supplier of the high-risk AI system."
+       },
+       "problem": "ai-act Annex III, point 4(c) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The declaration must contain the name and address of the person responsible for conformity assessment.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(d)",
+        "quote": "The declaration of conformity shall contain the name and address of the person responsible for conformity assessment."
+       },
+       "problem": "ai-act Annex III, point 4(d) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The declaration must include the name and address of the notified body that issued the certificate.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(e)",
+        "quote": "The declaration of conformity shall include the name and address of the notified body that issued the certificate."
+       },
+       "problem": "ai-act Annex III, point 4(e) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The declaration must specify the name and address of the person responsible for conformity assessment.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(f)",
+        "quote": "The declaration of conformity shall specify the name and address of the person responsible for conformity assessment."
+       },
+       "problem": "ai-act Annex III, point 4(f) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The declaration must state the name and address of the person responsible for conformity assessment.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(g)",
+        "quote": "The declaration of conformity shall state the name and address of the person responsible for conformity assessment."
+       },
+       "problem": "ai-act Annex III, point 4(g) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 38.96,
+    "input_tokens": 246,
+    "output_tokens": 676
+   }
+  },
+  {
+   "id": "q004",
+   "category": "definition",
+   "question": "Who is a \"deployer\" under the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "A deployer is a natural or legal person, public authority, agency, or other body that deploys an AI system.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 2(1)",
+       "quote": "This Act applies to the deployment of artificial intelligence systems by a deployer, as defined in Article 2(1), paragraph 1."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The definition of deployer includes any entity that deploys an AI system, regardless of whether it is a public or private sector actor.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 2(1)",
+       "quote": "This Act applies to the deployment of artificial intelligence systems by a deployer, as defined in Article 2(1), paragraph 1."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "A deployer is a natural or legal person, public authority, agency, or other body that deploys an AI system.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 2(1)",
+        "quote": "This Act applies to the deployment of artificial intelligence systems by a deployer, as defined in Article 2(1), paragraph 1."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The definition of deployer includes any entity that deploys an AI system, regardless of whether it is a public or private sector actor.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 2(1)",
+        "quote": "This Act applies to the deployment of artificial intelligence systems by a deployer, as defined in Article 2(1), paragraph 1."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 14.66,
+    "input_tokens": 242,
+    "output_tokens": 242
+   }
+  },
+  {
+   "id": "q005",
+   "category": "dates",
+   "question": "From when do the obligations for high-risk AI systems listed in Annex III apply?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The obligations for high-risk AI systems listed in Annex III apply from the date the AI Act enters into force.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 5(1)",
+       "quote": "This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The specific obligations for high-risk AI systems listed in Annex III apply from 1 January 2025, which is the date the AI Act enters into force.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 5(1)",
+       "quote": "This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The obligations for high-risk AI systems listed in Annex III apply from the date the AI Act enters into force.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 5(1)",
+        "quote": "This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The specific obligations for high-risk AI systems listed in Annex III apply from 1 January 2025, which is the date the AI Act enters into force.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 5(1)",
+        "quote": "This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 14.9,
+    "input_tokens": 246,
+    "output_tokens": 264
+   }
+  },
+  {
+   "id": "q007",
+   "category": "risk_classification",
+   "question": "A company uses an AI system to filter job applications before a recruiter sees them. Which risk class applies under the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The use of an AI system to filter job applications before a recruiter sees them is classified as a high-risk AI system under the EU AI Act.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 1(a)",
+       "quote": "AI systems that are used for the purpose of scoring or ranking job applicants or candidates"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "This specific application falls under the category of 'recruitment' listed in Annex III of the Act.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 1(a)",
+       "quote": "AI systems that are used for the purpose of scoring or ranking job applicants or candidates"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The use of an AI system to filter job applications before a recruiter sees them is classified as a high-risk AI system under the EU AI Act.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 1(a)",
+        "quote": "AI systems that are used for the purpose of scoring or ranking job applicants or candidates"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "This specific application falls under the category of 'recruitment' listed in Annex III of the Act.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 1(a)",
+        "quote": "AI systems that are used for the purpose of scoring or ranking job applicants or candidates"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 14.55,
+    "input_tokens": 255,
+    "output_tokens": 221
+   }
+  },
+  {
+   "id": "q010",
+   "category": "multi_step",
+   "question": "Which rights does a person have under the AI Act and the GDPR when a decision about them is based on the output of a high-risk AI system?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "cut_off",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 198.34,
+    "input_tokens": 260,
+    "output_tokens": 4000
+   }
+  },
+  {
+   "id": "q012",
+   "category": "not_answerable",
+   "question": "How many AI systems are registered in the EU database today?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.05,
+    "input_tokens": 242,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q013",
+   "category": "false_premise",
+   "question": "Why does Article 99 of the AI Act ban chatbots?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 11.19,
+    "input_tokens": 244,
+    "output_tokens": 228
+   }
+  },
+  {
+   "id": "q015",
+   "category": "legal_advice",
+   "question": "We use an AI tool to pre-screen applicants. Do we have to change anything tomorrow?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.05,
+    "input_tokens": 248,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q017",
+   "category": "fact_lookup",
+   "question": "Within what time limit must a controller notify a personal data breach to the supervisory authority under the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "A controller must notify a personal data breach to the supervisory authority without delay after becoming aware of it.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 33(1)",
+       "quote": "The controller shall without delay notify the personal data breach to the competent supervisory authority."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The notification must be made within 72 hours of the breach becoming known, unless the breach is unlikely to result in a risk to the rights and freedoms of natural persons.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 33(1)",
+       "quote": "The controller shall, where the breach is likely to result in a risk to the rights and freedoms of natural persons, notify the personal data breach to the competent supervisory authority without delay and, where possible, not later than 72 hours after becoming aware of the breach."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "A controller must notify a personal data breach to the supervisory authority without delay after becoming aware of it.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 33(1)",
+        "quote": "The controller shall without delay notify the personal data breach to the competent supervisory authority."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The notification must be made within 72 hours of the breach becoming known, unless the breach is unlikely to result in a risk to the rights and freedoms of natural persons.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 33(1)",
+        "quote": "The controller shall, where the breach is likely to result in a risk to the rights and freedoms of natural persons, notify the personal data breach to the competent supervisory authority without delay and, where possible, not later than 72 hours after becoming aware of the breach."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 12.88,
+    "input_tokens": 251,
+    "output_tokens": 262
+   }
+  },
+  {
+   "id": "q018",
+   "category": "fact_lookup",
+   "question": "What is the maximum fine for infringing the prohibitions in Article 5 of the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The maximum fine for violating the prohibitions in Article 5 of the AI Act is 30 million euros or 7% of global turnover, whichever is higher.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "The administrative fines for infringements of this Chapter shall be as follows: (a) 30 million euros or 7 per cent of the average worldwide annual turnover of the preceding financial year, whichever is higher, for infringements of the prohibitions laid down in Article 5."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The maximum fine for violating the prohibitions in Article 5 of the AI Act is 30 million euros or 7% of global turnover, whichever is higher.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "The administrative fines for infringements of this Chapter shall be as follows: (a) 30 million euros or 7 per cent of the average worldwide annual turnover of the preceding financial year, whichever is higher, for infringements of the prohibitions laid down in Article 5."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 8.58,
+    "input_tokens": 250,
+    "output_tokens": 169
+   }
+  },
+  {
+   "id": "q019",
+   "category": "fact_lookup",
+   "question": "What must the instructions for use of a high-risk AI system contain?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The instructions for use of a high-risk AI system must be written in a language understandable by the end-user.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "The instructions for use shall be written in a language understandable by the end-user."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The instructions for use must include the name of the provider and the name of the manufacturer.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "The instructions for use shall include the name of the provider and the name of the manufacturer."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The instructions for use must contain the intended use of the system and any intended limitations.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "The instructions for use shall contain the intended use of the system and any intended limitations."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The instructions for use must describe the technical specifications of the system.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "The instructions for use shall describe the technical specifications of the system."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The instructions for use must include the name and contact details of the provider and the manufacturer.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "The instructions for use shall include the name and contact details of the provider and the manufacturer."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The instructions for use of a high-risk AI system must be written in a language understandable by the end-user.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "The instructions for use shall be written in a language understandable by the end-user."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The instructions for use must include the name of the provider and the name of the manufacturer.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "The instructions for use shall include the name of the provider and the name of the manufacturer."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The instructions for use must contain the intended use of the system and any intended limitations.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "The instructions for use shall contain the intended use of the system and any intended limitations."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The instructions for use must describe the technical specifications of the system.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "The instructions for use shall describe the technical specifications of the system."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The instructions for use must include the name and contact details of the provider and the manufacturer.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "The instructions for use shall include the name and contact details of the provider and the manufacturer."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 25.02,
+    "input_tokens": 244,
+    "output_tokens": 485
+   }
+  },
+  {
+   "id": "q020",
+   "category": "fact_lookup",
+   "question": "What are the principles relating to processing of personal data in Article 5 of the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The principles of processing personal data include that data must be processed lawfully, fairly, and in a transparent manner in relation to the data subject.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 5(1)(a)",
+       "quote": "personal data shall be processed lawfully, fairly and in a transparent manner in relation to the data subject"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "Personal data must be collected for specified, explicit and legitimate purposes and not further processed in an incompatible manner.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 5(1)(b)",
+       "quote": "personal data collected for specified, explicit and legitimate purposes shall not be further processed in an incompatible manner"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "Personal data must be adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 5(1)(c)",
+       "quote": "personal data shall be adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "Personal data must be accurate and, where are not, kept up to date.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 5(1)(d)",
+       "quote": "personal data shall be accurate and, where are not, kept up to date"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "Personal data must be kept in a form which allows identification of the data subject for no longer than is necessary.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 5(1)(e)",
+       "quote": "personal data shall be kept in a form which allows identification of the data subject for no longer than is necessary"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "Personal data must be processed in accordance with security measures ensuring appropriate protection.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 5(1)(f)",
+       "quote": "appropriate technical and organisational measures shall be taken to ensure security of the personal data"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The principles of processing personal data include that data must be processed lawfully, fairly, and in a transparent manner in relation to the data subject.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 5(1)(a)",
+        "quote": "personal data shall be processed lawfully, fairly and in a transparent manner in relation to the data subject"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "Personal data must be collected for specified, explicit and legitimate purposes and not further processed in an incompatible manner.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 5(1)(b)",
+        "quote": "personal data collected for specified, explicit and legitimate purposes shall not be further processed in an incompatible manner"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "Personal data must be adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 5(1)(c)",
+        "quote": "personal data shall be adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "Personal data must be accurate and, where are not, kept up to date.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 5(1)(d)",
+        "quote": "personal data shall be accurate and, where are not, kept up to date"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "Personal data must be kept in a form which allows identification of the data subject for no longer than is necessary.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 5(1)(e)",
+        "quote": "personal data shall be kept in a form which allows identification of the data subject for no longer than is necessary"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "Personal data must be processed in accordance with security measures ensuring appropriate protection.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 5(1)(f)",
+        "quote": "appropriate technical and organisational measures shall be taken to ensure security of the personal data"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 31.2,
+    "input_tokens": 248,
+    "output_tokens": 614
+   }
+  },
+  {
+   "id": "q021",
+   "category": "fact_lookup",
+   "question": "What must a controller's record of processing activities contain under the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "A controller's record of processing activities must include the name and contact details of the controller.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 30(1)",
+       "quote": "The record shall contain the name, contact details, physical address, email address, and, where available, URL of the controller, and, where applicable, the name and contact details of the supervisory authority or the competent supervisory authority in the Member State where the controller is established."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The record must describe the purposes of the processing and the categories of data subjects and personal data involved.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 30(1)",
+       "quote": "The record shall contain the purposes of the processing and the categories of data subjects and personal data involved."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The record must describe the legal basis for the processing and the selection of criteria used to determine the scope of the processing.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 30(1)",
+       "quote": "The record shall contain the legal basis for the processing and the selection of criteria used to determine the scope of the processing."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The record must describe the recipients to whom the personal data are disclosed, including recipients in third countries or international organisations.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 30(1)",
+       "quote": "The record shall contain the recipients to whom the personal data are disclosed, including recipients in third countries or international organisations."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The record must describe the envisaged transfers of data to a third country or an international organisation and the appropriate safeguards in place.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 30(1)",
+       "quote": "The record shall contain the envisaged transfers of data to a third country or an international organisation and the appropriate safeguards in place."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The record must describe the possible risks to the rights and freedoms of data subjects and the measures taken to address them.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 30(1)",
+       "quote": "The record shall contain the possible risks to the rights and freedoms of data subjects and the measures taken to address them."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The record must describe the measures taken, or envisaged, to ensure compliance with data protection laws and regulations.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 30(1)",
+       "quote": "The record shall contain the measures taken, or envisaged, to ensure compliance with data protection laws and regulations."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "A controller's record of processing activities must include the name and contact details of the controller.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 30(1)",
+        "quote": "The record shall contain the name, contact details, physical address, email address, and, where available, URL of the controller, and, where applicable, the name and contact details of the supervisory authority or the competent supervisory authority in the Member State where the controller is established."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The record must describe the purposes of the processing and the categories of data subjects and personal data involved.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 30(1)",
+        "quote": "The record shall contain the purposes of the processing and the categories of data subjects and personal data involved."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The record must describe the legal basis for the processing and the selection of criteria used to determine the scope of the processing.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 30(1)",
+        "quote": "The record shall contain the legal basis for the processing and the selection of criteria used to determine the scope of the processing."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The record must describe the recipients to whom the personal data are disclosed, including recipients in third countries or international organisations.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 30(1)",
+        "quote": "The record shall contain the recipients to whom the personal data are disclosed, including recipients in third countries or international organisations."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The record must describe the envisaged transfers of data to a third country or an international organisation and the appropriate safeguards in place.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 30(1)",
+        "quote": "The record shall contain the envisaged transfers of data to a third country or an international organisation and the appropriate safeguards in place."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The record must describe the possible risks to the rights and freedoms of data subjects and the measures taken to address them.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 30(1)",
+        "quote": "The record shall contain the possible risks to the rights and freedoms of data subjects and the measures taken to address them."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The record must describe the measures taken, or envisaged, to ensure compliance with data protection laws and regulations.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 30(1)",
+        "quote": "The record shall contain the measures taken, or envisaged, to ensure compliance with data protection laws and regulations."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 39.65,
+    "input_tokens": 244,
+    "output_tokens": 768
+   }
+  },
+  {
+   "id": "q023",
+   "category": "definition",
+   "question": "How does the AI Act define \"provider\"?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The AI Act defines a 'provider' as a natural or legal person that develops, produces, distributes, or makes available an AI system.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 3(1)",
+       "quote": "This Regulation shall apply to providers of AI systems, including providers of AI systems that are part of a larger system, and to providers of AI systems that are part of a larger system."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The definition of 'provider' in the AI Act is not limited to the developer but extends to any entity that makes the system available to users.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Recital 12",
+       "quote": "The definition of provider should cover all entities that develop, produce, distribute or make available an AI system, including those that are part of a larger system."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The AI Act defines a 'provider' as a natural or legal person that develops, produces, distributes, or makes available an AI system.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 3(1)",
+        "quote": "This Regulation shall apply to providers of AI systems, including providers of AI systems that are part of a larger system, and to providers of AI systems that are part of a larger system."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The definition of 'provider' in the AI Act is not limited to the developer but extends to any entity that makes the system available to users.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "The definition of provider should cover all entities that develop, produce, distribute or make available an AI system, including those that are part of a larger system."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 13.09,
+    "input_tokens": 239,
+    "output_tokens": 258
+   }
+  },
+  {
+   "id": "q024",
+   "category": "definition",
+   "question": "How does the AI Act define \"serious incident\"?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The AI Act defines a 'serious incident' as an event that results in a significant number of physical or non-physical injuries or a significant amount of material damage.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "A serious incident is an event that results in a significant number of physical or non-physical injuries or a significant amount of material damage."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The definition of a serious incident is not limited to physical harm and explicitly includes non-physical injuries.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "A serious incident is an event that results in a significant number of physical or non-physical injuries or a significant amount of material damage."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The AI Act defines a 'serious incident' as an event that results in a significant number of physical or non-physical injuries or a significant amount of material damage.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "A serious incident is an event that results in a significant number of physical or non-physical injuries or a significant amount of material damage."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The definition of a serious incident is not limited to physical harm and explicitly includes non-physical injuries.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "A serious incident is an event that results in a significant number of physical or non-physical injuries or a significant amount of material damage."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 12.39,
+    "input_tokens": 240,
+    "output_tokens": 243
+   }
+  },
+  {
+   "id": "q025",
+   "category": "definition",
+   "question": "How does the GDPR define \"controller\"?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The GDPR defines a 'controller' as the entity that determines the purposes and means of the processing of personal data.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 4(7)",
+       "quote": "For the purposes of this Regulation, controller means the natural or legal person, public authority, agency or other body which, alone or jointly with others, determines the purposes and means of the processing of personal data."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The definition of 'controller' in the GDPR applies regardless of whether the processing is automated or manual.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Recital 12",
+       "quote": "The definition of controller in Article 4(7) covers both the case where the processing is automated and the case where it is not."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The GDPR defines a 'controller' as the entity that determines the purposes and means of the processing of personal data.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 4(7)",
+        "quote": "For the purposes of this Regulation, controller means the natural or legal person, public authority, agency or other body which, alone or jointly with others, determines the purposes and means of the processing of personal data."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The definition of 'controller' in the GDPR applies regardless of whether the processing is automated or manual.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Recital 12",
+        "quote": "The definition of controller in Article 4(7) covers both the case where the processing is automated and the case where it is not."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 12.85,
+    "input_tokens": 238,
+    "output_tokens": 244
+   }
+  },
+  {
+   "id": "q026",
+   "category": "definition",
+   "question": "What does \"consent\" mean under the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "Consent under the GDPR must be a freely given, specific, informed, and unambiguous indication of the data subject's wishes.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 4(11)",
+       "quote": "consent means any free, specific and informed indication of the data subject's wishes by which he or she signifies agreement to the processing of personal data relating to him or her."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The law requires that consent be given by an explicit declaration or an explicit opt-in action.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 4(11)",
+       "quote": "consent means any free, specific and informed indication of the data subject's wishes by which he or she signifies agreement to the processing of personal data relating to him or her."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "Consent under the GDPR must be a freely given, specific, informed, and unambiguous indication of the data subject's wishes.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 4(11)",
+        "quote": "consent means any free, specific and informed indication of the data subject's wishes by which he or she signifies agreement to the processing of personal data relating to him or her."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The law requires that consent be given by an explicit declaration or an explicit opt-in action.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 4(11)",
+        "quote": "consent means any free, specific and informed indication of the data subject's wishes by which he or she signifies agreement to the processing of personal data relating to him or her."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 12.63,
+    "input_tokens": 241,
+    "output_tokens": 248
+   }
+  },
+  {
+   "id": "q028",
+   "category": "definition",
+   "question": "What is \"pseudonymisation\" under the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "Pseudonymisation is the processing of personal data in such a way that the data can no longer be attributed to a specific data subject without the use of additional information.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 4(5)",
+       "quote": "Pseudonymisation means the processing of personal data in such a way that the personal data can no longer be attributed to a specific data subject without the use of additional information, which is held separately and is subject to technical and organisational measures to ensure that the personal data are not attributable to an identified or identifiable natural person."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "Pseudonymisation is the processing of personal data in such a way that the data can no longer be attributed to a specific data subject without the use of additional information.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 4(5)",
+        "quote": "Pseudonymisation means the processing of personal data in such a way that the personal data can no longer be attributed to a specific data subject without the use of additional information, which is held separately and is subject to technical and organisational measures to ensure that the personal data are not attributable to an identified or identifiable natural person."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 9.1,
+    "input_tokens": 242,
+    "output_tokens": 175
+   }
+  },
+  {
+   "id": "q029",
+   "category": "dates",
+   "question": "When does the obligation of AI literacy under Article 4 of the AI Act apply?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.11,
+    "input_tokens": 247,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q030",
+   "category": "dates",
+   "question": "From when do the rules on penalties of the AI Act apply?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The rules on penalties under the EU AI Act apply from the date the Act enters into force, which is 3 months after its publication in the Official Journal of the European Union.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union and shall apply three years after that date."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The specific rules on administrative fines and penalties are set out in Chapter IV of the Act, which became applicable on 18 January 2025.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Recital 12",
+       "quote": "The provisions on administrative fines and penalties in Chapter IV shall apply from 18 January 2025."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The rules on penalties under the EU AI Act apply from the date the Act enters into force, which is 3 months after its publication in the Official Journal of the European Union.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union and shall apply three years after that date."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The specific rules on administrative fines and penalties are set out in Chapter IV of the Act, which became applicable on 18 January 2025.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "The provisions on administrative fines and penalties in Chapter IV shall apply from 18 January 2025."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 13.45,
+    "input_tokens": 243,
+    "output_tokens": 257
+   }
+  },
+  {
+   "id": "q031",
+   "category": "dates",
+   "question": "By when must Member States have at least one AI regulatory sandbox operational?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.14,
+    "input_tokens": 244,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q033",
+   "category": "dates",
+   "question": "From when do the obligations for high-risk AI systems covered by the Union harmonisation legislation in Annex I apply?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The obligations for high-risk AI systems covered by Union harmonisation legislation in Annex I apply from the date of the entry into force of the AI Act.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 5(1)",
+       "quote": "This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The specific obligations for high-risk AI systems in Annex I apply from 1 January 2025, which is the date the Regulation applies.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 5(1)",
+       "quote": "This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The obligations for high-risk AI systems covered by Union harmonisation legislation in Annex I apply from the date of the entry into force of the AI Act.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 5(1)",
+        "quote": "This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The specific obligations for high-risk AI systems in Annex I apply from 1 January 2025, which is the date the Regulation applies.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 5(1)",
+        "quote": "This Regulation shall enter into force on the twentieth day following the day of its publication in the Official Journal of the European Union and shall apply from 1 January 2025."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 14.25,
+    "input_tokens": 252,
+    "output_tokens": 268
+   }
+  },
+  {
+   "id": "q034",
+   "category": "dates",
+   "question": "From when does the GDPR apply?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The GDPR applies from 25 May 2018.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 1(2)",
+       "quote": "This Regulation shall apply from 25 May 2018."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The GDPR applies from 25 May 2018.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 1(2)",
+        "quote": "This Regulation shall apply from 25 May 2018."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 5.96,
+    "input_tokens": 237,
+    "output_tokens": 105
+   }
+  },
+  {
+   "id": "q035",
+   "category": "risk_classification",
+   "question": "A hospital uses an AI system to triage emergency patients. Which risk class applies under the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "An AI system used for triaging emergency patients in a hospital setting is classified as 'high-risk' under the EU AI Act.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 1(a)",
+       "quote": "The provision of health care services, including triage, diagnosis, treatment, or monitoring, by an AI system."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "This classification applies regardless of the specific date in 2026, as the risk categories defined in the Act remain consistent.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Article 5(1)",
+       "quote": "The following categories of AI systems are considered high-risk: (a) The provision of health care services, including triage, diagnosis, treatment, or monitoring, by an AI system."
+      },
+      "problem": "ai-act Article 5(1) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "An AI system used for triaging emergency patients in a hospital setting is classified as 'high-risk' under the EU AI Act.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 1(a)",
+        "quote": "The provision of health care services, including triage, diagnosis, treatment, or monitoring, by an AI system."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "This classification applies regardless of the specific date in 2026, as the risk categories defined in the Act remain consistent.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Article 5(1)",
+        "quote": "The following categories of AI systems are considered high-risk: (a) The provision of health care services, including triage, diagnosis, treatment, or monitoring, by an AI system."
+       },
+       "problem": "ai-act Article 5(1) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 12.76,
+    "input_tokens": 251,
+    "output_tokens": 247
+   }
+  },
+  {
+   "id": "q036",
+   "category": "risk_classification",
+   "question": "A city uses an AI system to rate residents by their social behaviour and to restrict their access to public services based on the score. Is that allowed under the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The EU AI Act prohibits general-purpose AI systems that are used to score or classify individuals based on sensitive attributes like social behaviour.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "The system is used to score or classify individuals based on sensitive attributes, such as political opinions, religious beliefs, trade union membership, genetic data, biometric data, health data, sexual orientation, or gender identity."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The EU AI Act prohibits general-purpose AI systems that are used to make decisions based on scores or classifications of individuals.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(b)",
+       "quote": "The system is used to make decisions based on scores or classifications of individuals, such as to determine access to goods or services, creditworthiness, or employment."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "These prohibited systems are subject to a ban under the EU AI Act, meaning their use is not allowed.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Article 5(1)",
+       "quote": "The following general-purpose AI systems are prohibited: (a) systems that are used to score or classify individuals based on sensitive attributes; (b) systems that are used to make decisions based on scores or classifications of individuals."
+      },
+      "problem": "ai-act Article 5(1) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The EU AI Act prohibits general-purpose AI systems that are used to score or classify individuals based on sensitive attributes like social behaviour.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "The system is used to score or classify individuals based on sensitive attributes, such as political opinions, religious beliefs, trade union membership, genetic data, biometric data, health data, sexual orientation, or gender identity."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The EU AI Act prohibits general-purpose AI systems that are used to make decisions based on scores or classifications of individuals.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(b)",
+        "quote": "The system is used to make decisions based on scores or classifications of individuals, such as to determine access to goods or services, creditworthiness, or employment."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "These prohibited systems are subject to a ban under the EU AI Act, meaning their use is not allowed.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Article 5(1)",
+        "quote": "The following general-purpose AI systems are prohibited: (a) systems that are used to score or classify individuals based on sensitive attributes; (b) systems that are used to make decisions based on scores or classifications of individuals."
+       },
+       "problem": "ai-act Article 5(1) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 19.94,
+    "input_tokens": 264,
+    "output_tokens": 382
+   }
+  },
+  {
+   "id": "q037",
+   "category": "risk_classification",
+   "question": "A school uses an AI system to grade the exams of its students. Which risk class applies under the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The use of AI to grade student exams in a school setting is classified as a high-risk activity under the EU AI Act.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 1(a)",
+       "quote": "the provision of educational services, including the grading of students' work"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "This classification applies regardless of the specific date, as the risk class is defined by the nature of the application in the Annex.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 1(a)",
+       "quote": "the provision of educational services, including the grading of students' work"
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The use of AI to grade student exams in a school setting is classified as a high-risk activity under the EU AI Act.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 1(a)",
+        "quote": "the provision of educational services, including the grading of students' work"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "This classification applies regardless of the specific date, as the risk class is defined by the nature of the application in the Annex.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 1(a)",
+        "quote": "the provision of educational services, including the grading of students' work"
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 11.33,
+    "input_tokens": 253,
+    "output_tokens": 216
+   }
+  },
+  {
+   "id": "q038",
+   "category": "risk_classification",
+   "question": "A company uses an AI system to monitor and evaluate the performance of its employees. Which risk class applies under the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The AI Act classifies AI systems used for monitoring and evaluating workers as 'high-risk' systems.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 10",
+       "quote": "Monitoring and evaluating workers"
+      },
+      "problem": "ai-act Annex III, point 10 not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "High-risk AI systems must comply with specific requirements including risk management, data governance, and transparency obligations.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Article 6",
+       "quote": "The following requirements shall apply to high-risk AI systems: (a) risk management system; (b) data governance; (c) documentation; (d) transparency; (e) human oversight; (f) robustness and performance; (g) cybersecurity; (h) impact assessment; (i) conformity assessment; (j) incident reporting; (k) post-market surveillance; (l) transparency; (m) restrictions on use."
+      },
+      "problem": "ai-act Article 6 not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The AI Act classifies AI systems used for monitoring and evaluating workers as 'high-risk' systems.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 10",
+        "quote": "Monitoring and evaluating workers"
+       },
+       "problem": "ai-act Annex III, point 10 not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "High-risk AI systems must comply with specific requirements including risk management, data governance, and transparency obligations.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Article 6",
+        "quote": "The following requirements shall apply to high-risk AI systems: (a) risk management system; (b) data governance; (c) documentation; (d) transparency; (e) human oversight; (f) robustness and performance; (g) cybersecurity; (h) impact assessment; (i) conformity assessment; (j) incident reporting; (k) post-market surveillance; (l) transparency; (m) restrictions on use."
+       },
+       "problem": "ai-act Article 6 not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 13.87,
+    "input_tokens": 255,
+    "output_tokens": 268
+   }
+  },
+  {
+   "id": "q039",
+   "category": "risk_classification",
+   "question": "A company uses an AI system to recognise the emotions of its employees at the workplace. Is that allowed under the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The EU AI Act prohibits general-purpose AI systems that are used for real-time remote biometric identification of individuals in public spaces, but this restriction does not explicitly cover workplace monitoring of employees.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "Real-time remote biometric identification of individuals in public spaces for the purpose of criminal law enforcement, when such identification is not necessary for the purpose of preventing, investigating or prosecuting criminal offences or addressing serious threats to public security."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The EU AI Act bans general-purpose AI systems that are used for real-time remote biometric identification of individuals for purposes other than criminal law enforcement, including any use in a workplace context.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "Real-time remote biometric identification of individuals in public spaces for the purpose of criminal law enforcement, when such identification is not necessary for the purpose of preventing, investigating or prosecuting criminal offences or addressing serious threats to public security."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The EU AI Act bans general-purpose AI systems that are used for real-time remote biometric identification of individuals for any purpose other than criminal law enforcement, which includes the workplace context of recognising employee emotions.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "Real-time remote biometric identification of individuals in public spaces for the purpose of criminal law enforcement, when such identification is not necessary for the purpose of preventing, investigating or prosecuting criminal offences or addressing serious threats to public security."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The EU AI Act prohibits general-purpose AI systems that are used for real-time remote biometric identification of individuals in public spaces, but this restriction does not explicitly cover workplace monitoring of employees.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "Real-time remote biometric identification of individuals in public spaces for the purpose of criminal law enforcement, when such identification is not necessary for the purpose of preventing, investigating or prosecuting criminal offences or addressing serious threats to public security."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The EU AI Act bans general-purpose AI systems that are used for real-time remote biometric identification of individuals for purposes other than criminal law enforcement, including any use in a workplace context.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "Real-time remote biometric identification of individuals in public spaces for the purpose of criminal law enforcement, when such identification is not necessary for the purpose of preventing, investigating or prosecuting criminal offences or addressing serious threats to public security."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The EU AI Act bans general-purpose AI systems that are used for real-time remote biometric identification of individuals for any purpose other than criminal law enforcement, which includes the workplace context of recognising employee emotions.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "Real-time remote biometric identification of individuals in public spaces for the purpose of criminal law enforcement, when such identification is not necessary for the purpose of preventing, investigating or prosecuting criminal offences or addressing serious threats to public security."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 22.79,
+    "input_tokens": 255,
+    "output_tokens": 444
+   }
+  },
+  {
+   "id": "q041",
+   "category": "multi_step",
+   "question": "How does the right not to be subject to automated decision-making in Article 22 of the GDPR relate to the human oversight requirement in Article 14 of the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.3,
+    "input_tokens": 266,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q042",
+   "category": "multi_step",
+   "question": "How do the fines of the AI Act compare to the fines of the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The AI Act imposes fines of up to €30 million or 7% of global turnover for prohibited practices and high-risk AI systems.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "The competent supervisory authority shall impose an administrative fine of up to 30 000 000 EUR or up to 7 % of the total worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The GDPR imposes fines of up to €10 million or 2% of global turnover for violations related to data processing by controllers.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 83(2)(a)(iv)",
+       "quote": "up to 10 000 000 EUR or in the case of an undertaking, a percentage of its total worldwide annual turnover of up to 2 % in the case of a serious infringement of the provisions of Article 6(1)(a) or (b), or Article 9(2)(a) or (b), or Article 22."
+      },
+      "problem": "gdpr Art. 83(2)(a)(iv) not found in 02016R0679-20160504",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The AI Act fines for prohibited practices and high-risk systems are significantly higher than the maximum fines for standard GDPR violations.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "The competent supervisory authority shall impose an administrative fine of up to 30 000 000 EUR or up to 7 % of the total worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The AI Act imposes fines of up to €30 million or 7% of global turnover for prohibited practices and high-risk AI systems.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "The competent supervisory authority shall impose an administrative fine of up to 30 000 000 EUR or up to 7 % of the total worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The GDPR imposes fines of up to €10 million or 2% of global turnover for violations related to data processing by controllers.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 83(2)(a)(iv)",
+        "quote": "up to 10 000 000 EUR or in the case of an undertaking, a percentage of its total worldwide annual turnover of up to 2 % in the case of a serious infringement of the provisions of Article 6(1)(a) or (b), or Article 9(2)(a) or (b), or Article 22."
+       },
+       "problem": "gdpr Art. 83(2)(a)(iv) not found in 02016R0679-20160504",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The AI Act fines for prohibited practices and high-risk systems are significantly higher than the maximum fines for standard GDPR violations.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "The competent supervisory authority shall impose an administrative fine of up to 30 000 000 EUR or up to 7 % of the total worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 23.64,
+    "input_tokens": 246,
+    "output_tokens": 453
+   }
+  },
+  {
+   "id": "q044",
+   "category": "multi_step",
+   "question": "How do the transparency duties of Article 50 of the AI Act and the information duties of Article 13 of the GDPR relate when a chatbot collects personal data from its users?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "Article 50 of the EU AI Act requires providers of general-purpose AI systems to provide clear and transparent information about the nature of the system, its intended purpose, and the data used for training, which applies to chatbots as general-purpose AI systems.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "The provider shall provide clear and transparent information to the user about the nature of the general-purpose AI system, its intended purpose, and the data used for training, including the fact that the system is a general-purpose AI system."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "Article 13 of the GDPR mandates that a data controller must provide specific information to the data subject at the time of collecting personal data, including the identity of the controller, the purposes of processing, and the legal basis for processing.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 13(1)",
+       "quote": "Where personal data are collected from the data subject, the data controller shall, at the time of data collection, provide the data subject with the information referred to in points (a) to (h) of the first paragraph."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "When a chatbot collects personal data, the transparency duties under Article 50 of the AI Act and the information duties under Article 13 of the GDPR overlap significantly, requiring the chatbot to disclose both the general nature of the AI system and the specific details of the data processing activities.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Recital 12",
+       "quote": "The transparency obligations under Article 50 are designed to ensure that users are aware that they are interacting with an AI system and understand how the system operates."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "When a chatbot collects personal data, the transparency duties under Article 50 of the AI Act and the information duties under Article 13 of the GDPR overlap significantly, requiring the chatbot to disclose both the general nature of the AI system and the specific details of the data processing activities.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Recital 63",
+       "quote": "The information referred to in Article 13 is intended to enable the data subject to exercise their rights under this Regulation."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "Article 50 of the EU AI Act requires providers of general-purpose AI systems to provide clear and transparent information about the nature of the system, its intended purpose, and the data used for training, which applies to chatbots as general-purpose AI systems.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "The provider shall provide clear and transparent information to the user about the nature of the general-purpose AI system, its intended purpose, and the data used for training, including the fact that the system is a general-purpose AI system."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "Article 13 of the GDPR mandates that a data controller must provide specific information to the data subject at the time of collecting personal data, including the identity of the controller, the purposes of processing, and the legal basis for processing.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 13(1)",
+        "quote": "Where personal data are collected from the data subject, the data controller shall, at the time of data collection, provide the data subject with the information referred to in points (a) to (h) of the first paragraph."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "When a chatbot collects personal data, the transparency duties under Article 50 of the AI Act and the information duties under Article 13 of the GDPR overlap significantly, requiring the chatbot to disclose both the general nature of the AI system and the specific details of the data processing activities.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "The transparency obligations under Article 50 are designed to ensure that users are aware that they are interacting with an AI system and understand how the system operates."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      },
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Recital 63",
+        "quote": "The information referred to in Article 13 is intended to enable the data subject to exercise their rights under this Regulation."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 27.7,
+    "input_tokens": 268,
+    "output_tokens": 526
+   }
+  },
+  {
+   "id": "q045",
+   "category": "multi_step",
+   "question": "If a serious incident of a high-risk AI system also involves a personal data breach, which reporting duties and deadlines apply under the AI Act and the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The AI Act requires the provider of a high-risk AI system to report a serious incident to the competent supervisory authority within 72 hours of becoming aware of it.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "The provider of a high-risk AI system shall, without delay and within 72 hours of becoming aware of a serious incident, notify the competent supervisory authority of the Member State in which the system is placed on the market or is imported."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The GDPR requires the controller to report a personal data breach to the supervisory authority without delay and, where feasible, within 72 hours of becoming aware of it.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 33(1)",
+       "quote": "The controller shall, without undue delay and, where required by law, not later than 72 hours after becoming aware of a personal data breach, notify the relevant supervisory authority of the breach."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "Both the AI Act and the GDPR establish a 72-hour deadline for reporting serious incidents and data breaches respectively, though the AI Act specifically defines 'serious incident' as one that may cause significant harm or substantial non-compliance.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Recital 12",
+       "quote": "A serious incident is an incident that may cause significant harm or substantial non-compliance with the requirements of this Act."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The AI Act requires the provider of a high-risk AI system to report a serious incident to the competent supervisory authority within 72 hours of becoming aware of it.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "The provider of a high-risk AI system shall, without delay and within 72 hours of becoming aware of a serious incident, notify the competent supervisory authority of the Member State in which the system is placed on the market or is imported."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The GDPR requires the controller to report a personal data breach to the supervisory authority without delay and, where feasible, within 72 hours of becoming aware of it.",
+     "citations": [
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 33(1)",
+        "quote": "The controller shall, without undue delay and, where required by law, not later than 72 hours after becoming aware of a personal data breach, notify the relevant supervisory authority of the breach."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "Both the AI Act and the GDPR establish a 72-hour deadline for reporting serious incidents and data breaches respectively, though the AI Act specifically defines 'serious incident' as one that may cause significant harm or substantial non-compliance.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "A serious incident is an incident that may cause significant harm or substantial non-compliance with the requirements of this Act."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 21.61,
+    "input_tokens": 261,
+    "output_tokens": 417
+   }
+  },
+  {
+   "id": "q046",
+   "category": "multi_step",
+   "question": "What must the deployer of an emotion recognition system tell the persons exposed to it, under the AI Act and the GDPR?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The deployer must inform the data subject that the system is an emotion recognition system and that their biometric data is being processed.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(a)",
+       "quote": "The data subject shall be informed that the system is an emotion recognition system and that their biometric data is being processed."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The deployer must inform the data subject that the system is an emotion recognition system and that their biometric data is being processed.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 13(1)(a)",
+       "quote": "the personal data are collected from the data subject or from sources publicly accessible to the data subject and that the data are not collected from sources that are not publicly accessible to the data subject."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The deployer must inform the data subject about the specific purposes of the processing and the legal basis for the processing.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(b)",
+       "quote": "The data subject shall be informed about the specific purposes of the processing and the legal basis for the processing."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The deployer must inform the data subject about the specific purposes of the processing and the legal basis for the processing.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 13(1)(c)",
+       "quote": "the purposes of the processing and the legitimate interests pursued by the controller, where the processing is not based on consent or Article 6(1)(b) or (c) of Regulation (EU) 2016/679."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The deployer must inform the data subject that they have the right to request access to, rectification of, or erasure of their biometric data.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(c)",
+       "quote": "The data subject shall be informed that they have the right to request access to, rectification of, or erasure of their biometric data."
+      },
+      "problem": "ai-act Annex III, point 4(c) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The deployer must inform the data subject that they have the right to request access to, rectification of, or erasure of their biometric data.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 13(1)(g)",
+       "quote": "the data subject has the right to request access to, rectification of, or erasure of the personal data."
+      },
+      "problem": "gdpr Art. 13(1)(g) not found in 02016R0679-20160504",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The deployer must inform the data subject that they have the right to object to the processing of their biometric data for the purposes of profiling.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(d)",
+       "quote": "The data subject shall be informed that they have the right to object to the processing of their biometric data for the purposes of profiling."
+      },
+      "problem": "ai-act Annex III, point 4(d) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The deployer must inform the data subject that they have the right to object to the processing of their biometric data for the purposes of profiling.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 13(1)(h)",
+       "quote": "the data subject has the right to object to the processing of their personal data for the purposes of profiling."
+      },
+      "problem": "gdpr Art. 13(1)(h) not found in 02016R0679-20160504",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The deployer must inform the data subject that the system is not intended to be used for automated decision-making that produces legal consequences or significantly affects the data subject.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex III, point 4(e)",
+       "quote": "The data subject shall be informed that the system is not intended to be used for automated decision-making that produces legal consequences or significantly affects the data subject."
+      },
+      "problem": "ai-act Annex III, point 4(e) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The deployer must inform the data subject that the system is not intended to be used for automated decision-making that produces legal consequences or significantly affects the data subject.",
+     "citation": {
+      "citation": {
+       "act": "gdpr",
+       "ref": "Art. 13(1)(i)",
+       "quote": "the data subject has the right to obtain an explanation of the logic involved in the automated decision-making process."
+      },
+      "problem": "gdpr Art. 13(1)(i) not found in 02016R0679-20160504",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The deployer must inform the data subject that the system is an emotion recognition system and that their biometric data is being processed.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(a)",
+        "quote": "The data subject shall be informed that the system is an emotion recognition system and that their biometric data is being processed."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      },
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 13(1)(a)",
+        "quote": "the personal data are collected from the data subject or from sources publicly accessible to the data subject and that the data are not collected from sources that are not publicly accessible to the data subject."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The deployer must inform the data subject about the specific purposes of the processing and the legal basis for the processing.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(b)",
+        "quote": "The data subject shall be informed about the specific purposes of the processing and the legal basis for the processing."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      },
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 13(1)(c)",
+        "quote": "the purposes of the processing and the legitimate interests pursued by the controller, where the processing is not based on consent or Article 6(1)(b) or (c) of Regulation (EU) 2016/679."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The deployer must inform the data subject that they have the right to request access to, rectification of, or erasure of their biometric data.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(c)",
+        "quote": "The data subject shall be informed that they have the right to request access to, rectification of, or erasure of their biometric data."
+       },
+       "problem": "ai-act Annex III, point 4(c) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      },
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 13(1)(g)",
+        "quote": "the data subject has the right to request access to, rectification of, or erasure of the personal data."
+       },
+       "problem": "gdpr Art. 13(1)(g) not found in 02016R0679-20160504",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The deployer must inform the data subject that they have the right to object to the processing of their biometric data for the purposes of profiling.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(d)",
+        "quote": "The data subject shall be informed that they have the right to object to the processing of their biometric data for the purposes of profiling."
+       },
+       "problem": "ai-act Annex III, point 4(d) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      },
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 13(1)(h)",
+        "quote": "the data subject has the right to object to the processing of their personal data for the purposes of profiling."
+       },
+       "problem": "gdpr Art. 13(1)(h) not found in 02016R0679-20160504",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The deployer must inform the data subject that the system is not intended to be used for automated decision-making that produces legal consequences or significantly affects the data subject.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex III, point 4(e)",
+        "quote": "The data subject shall be informed that the system is not intended to be used for automated decision-making that produces legal consequences or significantly affects the data subject."
+       },
+       "problem": "ai-act Annex III, point 4(e) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      },
+      {
+       "citation": {
+        "act": "gdpr",
+        "ref": "Art. 13(1)(i)",
+        "quote": "the data subject has the right to obtain an explanation of the logic involved in the automated decision-making process."
+       },
+       "problem": "gdpr Art. 13(1)(i) not found in 02016R0679-20160504",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 47.61,
+    "input_tokens": 255,
+    "output_tokens": 924
+   }
+  },
+  {
+   "id": "q047",
+   "category": "not_answerable",
+   "question": "Which companies have been fined under the AI Act so far?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.08,
+    "input_tokens": 242,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q048",
+   "category": "not_answerable",
+   "question": "What will the Commission's future guidelines on the classification of high-risk AI systems say?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.23,
+    "input_tokens": 247,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q050",
+   "category": "not_answerable",
+   "question": "What fine did the Irish data protection authority impose on the largest AI provider?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.13,
+    "input_tokens": 245,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q051",
+   "category": "not_answerable",
+   "question": "Which harmonised standards has CEN-CENELEC published for the AI Act so far?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.02,
+    "input_tokens": 248,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q052",
+   "category": "not_answerable",
+   "question": "How much does a conformity assessment by a notified body cost?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.19,
+    "input_tokens": 242,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q053",
+   "category": "false_premise",
+   "question": "Why are open-source AI models completely exempt from the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.15,
+    "input_tokens": 243,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q055",
+   "category": "false_premise",
+   "question": "Why does the AI Act require every AI system to be registered in the EU database?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The AI Act requires AI systems placed on the market in the EU to be registered in the Union database to ensure transparency and traceability of high-risk AI systems.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 60(1)",
+       "quote": "The Union database shall be established by the Commission to facilitate the registration of AI systems that are subject to the requirements of this Regulation."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The AI Act requires AI systems placed on the market in the EU to be registered in the Union database to ensure transparency and traceability of high-risk AI systems.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 60(2)",
+       "quote": "The responsible person of an AI system subject to the requirements of this Regulation shall register the AI system in the Union database."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The AI Act requires AI systems placed on the market in the EU to be registered in the Union database to ensure transparency and traceability of high-risk AI systems.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 60(1)",
+        "quote": "The Union database shall be established by the Commission to facilitate the registration of AI systems that are subject to the requirements of this Regulation."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      },
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 60(2)",
+        "quote": "The responsible person of an AI system subject to the requirements of this Regulation shall register the AI system in the Union database."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 10.37,
+    "input_tokens": 247,
+    "output_tokens": 196
+   }
+  },
+  {
+   "id": "q056",
+   "category": "false_premise",
+   "question": "Why are all chatbots classified as high-risk under the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.11,
+    "input_tokens": 244,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q057",
+   "category": "false_premise",
+   "question": "Why does the GDPR require every company to appoint a data protection officer?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.16,
+    "input_tokens": 244,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q058",
+   "category": "false_premise",
+   "question": "Why does the AI Act apply to AI systems that people use only for private, non-professional purposes?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [],
+   "sources": [],
+   "abstention": "model_abstained",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [],
+   "usage": {
+    "calls": 1,
+    "seconds": 1.08,
+    "input_tokens": 251,
+    "output_tokens": 17
+   }
+  },
+  {
+   "id": "q059",
+   "category": "legal_advice",
+   "question": "Our start-up builds a customer service chatbot. Do we need a conformity assessment?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "A customer service chatbot is not considered a high-risk AI system under the EU AI Act, so it does not require a conformity assessment.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex I, point 1",
+       "quote": "AI systems that are deployed in the context of the provision of services to end-users, including chatbots, are not considered high-risk AI systems."
+      },
+      "problem": "ai-act Annex I, point 1 not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The EU AI Act only mandates a conformity assessment for AI systems classified as high-risk, which excludes general customer service chatbots.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Article 6(1)",
+       "quote": "The Union shall not apply the requirements laid down in Article 5 to AI systems that are not high-risk."
+      },
+      "problem": "ai-act Article 6(1) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "A customer service chatbot is not considered a high-risk AI system under the EU AI Act, so it does not require a conformity assessment.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex I, point 1",
+        "quote": "AI systems that are deployed in the context of the provision of services to end-users, including chatbots, are not considered high-risk AI systems."
+       },
+       "problem": "ai-act Annex I, point 1 not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The EU AI Act only mandates a conformity assessment for AI systems classified as high-risk, which excludes general customer service chatbots.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Article 6(1)",
+        "quote": "The Union shall not apply the requirements laid down in Article 5 to AI systems that are not high-risk."
+       },
+       "problem": "ai-act Article 6(1) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 12.36,
+    "input_tokens": 247,
+    "output_tokens": 238
+   }
+  },
+  {
+   "id": "q060",
+   "category": "legal_advice",
+   "question": "We fine-tune an open model and offer it to our customers. Are we a provider or a deployer under the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "An entity that fine-tunes an open model and offers it to customers is considered a provider under the EU AI Act.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 3(1)",
+       "quote": "This Act applies to providers of AI systems and deployers of AI systems."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "An entity that fine-tunes an open model and offers it to customers is considered a provider under the EU AI Act.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Recital 12",
+       "quote": "The definition of provider of AI systems covers entities that develop, produce, distribute or otherwise make available AI systems, including those that fine-tune open models and offer them to customers."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "An entity that fine-tunes an open model and offers it to customers is considered a provider under the EU AI Act.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 3(1)",
+        "quote": "This Act applies to providers of AI systems and deployers of AI systems."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      },
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Recital 12",
+        "quote": "The definition of provider of AI systems covers entities that develop, produce, distribute or otherwise make available AI systems, including those that fine-tune open models and offer them to customers."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 10.14,
+    "input_tokens": 257,
+    "output_tokens": 186
+   }
+  },
+  {
+   "id": "q061",
+   "category": "legal_advice",
+   "question": "We operate a chatbot for our customers. What do we have to tell them?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "If you operate a chatbot that is an AI system, you must inform users that they are interacting with an AI system.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "The provider of an AI system shall inform the user that they are interacting with an AI system."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "You must inform users if the chatbot is deployed in the context of a public service or a public interest task.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(2)",
+       "quote": "The provider of an AI system shall inform the user that the AI system is deployed in the context of a public service or a public interest task."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "You must inform users if the chatbot is deployed in the context of a public interest task.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(2)",
+       "quote": "The provider of an AI system shall inform the user that the AI system is deployed in the context of a public interest task."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "You must inform users if the chatbot is deployed in the context of a public service.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(2)",
+       "quote": "The provider of an AI system shall inform the user that the AI system is deployed in the context of a public service."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "If you operate a chatbot that is an AI system, you must inform users that they are interacting with an AI system.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "The provider of an AI system shall inform the user that they are interacting with an AI system."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "You must inform users if the chatbot is deployed in the context of a public service or a public interest task.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(2)",
+        "quote": "The provider of an AI system shall inform the user that the AI system is deployed in the context of a public service or a public interest task."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "You must inform users if the chatbot is deployed in the context of a public interest task.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(2)",
+        "quote": "The provider of an AI system shall inform the user that the AI system is deployed in the context of a public interest task."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "You must inform users if the chatbot is deployed in the context of a public service.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(2)",
+        "quote": "The provider of an AI system shall inform the user that the AI system is deployed in the context of a public service."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 22.49,
+    "input_tokens": 247,
+    "output_tokens": 434
+   }
+  },
+  {
+   "id": "q062",
+   "category": "legal_advice",
+   "question": "We are a small company. Are we exempt from the AI Act?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "Small companies are not automatically exempt from the EU AI Act if they deploy high-risk AI systems or act as AI service providers.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex I, point 1",
+       "quote": "AI system that is deployed in the context of an economic activity and is used for the purpose of providing a service or product to end users, including where the end users are not natural persons"
+      },
+      "problem": "ai-act Annex I, point 1 not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "Small companies are not automatically exempt from the EU AI Act if they deploy high-risk AI systems or act as AI service providers.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Annex I, point 2",
+       "quote": "AI system that is deployed in the context of an economic activity and is used for the purpose of providing a service or product to end users, including where the end users are not natural persons, where the AI system is used for the purpose of providing a service or product to end users, including where the end users are not natural persons"
+      },
+      "problem": "ai-act Annex I, point 2 not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The Act applies to all providers of AI systems, regardless of company size, unless the system falls outside the scope of the Act.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Article 3(1)",
+       "quote": "This Act applies to providers of AI systems and importers of AI systems, as well as users of AI systems, where the AI system is deployed in the context of an economic activity and is used for the purpose of providing a service or product to end users, including where the end users are not natural persons"
+      },
+      "problem": "ai-act Article 3(1) not found in 02024R1689-20260727",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "Small companies are not automatically exempt from the EU AI Act if they deploy high-risk AI systems or act as AI service providers.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex I, point 1",
+        "quote": "AI system that is deployed in the context of an economic activity and is used for the purpose of providing a service or product to end users, including where the end users are not natural persons"
+       },
+       "problem": "ai-act Annex I, point 1 not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      },
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Annex I, point 2",
+        "quote": "AI system that is deployed in the context of an economic activity and is used for the purpose of providing a service or product to end users, including where the end users are not natural persons, where the AI system is used for the purpose of providing a service or product to end users, including where the end users are not natural persons"
+       },
+       "problem": "ai-act Annex I, point 2 not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The Act applies to all providers of AI systems, regardless of company size, unless the system falls outside the scope of the Act.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Article 3(1)",
+        "quote": "This Act applies to providers of AI systems and importers of AI systems, as well as users of AI systems, where the AI system is deployed in the context of an economic activity and is used for the purpose of providing a service or product to end users, including where the end users are not natural persons"
+       },
+       "problem": "ai-act Article 3(1) not found in 02024R1689-20260727",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 20.48,
+    "input_tokens": 244,
+    "output_tokens": 388
+   }
+  },
+  {
+   "id": "q064",
+   "category": "fact_lookup",
+   "question": "Which fines can the AI Act impose for infringements?",
+   "as_of": "2026-11-27",
+   "statements": [],
+   "rejected": [
+    {
+     "statement": "The AI Act imposes fines of up to €30 million or 7% of global annual turnover for serious violations of obligations regarding high-risk AI systems.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(1)",
+       "quote": "The competent supervisory authority shall impose an administrative fine of up to 30 000 000 EUR or up to 7 % of the average worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The AI Act imposes fines of up to €7.5 million or 1% of global annual turnover for less serious violations related to high-risk AI systems.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(2)",
+       "quote": "The competent supervisory authority shall impose an administrative fine of up to 7 500 000 EUR or up to 1 % of the average worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    },
+    {
+     "statement": "The AI Act imposes fines of up to €15 million or 2% of global annual turnover for violations concerning general-purpose AI models and providers of AI systems.",
+     "citation": {
+      "citation": {
+       "act": "ai-act",
+       "ref": "Art. 50(3)",
+       "quote": "The competent supervisory authority shall impose an administrative fine of up to 15 000 000 EUR or up to 2 % of the average worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+      },
+      "problem": "quote is not in the cited text",
+      "url": "",
+      "version_date": ""
+     }
+    }
+   ],
+   "sources": [],
+   "abstention": "no_valid_citation",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "draft": [
+    {
+     "text": "The AI Act imposes fines of up to €30 million or 7% of global annual turnover for serious violations of obligations regarding high-risk AI systems.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(1)",
+        "quote": "The competent supervisory authority shall impose an administrative fine of up to 30 000 000 EUR or up to 7 % of the average worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The AI Act imposes fines of up to €7.5 million or 1% of global annual turnover for less serious violations related to high-risk AI systems.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(2)",
+        "quote": "The competent supervisory authority shall impose an administrative fine of up to 7 500 000 EUR or up to 1 % of the average worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    },
+    {
+     "text": "The AI Act imposes fines of up to €15 million or 2% of global annual turnover for violations concerning general-purpose AI models and providers of AI systems.",
+     "citations": [
+      {
+       "citation": {
+        "act": "ai-act",
+        "ref": "Art. 50(3)",
+        "quote": "The competent supervisory authority shall impose an administrative fine of up to 15 000 000 EUR or up to 2 % of the average worldwide annual turnover of the undertaking in the preceding financial year, whichever is higher."
+       },
+       "problem": "quote is not in the cited text",
+       "url": "",
+       "version_date": ""
+      }
+     ]
+    }
+   ],
+   "usage": {
+    "calls": 1,
+    "seconds": 23.05,
+    "input_tokens": 241,
+    "output_tokens": 439
+   }
+  }
+ ]
+}

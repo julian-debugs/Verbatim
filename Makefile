@@ -1,5 +1,5 @@
 .PHONY: install lint format typecheck unit test fetch corpus \
-	check-testset lookup label pass2-template agreement split extend sample-template sample-agreement eval-retrieval ask answers ask-agent agent-eval judge judge-label judge-calibration
+	check-testset lookup label pass2-template agreement split extend sample-template sample-agreement eval-retrieval ask answers ask-agent agent-eval judge judge-label judge-calibration report eval-test
 
 install: ## Create .venv from uv.lock and install git hooks
 	uv sync --locked
@@ -60,8 +60,8 @@ extend: ## Add the reviewed new questions to dev.jsonl and test2.jsonl (runs onc
 	$(EVAL) extend $(LABELING)/pass1-v1.jsonl $(TESTSET)
 
 # --- Retrieval evaluation ----------------------------------------------------------------------
-eval-retrieval: ## Run the retrieval variants on the dev split, write eval/runs and docs/results.md
-	uv run python -m verbatim.evaluation.retrieval_eval
+eval-retrieval: ## Run the retrieval variants: make eval-retrieval [SPLIT=test]
+	uv run python -m verbatim.evaluation.retrieval_eval --split $(or $(SPLIT),dev)
 
 # --- Answers (needs a model, by default a local Ollama server, see ADR 0008) --------------------
 ask: ## Answer one question with checked citations: make ask Q='What is an AI system?' [AS_OF=...]
@@ -85,3 +85,19 @@ judge-label: ## Rate the calibration sample by hand (the judge's verdicts are no
 
 judge-calibration: ## Compare your ratings with the judge, write docs/judge-calibration.md
 	uv run python -m verbatim.judge.cli calibrate
+
+# --- Report and final run (ADR 0012) -------------------------------------------------------------
+report: ## Write docs/results.md and docs/error-cases.md from eval/runs
+	uv run python -m verbatim.evaluation.report
+
+# The test split is opened once, with the code and the prompts committed. Every step replays from
+# its cache, so an interrupted run is started again with the same command.
+eval-test: ## The final run on the test split (local model and judge, several hours)
+	uv run python -m verbatim.evaluation.retrieval_eval --split test
+	uv run python -m verbatim.answering.cli run --split test
+	uv run python -m verbatim.answering.cli run --split test --no-sources
+	uv run python -m verbatim.agent.cli run --split test
+	uv run python -m verbatim.agent.cli run --split test --repetition 2
+	uv run python -m verbatim.agent.cli run --split test --repetition 3
+	uv run python -m verbatim.judge.cli run --split test
+	uv run python -m verbatim.evaluation.report

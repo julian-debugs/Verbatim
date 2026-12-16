@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"Article 35\",\n  \"act\": \"gdpr\"\n,\n  \"ref\": \"Art. 35(1)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 8.85,
+ "input_tokens": 3361,
+ "output_tokens": 56
+}

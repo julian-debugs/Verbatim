@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"The answer statements do not mention the date 2 December 2027 or Chapter III obligations for Annex III systems.\",\n      \"statements\": [],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The statement lacks any quoted passages to support its claims.\",\n      \"unsupported\": \"The obligations for high-risk AI systems listed in Annex III apply from the date the AI Act enters into force.\",\n      \"supported\": false\n    },\n    {\n      \"reason\": \"The statement lacks any quoted passages to support its claims.\",\n      \"unsupported\": \"The specific obligations for high-risk AI systems listed in Annex III apply from 1 January 2025, which is the date the AI Act enters into force.\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.34,
+ "input_tokens": 433,
+ "output_tokens": 200
+}

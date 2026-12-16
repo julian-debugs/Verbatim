@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 explicitly covers that the AI system is high-risk because it monitors and evaluates the performance of employees in work-related relationships.\",\n      \"statements\": [1],\n      \"covered\": true\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passages directly support the classification of such systems as high-risk due to monitoring and evaluating performance in work-related relationships.\",\n      \"unsupported\": \"\",\n      \"supported\": true\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 1.04,
+ "input_tokens": 546,
+ "output_tokens": 126
+}

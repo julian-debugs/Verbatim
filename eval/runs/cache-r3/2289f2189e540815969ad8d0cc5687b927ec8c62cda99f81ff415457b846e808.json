@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"get_article\",\n  \"query\": \"definition of consent\",\n  \"act\": \"gdpr\",\n  \"ref\": \"Art. 4(11)\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 4.48,
+ "input_tokens": 740,
+ "output_tokens": 53
+}

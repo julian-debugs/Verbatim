@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"tool\": \"check_date\",\n  \"query\": \"high-risk AI systems\",\n  \"act\": \"ai-act\",\n  \"ref\": \"Art. 6\"\n,\n  \"description\": \"\"\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 9.83,
+ "input_tokens": 2119,
+ "output_tokens": 52
+}

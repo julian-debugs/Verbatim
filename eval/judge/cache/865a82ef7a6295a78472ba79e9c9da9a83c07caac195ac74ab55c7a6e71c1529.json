@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"points\": [\n    {\n      \"reason\": \"Statement 1 mentions the penalties apply from 2 August 2025, but the point specifically mentions Chapter XII and the exception of Article 101.\",\n      \"statements\": [\n        1\n      ],\n      \"covered\": false\n    }\n  ],\n  \"statements\": [\n    {\n      \"reason\": \"The quoted passages state that provisions on penalties apply from 2 August 2025, but the statement omits the details about Chapter XII and Article 101.\",\n      \"unsupported\": \"omits Chapter XII and the exception of Article 101\",\n      \"supported\": false\n    }\n  ]\n}",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "finish_reason": "stop",
+ "seconds": 4.39,
+ "input_tokens": 450,
+ "output_tokens": 160
+}

@@ -1,0 +1,9 @@
+{
+ "content": "{\n  \"answerable\": true,\n  \"statements\": [\n    {\n      \"text\": \"The use of an AI system to filter job applications before a recruiter sees them is classified as a high-risk AI system under the EU AI Act.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III, point 1(a)\",\n          \"quote\": \"AI systems that are used for the purpose of scoring or ranking job applicants or candidates\"\n        }\n      ]\n    },\n    {\n      \"text\": \"This specific application falls under the category of 'recruitment' listed in Annex III of the Act.\",\n      \"citations\": [\n        {\n          \"act\": \"ai-act\",\n          \"ref\": \"Annex III, point 1(a)\",\n          \"quote\": \"AI systems that are used for the purpose of scoring or ranking job applicants or candidates\"\n        }\n      ]\n    }\n  ]\n}",
+ "provider": "ollama",
+ "model": "qwen3.5:4b",
+ "finish_reason": "stop",
+ "seconds": 14.55,
+ "input_tokens": 255,
+ "output_tokens": 221
+}
