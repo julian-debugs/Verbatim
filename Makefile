@@ -1,3 +1,6 @@
+# Docker Desktop puts its programs here, and not every shell has the folder on its path.
+DOCKER_PATH = PATH="$$HOME/.docker/bin:$$PATH"
+
 .PHONY: install lint format typecheck unit test fetch corpus \
 	check-testset lookup label pass2-template agreement split extend sample-template sample-agreement eval-retrieval ask answers ask-agent agent-eval judge judge-label judge-calibration report eval-test serve up down
 
@@ -106,7 +109,7 @@ serve: ## Start the service on http://127.0.0.1:8000 (needs a model, see README)
 	uv run python -m verbatim.api.serve
 
 up: ## Start the service and Jaeger in containers (needs Docker, ADR 0014)
-	docker compose up --build
+	$(DOCKER_PATH) docker compose up --build
 
 down: ## Stop the containers
-	docker compose down
+	$(DOCKER_PATH) docker compose down
