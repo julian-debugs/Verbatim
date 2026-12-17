@@ -46,5 +46,9 @@ provider has a free quota that a stranger could use up.
   service runs with one worker. A shared store would be needed to scale out.
 - The address of the client is the one the server sees. Behind a proxy it would be the proxy,
   so forwarded headers are not trusted until a deployment needs them.
+- The page is a chat with a mascot in 2D, drawn as an inline SVG and animated with CSS. It
+  needs no dependency and no file besides HTML, CSS and one script. Because of the policy, the
+  figure uses classes and no `style` attributes, and it stands still when the system asks for
+  less motion. The figure is an original design.
 - Everything that changes the answer stays in `answering`. The API wraps it, so the results
   of ADR 0012 stay valid.
