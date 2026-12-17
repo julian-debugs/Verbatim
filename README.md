@@ -70,6 +70,8 @@ make serve                                  # then open http://127.0.0.1:8000
 VERBATIM_PROVIDERS=gemini VERBATIM_GEMINI_MODEL=<model> GEMINI_API_KEY=<your key> make serve
 ```
 
+The page is a chat window with a small animated mascot, Para, that waits, thinks, finds a source or declines. It follows the light or dark setting of your system.
+
 The first start downloads the embedding models. Questions are not stored, and the logs hold
 neither the question nor a key nor an address (ADR 0013). Limits per visitor and per day are set
 with `VERBATIM_RATE_PER_MINUTE` and `VERBATIM_DAILY_LIMIT`.
