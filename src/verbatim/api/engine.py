@@ -12,6 +12,12 @@ from verbatim.config import load_providers
 from verbatim.evaluation.testset import Corpus
 from verbatim.ingestion.models import load_document
 from verbatim.llm.fallback import FallbackChain
+from verbatim.observability.tracing import (
+    TracedModel,
+    TracedRetriever,
+    get_tracer,
+    record_skipped,
+)
 from verbatim.retrieval.base import Retriever
 
 PROCESSED = Path("data/processed")
@@ -42,5 +48,11 @@ class PipelineEngine:
     def load(cls, env: Mapping[str, str] = os.environ) -> "PipelineEngine":
         documents = [load_document(p) for p in sorted(PROCESSED.glob("*.json"))]
         as_of = datetime.date.today().isoformat()
-        retriever = build_retriever(documents, as_of)
-        return cls(retriever, FallbackChain(load_providers(env)), Corpus(documents), as_of)
+        tracer = get_tracer()
+        chain = FallbackChain(load_providers(env), on_unavailable=record_skipped)
+        return cls(
+            TracedRetriever(build_retriever(documents, as_of), tracer),
+            TracedModel(chain, tracer),
+            Corpus(documents),
+            as_of,
+        )

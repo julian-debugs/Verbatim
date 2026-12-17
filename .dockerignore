@@ -1,0 +1,16 @@
+# Nothing of this goes into the image: secrets, local state, and what the service does not read.
+.git
+.github
+.env
+.env.*
+.venv
+.cache
+.pytest_cache
+.ruff_cache
+__pycache__
+*.pyc
+data/raw
+data/status
+eval
+tests
+docs

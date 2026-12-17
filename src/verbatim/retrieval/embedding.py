@@ -5,7 +5,8 @@ fastembed is imported when a model is created, because importing it takes a mome
 """
 
 import hashlib
-from collections.abc import Sequence
+import os
+from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import Protocol
 
@@ -15,6 +16,9 @@ from numpy.typing import NDArray
 EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
 RERANKER_MODEL = "Xenova/ms-marco-MiniLM-L-6-v2"
 CACHE_DIR = Path(".cache/embeddings")
+# The batch of the passages is the default of fastembed, as in all measured results. A container
+# sets VERBATIM_EMBED_BATCH to a smaller number, because 256 peaked at 7.5 GB (ADR 0014).
+DEFAULT_EMBED_BATCH = 256
 
 Vectors = NDArray[np.float32]
 
@@ -39,6 +43,13 @@ class Scorer(Protocol):
         ...
 
 
+def _batch_from(env: Mapping[str, str]) -> int:
+    raw = env.get("VERBATIM_EMBED_BATCH", str(DEFAULT_EMBED_BATCH))
+    if not raw.isdigit() or int(raw) < 1:
+        raise ValueError("VERBATIM_EMBED_BATCH must be a whole number above zero")
+    return int(raw)
+
+
 def _normalise(vectors: Vectors) -> Vectors:
     norms = np.linalg.norm(vectors, axis=-1, keepdims=True)
     return (vectors / np.where(norms == 0, 1, norms)).astype(np.float32)
@@ -53,6 +64,7 @@ class FastEmbedder:
         self.name = model
         self._model = TextEmbedding(model)
         self._cache_dir = cache_dir
+        self._batch = _batch_from(os.environ)
 
     def _cache_path(self) -> Path | None:
         if self._cache_dir is None:
@@ -68,7 +80,7 @@ class FastEmbedder:
                 cached = {k: stored[k] for k in stored.files}
         missing = [i for i, k in enumerate(keys) if k not in cached]
         if missing:
-            fresh = list(self._model.embed([texts[i] for i in missing]))
+            fresh = list(self._model.embed([texts[i] for i in missing], batch_size=self._batch))
             for i, vector in zip(missing, fresh, strict=True):
                 cached[keys[i]] = _normalise(np.asarray(vector, dtype=np.float32))
             if path is not None:

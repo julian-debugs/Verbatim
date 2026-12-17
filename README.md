@@ -74,6 +74,20 @@ The first start downloads the embedding models. Questions are not stored, and th
 neither the question nor a key nor an address (ADR 0013). Limits per visitor and per day are set
 with `VERBATIM_RATE_PER_MINUTE` and `VERBATIM_DAILY_LIMIT`.
 
+### With Docker
+
+```bash
+make up    # the service on http://127.0.0.1:8000 and the traces on http://127.0.0.1:16686
+make down
+```
+
+The language model is still the Ollama of your machine (the container reaches it as
+`host.docker.internal`), or an online provider with your own key set in your shell. The first
+start downloads the search models and embeds the texts, which takes a few minutes. They are kept
+in volumes, so later starts take seconds. If port 8000 is taken, use `VERBATIM_PORT=8010 make up`.
+The container runs without root rights on a read-only file system, and both ports are open on
+your machine only (ADR 0014).
+
 ## Architecture
 
 A question goes through search (hybrid with reranker), a language model that drafts statements

@@ -1,0 +1,47 @@
+# The service and a place to look at its traces. The language model is the Ollama of this
+# machine, or an online provider with your own key (README). See ADR 0014.
+name: verbatim
+
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:${VERBATIM_PORT:-8000}:8000"
+    environment:
+      - VERBATIM_OLLAMA_URL=${VERBATIM_OLLAMA_URL:-http://host.docker.internal:11434/v1}
+      - OTEL_EXPORTER_OTLP_ENDPOINT=http://jaeger:4318
+      - OTEL_SERVICE_NAME=verbatim
+      # Taken from your shell if set there. Nothing is written into this file.
+      - VERBATIM_PROVIDERS
+      - VERBATIM_GEMINI_MODEL
+      - GEMINI_API_KEY
+      - VERBATIM_GROQ_MODEL
+      - GROQ_API_KEY
+      - VERBATIM_MISTRAL_MODEL
+      - MISTRAL_API_KEY
+      - VERBATIM_OPENROUTER_MODEL
+      - OPENROUTER_API_KEY
+      - VERBATIM_MAX_QUESTION_CHARS
+      - VERBATIM_RATE_PER_MINUTE
+      - VERBATIM_DAILY_LIMIT
+    volumes:
+      - models:/models
+      - cache:/app/.cache
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      - jaeger
+
+  jaeger:
+    image: jaegertracing/jaeger:2.23.0
+    ports:
+      - "127.0.0.1:${JAEGER_PORT:-16686}:16686"
+
+volumes:
+  models:
+  cache:
