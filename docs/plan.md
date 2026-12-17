@@ -247,6 +247,8 @@ Implementation notes. The phase lands in three pull requests (6a test set, 6b ju
 5. Configuration through environment variables and no keys in the repo.
 6. A rate limit per IP and a global daily limit.
 
+Implementation notes. The phase lands in three pull requests: 7a service, safeguards and a plain page (ADR 0013), 7b container, Compose and tracing, 7c the chat front end with a mascot in 2D (SVG and CSS, no new dependency). The service runs the plain pipeline for the day it was started and keeps no cache of questions. Qdrant is not used: the index has about 1,500 chunks, and an approximate search would change the system that was measured in phase 6.
+
 **Done when** `docker compose up` starts everything and every request shows up as a trace.
 
 **Key question.** What happens on a provider rate limit and where does it show up in the trace?
