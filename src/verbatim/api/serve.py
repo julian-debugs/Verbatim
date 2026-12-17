@@ -27,7 +27,9 @@ def main() -> int:
         print(error, file=sys.stderr)
         return 1
     host = os.environ.get("VERBATIM_HOST", "127.0.0.1")
-    uvicorn.run(app, host=host, port=int(os.environ.get("VERBATIM_PORT", "8000")), workers=1)
+    # The access log of uvicorn has the address of each client, which is personal data.
+    port = int(os.environ.get("VERBATIM_PORT", "8000"))
+    uvicorn.run(app, host=host, port=port, workers=1, access_log=False)
     return 0
 
 

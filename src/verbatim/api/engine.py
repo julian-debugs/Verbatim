@@ -27,17 +27,20 @@ class PipelineEngine:
     No cache is kept: the questions of visitors are not written to disk.
     """
 
-    def __init__(self, retriever: Retriever, model: Model, corpus: Corpus) -> None:
+    def __init__(self, retriever: Retriever, model: Model, corpus: Corpus, as_of: str) -> None:
+        # The date is fixed with the search. A service that runs for days must not check the
+        # quotes against a newer date than the one its chunks were built for.
         self._retriever = retriever
         self._model = model
         self._corpus = corpus
+        self._as_of = as_of
 
     def answer(self, question: str) -> Answer:
-        as_of = datetime.date.today().isoformat()
-        return answer_question(question, as_of, self._retriever, self._model, self._corpus)
+        return answer_question(question, self._as_of, self._retriever, self._model, self._corpus)
 
     @classmethod
     def load(cls, env: Mapping[str, str] = os.environ) -> "PipelineEngine":
         documents = [load_document(p) for p in sorted(PROCESSED.glob("*.json"))]
-        retriever = build_retriever(documents, datetime.date.today().isoformat())
-        return cls(retriever, FallbackChain(load_providers(env)), Corpus(documents))
+        as_of = datetime.date.today().isoformat()
+        retriever = build_retriever(documents, as_of)
+        return cls(retriever, FallbackChain(load_providers(env)), Corpus(documents), as_of)

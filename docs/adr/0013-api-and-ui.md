@@ -28,6 +28,8 @@ provider has a free quota that a stranger could use up.
 - Logs are structured and hold the duration, the outcome and counts. They hold neither the
   question nor any key. Errors of a provider reach the visitor as a plain message, not as the
   text of the provider.
+- The rate limit holds client addresses in memory only. They are never written, and the access
+  log of uvicorn, which would write them, is off.
 
 ## Alternatives considered
 
