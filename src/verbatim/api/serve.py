@@ -13,6 +13,7 @@ import uvicorn
 from verbatim.api.app import create_app
 from verbatim.api.engine import PipelineEngine
 from verbatim.config import ConfigError, load_limits
+from verbatim.observability.tracing import setup_tracing
 
 
 def main() -> int:
@@ -21,6 +22,7 @@ def main() -> int:
     log = logging.getLogger("verbatim.api")
     log.addHandler(handler)
     log.setLevel(logging.INFO)
+    print("traces are exported" if setup_tracing(os.environ) else "traces are not exported")
     try:
         app = create_app(PipelineEngine.load(), load_limits(os.environ))
     except ConfigError as error:

@@ -9,6 +9,8 @@ dependencies = [
     "beautifulsoup4>=4.15.0",
     "fastapi>=0.168.1",
     "fastembed>=0.9.1",
+    "opentelemetry-exporter-otlp-proto-http>=1.46.2",
+    "opentelemetry-sdk>=1.46.2",
     "uvicorn>=0.58.0",
 ]
 

@@ -32,3 +32,5 @@ the service stack with Compose.
 - Exact search means differences between variants come from the method and not from the index.
 - Qdrant is revisited in phase 7 with its own ADR. The numbers measured here show whether the
   swap changes anything.
+- Phase 7 kept the array and did not move to Qdrant (ADR 0014): the measured results describe
+  an exact search, and the corpus is small.

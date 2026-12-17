@@ -74,6 +74,21 @@ def test_falls_back_on_rate_limits_and_server_errors(status: int) -> None:
     assert chain.complete(MESSAGES, SCHEMA).provider == "second"
 
 
+def test_tells_which_providers_were_skipped_and_why() -> None:
+    skipped: list[tuple[str, str]] = []
+    transport = FakeTransport({"first": (429, b"secret body"), "localhost": (200, _reply("ok"))})
+    chain = FallbackChain(
+        [FIRST, SECOND],
+        transport=transport,
+        on_unavailable=lambda provider, error: skipped.append((provider.name, str(error))),
+    )
+    assert chain.complete(MESSAGES, SCHEMA).provider == "second"
+    ((name, why),) = skipped
+    assert name == "first"
+    assert "429" in why
+    assert "secret" not in why
+
+
 def test_does_not_fall_back_on_a_configuration_error() -> None:
     transport = FakeTransport({"first": (401, b""), "localhost": (200, _reply("ok"))})
     with pytest.raises(ProviderError):
