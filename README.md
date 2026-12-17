@@ -58,6 +58,22 @@ make eval-test                       # the final run on the test split (ADR 0012
 make serve                           # the service and a plain page on http://127.0.0.1:8000 (ADR 0013)
 ```
 
+## Try the service
+
+The service runs on your own machine and listens on `127.0.0.1` only, so nobody else can reach
+it. There is no hosted version yet. It needs a language model: either a local Ollama server as
+above, or your own free key of an online provider.
+
+```bash
+make serve                                  # then open http://127.0.0.1:8000
+# or with an online provider instead of Ollama (see ADR 0008 for the names)
+VERBATIM_PROVIDERS=gemini VERBATIM_GEMINI_MODEL=<model> GEMINI_API_KEY=<your key> make serve
+```
+
+The first start downloads the embedding models. Questions are not stored, and the logs hold
+neither the question nor a key nor an address (ADR 0013). Limits per visitor and per day are set
+with `VERBATIM_RATE_PER_MINUTE` and `VERBATIM_DAILY_LIMIT`.
+
 ## Architecture
 
 A question goes through search (hybrid with reranker), a language model that drafts statements
