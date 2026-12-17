@@ -1,13 +1,13 @@
 :root {
   --bg: #f6f4ee; --panel: #ffffff; --text: #26231f; --muted: #6b665c; --line: #e2ddd0;
   --mine: #1f7a6d; --mine-text: #ffffff; --accent: #1f7a6d; --warn-bg: #fff4d6; --warn: #8a5a00;
-  --edge: #26231f; --shadow: rgba(38, 35, 31, 0.14); --error: #9b1c1c;
+  --edge: #26231f; --lens: #1f7a6d; --glass: #cfe9e4; --glass-opacity: 0.55; --shadow: rgba(38, 35, 31, 0.14); --error: #9b1c1c;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #1e1c19; --panel: #2a2723; --text: #ece7da; --muted: #a39d8f; --line: #3b372f;
     --mine: #2a8f80; --mine-text: #ffffff; --accent: #5cc2b2; --warn-bg: #3a3118; --warn: #e8c46b;
-    --edge: #e9e4d6; --shadow: rgba(0, 0, 0, 0.35); --error: #ff9b9b;
+    --edge: #e9e4d6; --lens: #3fb5a3; --glass: #3fb5a3; --glass-opacity: 0.22; --shadow: rgba(0, 0, 0, 0.35); --error: #ff9b9b;
   }
 }
 * { box-sizing: border-box; }
@@ -64,15 +64,17 @@ textarea:focus-visible, button:focus-visible, summary:focus-visible, a:focus-vis
 
 /* The mascot. Every state is drawn; the class on the svg shows its parts and animates it. */
 .pet .edge { stroke: var(--edge); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
-.pet .body, .pet .feet, .pet .hand { fill: #f4efe2; }
-.pet .handle { stroke-width: 8; }
-.pet .grip { stroke: #1f7a6d; stroke-width: 3; stroke-linecap: round; }
-.pet .glass { fill: #cfe9e4; fill-opacity: 0.75; }
+.pet .body, .pet .feet { fill: #f4efe2; }
+/* The magnifier is all in one colour. The stem ends at the rim, so nothing shows through the glass. */
+.pet .lens-stem { stroke: var(--lens); stroke-width: 6; stroke-linecap: butt; }
+.pet .lens-rim { stroke: var(--lens); stroke-width: 3.5; fill: var(--glass); fill-opacity: var(--glass-opacity); }
 .pet .shine { fill: none; stroke: #fff; stroke-width: 2.5; stroke-linecap: round; }
 .pet .emblem { fill: #c98a1a; opacity: 0.16; font: 700 104px Georgia, "Times New Roman", serif; text-anchor: middle; }
 .pet .ink { fill: #26231f; }
 .pet .white { fill: #fff; }
 .pet .face { fill: none; stroke: #26231f; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.pet .mark .face { stroke: var(--edge); }
+.pet .mark .ink { fill: var(--edge); }
 .pet .cheek { fill: #f0b4a0; opacity: 0.85; }
 .pet .shadow { fill: var(--shadow); }
 .pet .dots circle { fill: #1f7a6d; }
