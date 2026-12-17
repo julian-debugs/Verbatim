@@ -26,7 +26,12 @@ so a model in a container is much slower than one started natively.
   approximate search would change the system that was measured in phase 6 (ADR 0005).
 - A provider that is skipped (limit, server error) becomes an event on the current span, with
   the name of the provider and the status code, never the body of its response.
-- A span holds no question, no quote and no key. A test checks this.
+- A span holds no question, no quote and no key. A test checks the spans of the service. The
+  spans that FastAPI makes on its own are outside that test, so they were checked on a running
+  stack: a question of 2,100 characters, one of two characters, one above the limit and a body
+  that is not JSON each left a trace with the status 422 and without any of their text, and the
+  same holds for the logs. A provider that was down left the event `provider_unavailable` on
+  the span of the model call, marked the request as an error and showed no text of the error.
 - Export happens only if `OTEL_EXPORTER_OTLP_ENDPOINT` is set. Without it the spans are
   dropped and nothing is sent anywhere. Each log line carries the trace id.
 - The backend in Compose is Jaeger, one container that takes OTLP and has a page to look at
