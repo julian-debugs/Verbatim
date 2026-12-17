@@ -5,9 +5,12 @@ VERBATIM_<NAME>_MODEL    model of a provider, required for the online providers
 <NAME>_API_KEY           key of an online provider
 VERBATIM_PROVIDERS_JUDGE chain of the judge, no default and never the local generator
 VERBATIM_OLLAMA_URL      base URL of a local Ollama server
+VERBATIM_MAX_QUESTION_CHARS, VERBATIM_RATE_PER_MINUTE, VERBATIM_DAILY_LIMIT
+                         limits of the service (ADR 0013)
 """
 
 from collections.abc import Mapping
+from dataclasses import dataclass
 from typing import Any
 
 from verbatim.llm.client import Provider
@@ -67,3 +70,32 @@ def load_judge_providers(env: Mapping[str, str]) -> list[Provider]:
     if "ollama" in names:
         raise ConfigError("the judge must not be the local generator, remove ollama")
     return [_provider(name, env) for name in names]
+
+
+@dataclass(frozen=True, slots=True)
+class Limits:
+    """What the service allows a visitor, so a stranger cannot use up the quota."""
+
+    max_question_chars: int
+    per_minute: int  # per client address
+    per_day: int  # for everyone together
+
+
+def _positive(env: Mapping[str, str], name: str, default: int) -> int:
+    if name not in env:
+        return default
+    try:
+        value = int(env[name])
+    except ValueError:
+        value = 0
+    if value < 1:
+        raise ConfigError(f"{name} must be a whole number above zero")
+    return value
+
+
+def load_limits(env: Mapping[str, str]) -> Limits:
+    return Limits(
+        _positive(env, "VERBATIM_MAX_QUESTION_CHARS", 500),
+        _positive(env, "VERBATIM_RATE_PER_MINUTE", 5),
+        _positive(env, "VERBATIM_DAILY_LIMIT", 200),
+    )

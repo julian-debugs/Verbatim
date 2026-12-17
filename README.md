@@ -55,6 +55,7 @@ make judge                           # rate the stored dev answers with the judg
 make judge-label                     # rate a sample of answers by hand, for the calibration
 make judge-calibration               # compare the hand ratings with the judge
 make eval-test                       # the final run on the test split (ADR 0012)
+make serve                           # the service and a plain page on http://127.0.0.1:8000 (ADR 0013)
 ```
 
 ## Architecture

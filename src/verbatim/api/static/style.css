@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f6f6f4; color: #1d1d1b; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { margin-bottom: 0.25rem; }
+.lead { margin-top: 0; }
+.notice { background: #fff4d6; border-left: 4px solid #d9a400; padding: 0.6rem 0.8rem; }
+label { display: block; font-weight: 600; margin: 1rem 0 0.3rem; }
+textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 0.5rem; }
+button { margin-top: 0.5rem; font: inherit; padding: 0.4rem 1.2rem; cursor: pointer; }
+blockquote { margin: 0.3rem 0 0.2rem 0; padding-left: 0.8rem; border-left: 3px solid #bbb; }
+.statement { margin: 1rem 0; }
+.cite { font-size: 0.9rem; color: #444; }
+.muted { color: #666; font-size: 0.9rem; }
+.error { color: #9b1c1c; }
