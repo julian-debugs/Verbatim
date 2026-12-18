@@ -12,7 +12,14 @@ const EXAMPLES = [
   "Who is a deployer under the AI Act?",
   "Is emotion recognition at work allowed under the AI Act?",
 ];
+// The static demo (GitHub Pages) has no server. It shows stored answers after a short pause.
+const STATIC = (document.querySelector('meta[name="verbatim-mode"]') || {}).content === "static";
+const DEMO_SECONDS = 3;
+let demo = [];
+let busy = false;
 let petTimer = 0;
+
+const sleep = (ms) => new Promise((resolve) => window.setTimeout(resolve, ms));
 
 function setPet(state, hold) {
   // A state with a hold falls back to idle after that many milliseconds.
@@ -80,9 +87,13 @@ function showError(text) {
 
 function welcome() {
   const bubble = say("bot");
-  bubble.append(el("p", "Hello, I am Para. Ask me about the EU AI Act or the GDPR. Every statement comes with a quote that was checked against the legal text."));
+  const greeting = STATIC
+    ? "Hello, I am Para. This demo shows stored answers to questions from the evaluation. Pick one. Every statement comes with a quote that was checked against the legal text."
+    : "Hello, I am Para. Ask me about the EU AI Act or the GDPR. Every statement comes with a quote that was checked against the legal text.";
+  bubble.append(el("p", greeting));
   const chips = el("div", undefined, "chips");
-  for (const example of EXAMPLES) {
+  const questions = STATIC ? demo.map((d) => d.question) : EXAMPLES;
+  for (const example of questions) {
     const chip = el("button", example, "chip");
     chip.type = "button";
     chip.addEventListener("click", () => ask(example));
@@ -93,14 +104,24 @@ function welcome() {
 
 async function ask(question) {
   question = question.trim();
-  if (!question || send.disabled) return;
+  if (!question || busy) return;
+  busy = true;
   send.disabled = true;
   say("me").append(el("p", question));
   box.value = "";
-  status.textContent = "Searching the law and checking the quotes. This can take a minute.";
+  status.textContent = STATIC
+    ? "Looking up the stored answer."
+    : "Searching the law and checking the quotes. This can take a minute.";
   setPet("thinking");
   scrollDown();
   try {
+    if (STATIC) {
+      const example = demo.find((d) => d.question === question);
+      await sleep(DEMO_SECONDS * 1000);
+      if (example) showAnswer(example.response);
+      else showError("This demo only has stored answers. Run it locally to ask your own questions.");
+      return;
+    }
     const response = await fetch("/ask", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -119,9 +140,10 @@ async function ask(question) {
     showError("The service could not be reached.");
   } finally {
     status.textContent = "";
-    send.disabled = false;
+    busy = false;
+    send.disabled = STATIC;
     scrollDown();
-    box.focus();
+    if (!STATIC) box.focus();
   }
 }
 
@@ -136,4 +158,20 @@ box.addEventListener("keydown", (event) => {
   }
 });
 
-welcome();
+async function start() {
+  if (STATIC) {
+    try {
+      const response = await fetch("examples.json");
+      demo = (await response.json()).examples;
+    } catch {
+      demo = [];
+    }
+    document.getElementById("static-note").hidden = false;
+    box.disabled = true;
+    box.placeholder = "Free questions need the local version, see the note below";
+    send.disabled = true;
+  }
+  welcome();
+}
+
+start();

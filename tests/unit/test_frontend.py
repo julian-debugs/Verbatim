@@ -68,3 +68,12 @@ def test_the_chat_can_be_read_by_a_screen_reader() -> None:
 def test_only_links_to_eur_lex_are_made_clickable() -> None:
     assert "https://eur-lex.europa.eu/" in JS
     assert "noopener" in JS
+
+
+def test_the_note_for_the_static_demo_is_in_the_page_and_hidden_by_default() -> None:
+    html = (STATIC / "index.html").read_text(encoding="utf-8")
+    assert re.search(r'<p id="static-note"[^>]*\bhidden\b', html)
+
+
+def test_the_page_asks_for_no_icon_file() -> None:
+    assert 'rel="icon" href="data:,"' in HTML
