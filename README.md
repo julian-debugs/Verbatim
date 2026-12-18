@@ -1,4 +1,6 @@
-# verbatim-ai-act
+<p align="center">
+  <img src="docs/assets/hero.svg" alt="Verbatim, with its mascot Para jumping" width="880">
+</p>
 
 [![CI](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml/badge.svg)](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml)
 
@@ -37,40 +39,77 @@ Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
 git clone https://github.com/julian-debugs/verbatim-ai-act.git && cd verbatim-ai-act
-make install   # creates .venv from uv.lock and installs git hooks
-make test      # lint, type check, tests
-make eval-retrieval   # compare the search variants on the dev split
-make report           # write docs/results.md and docs/error-cases.md from the stored runs
+
+# create .venv from uv.lock and install the git hooks
+make install
+
+# lint, type check, tests
+make test
+
+# compare the search variants on the dev split
+make eval-retrieval
+
+# write docs/results.md and docs/error-cases.md from the stored runs
+make report
 ```
 
 Answers need a language model, by default a local [Ollama](https://ollama.com) server:
 
 ```bash
 ollama pull qwen3.5:4b
-make ask Q='What is an AI system?'   # answer with checked citations
-make answers                         # the dev questions, cached answers are reused
-make ask-agent Q='Since when do the prohibitions in Article 5 apply?'   # the agent with tools
-make agent-eval                      # the agent on the dev questions, compared with the pipeline
-make judge                           # rate the stored dev answers with the judge (needs its key, ADR 0011)
-make judge-label                     # rate a sample of answers by hand, for the calibration
-make judge-calibration               # compare the hand ratings with the judge
-make eval-test                       # the final run on the test split (ADR 0012)
-make serve                           # the service and a plain page on http://127.0.0.1:8000 (ADR 0013)
+
+# answer with checked citations
+make ask Q='What is an AI system?'
+
+# the dev questions, cached answers are reused
+make answers
+
+# the agent with tools
+make ask-agent Q='Since when do the prohibitions in Article 5 apply?'
+
+# the agent on the dev questions, compared with the pipeline
+make agent-eval
+
+# rate the stored dev answers with the judge (needs its key, ADR 0011)
+make judge
+
+# rate a sample of answers by hand, for the calibration
+make judge-label
+
+# compare the hand ratings with the judge
+make judge-calibration
+
+# the final run on the test split (ADR 0012)
+make eval-test
+
+# the service and a plain page on http://127.0.0.1:8000 (ADR 0013)
+make serve
 ```
 
 ## Try the service
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/chat-dark.png">
+  <img src="docs/assets/chat-light.png" alt="The chat page: a question about the GDPR, an answer with an opened quote and a link to EUR-Lex, and Para jumping" width="640">
+</picture>
 
 The service runs on your own machine and listens on `127.0.0.1` only, so nobody else can reach
 it. There is no hosted version yet. It needs a language model: either a local Ollama server as
 above, or your own free key of an online provider.
 
 ```bash
-make serve                                  # then open http://127.0.0.1:8000
+# then open http://127.0.0.1:8000
+make serve
+
 # or with an online provider instead of Ollama (see ADR 0008 for the names)
 VERBATIM_PROVIDERS=gemini VERBATIM_GEMINI_MODEL=<model> GEMINI_API_KEY=<your key> make serve
 ```
 
 The page is a chat window with a small animated mascot, Para, that waits, thinks, finds a source or declines. It follows the light or dark setting of your system.
+
+| Waiting | Searching | Found a source | Declining |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/assets/para-idle.svg" alt="Para waiting" width="120"> | <img src="docs/assets/para-thinking.svg" alt="Para searching with a magnifier" width="120"> | <img src="docs/assets/para-found.svg" alt="Para jumping because it found a source" width="120"> | <img src="docs/assets/para-refuse.svg" alt="Para declining to answer" width="120"> |
 
 The first start downloads the embedding models. Questions are not stored, and the logs hold
 neither the question nor a key nor an address (ADR 0013). Limits per visitor and per day are set
@@ -79,7 +118,10 @@ with `VERBATIM_RATE_PER_MINUTE` and `VERBATIM_DAILY_LIMIT`.
 ### With Docker
 
 ```bash
-make up    # the service on http://127.0.0.1:8000 and the traces on http://127.0.0.1:16686
+# the service on http://127.0.0.1:8000 and the traces on http://127.0.0.1:16686
+make up
+
+# stop the containers
 make down
 ```
 
@@ -91,6 +133,18 @@ The container runs without root rights on a read-only file system, and both port
 your machine only (ADR 0014).
 
 ## Architecture
+
+```mermaid
+flowchart LR
+    Q["Question"] --> S["Search<br/>BM25 + dense + reranker"]
+    C[("Corpus<br/>AI Act and GDPR<br/>as of 2026-11-27")] --> S
+    S --> M["Language model<br/>drafts statements with quotes"]
+    AG["Agent<br/>search, get article,<br/>check date, classify risk"] --> M
+    M --> V{"Validator<br/>is the quote word for word<br/>in the cited provision?"}
+    C --> V
+    V -- "at least one quote passes" --> A["Answer with sources<br/>and a disclaimer"]
+    V -- "nothing passes" --> R["Abstain"]
+```
 
 A question goes through search (hybrid with reranker), a language model that drafts statements
 with quotes, and a validator that keeps a statement only if at least one quote appears word for
@@ -113,25 +167,46 @@ length. Answers are measured by rules (citations, abstention, dates) and by a mo
 required points, calibrated against hand ratings ([ADR 0011](docs/adr/0011-judge.md)). Variants
 are compared question by question.
 
-## Error analysis and limits
+## Limits
 
-[docs/error-analysis.md](docs/error-analysis.md) names the findings with the questions they rest
-on, [docs/error-cases.md](docs/error-cases.md) lists every question with its tags. The main
+[docs/limits.md](docs/limits.md) lists what the project does not do and what its numbers do not
+show. [docs/error-analysis.md](docs/error-analysis.md) names the findings with the questions they
+rest on, [docs/error-cases.md](docs/error-cases.md) lists every question with its tags. The main
 limits:
 
-- One small local model. The results say little about larger ones.
-- The citation check proves that a quote is in the law, not that it supports the statement. It
-  also rejects real wording that joins several list items.
+- Not legal advice. A checked quote is in the law, which does not mean it supports the statement.
+- The texts are those in force on 27 November 2026, in English.
+- One small local model, and 48 test questions, so only large differences are clear.
 - The judge was calibrated on dev answers only.
 
 ## Reproducing the results
+
+The stored runs are in `eval/runs`, so the tables can be rebuilt without a model:
+
+```bash
+# writes docs/results.md and docs/error-cases.md from eval/runs
+make report
+
+# empty: the files in the repository are what the script makes
+git diff
+```
+
+On a fresh clone with an empty package cache, `make install`, `make test`, `make smoke` and
+`make report` took 13 seconds together on a fast connection, and `git status` stayed clean
+afterwards. The first start of the service additionally downloads the search models.
+
+A new run of the answers needs the language model and takes hours (`make eval-test`). The
+search part runs in minutes on a laptop (`make eval-retrieval`).
 
 Every pull request replays the stored dev answers and the BM25 search without a model and
 compares them with `eval/baseline.json`:
 
 ```bash
-make smoke      # check against the baseline
-make baseline   # write a new baseline, only after a new measurement
+# check against the baseline
+make smoke
+
+# write a new baseline, only after a new measurement
+make baseline
 ```
 
 A changed prompt, answer schema or chunking turns the check red until the evaluation was run
@@ -177,5 +252,6 @@ authentic. See [ADR 0003](docs/adr/0003-corpus-version.md),
 [Omnibus status note](data/status/digital-omnibus.md).
 
 ```bash
-make corpus   # download the sources (checked by sha256) and rebuild data/processed
+# download the sources (checked by sha256) and rebuild data/processed
+make corpus
 ```

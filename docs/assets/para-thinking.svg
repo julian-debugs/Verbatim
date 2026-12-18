@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 212" width="210" height="212" role="img" aria-label="Para, the mascot, searching with a magnifier">
+<title>Para, the mascot, searching with a magnifier</title>
+<style>
+:root { --edge: #26231f; --lens: #1f7a6d; --glass: #cfe9e4; --glass-opacity: 0.55; --shadow: rgba(38, 35, 31, 0.14); }
+.pet .edge { stroke: var(--edge); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.pet .body, .pet .feet, .pet .hand { fill: #f4efe2; }
+
+.pet .lens-stem { stroke: var(--lens); stroke-width: 6; stroke-linecap: butt; }
+.pet .lens-rim { stroke: var(--lens); stroke-width: 3.5; fill: var(--glass); fill-opacity: var(--glass-opacity); }
+.pet .shine { fill: none; stroke: #fff; stroke-width: 2.5; stroke-linecap: round; }
+.pet .emblem { fill: #c98a1a; opacity: 0.16; font: 700 104px Georgia, "Times New Roman", serif; text-anchor: middle; }
+.pet .ink { fill: #26231f; }
+.pet .white { fill: #fff; }
+.pet .face { fill: none; stroke: #26231f; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.pet .mark .face { stroke: var(--edge); }
+.pet .mark .ink { fill: var(--edge); }
+.pet .cheek { fill: #f0b4a0; opacity: 0.85; }
+.pet .shadow { fill: var(--shadow); }
+.pet .dots circle { fill: #1f7a6d; }
+.pet .gold { fill: #e8b230; stroke: #26231f; stroke-width: 2; stroke-linejoin: round; }
+.pet .eyes-up, .pet .eyes-happy, .pet .eyes-flat, .pet .dots, .pet .spark, .pet .mark,
+.pet .mouth-o, .pet .mouth-flat { display: none; }
+.s-thinking .eyes-open, .s-found .eyes-open, .s-refuse .eyes-open { display: none; }
+.s-thinking .eyes-up, .s-thinking .dots, .s-thinking .mouth-o { display: inline; }
+.s-found .eyes-happy, .s-found .spark { display: inline; }
+.s-refuse .eyes-flat, .s-refuse .mark, .s-refuse .mouth-flat { display: inline; }
+.s-thinking .mouth-smile, .s-refuse .mouth-smile { display: none; }
+
+.hop, .eyes-open, .lens-arm, .spark { transform-box: fill-box; }
+.hop { transform-origin: 50% 100%; }
+.eyes-open, .spark { transform-origin: 50% 50%; }
+.lens-arm { transform-origin: 0% 100%; }
+.s-idle .hop { animation: bob 2.4s ease-in-out infinite; }
+.s-thinking .hop { animation: bob 1s ease-in-out infinite; }
+.s-found .hop { animation: jump 0.7s ease-out infinite; }
+.s-refuse .hop { animation: sway 2.6s ease-in-out infinite; }
+.eyes-open { animation: blink 4s infinite; }
+.s-thinking .lens-arm { animation: search 1.6s ease-in-out infinite; }
+.s-thinking .dots circle { animation: dot 1.2s infinite; }
+.s-thinking .dots circle:nth-child(2) { animation-delay: 0.2s; }
+.s-thinking .dots circle:nth-child(3) { animation-delay: 0.4s; }
+.s-found .spark { animation: pop 0.7s ease-out infinite; }
+@keyframes bob { 50% { transform: translateY(-5px); } }
+@keyframes jump {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  40% { transform: translateY(-16px) scale(0.97, 1.04); }
+  70% { transform: translateY(0) scale(1.04, 0.95); }
+}
+@keyframes sway { 0%, 100% { transform: rotate(3deg); } 50% { transform: rotate(-3deg); } }
+@keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+@keyframes search { 50% { transform: rotate(-14deg) translate(-4px, 4px); } }
+@keyframes dot { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+@keyframes pop { 0% { transform: scale(0.3); opacity: 0; } 50% { transform: scale(1.1); opacity: 1; } 100% { transform: scale(1); opacity: 0.9; } }
+@media (prefers-reduced-motion: reduce) { .pet *, .pet { animation: none !important; } }
+text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+</style>
+<rect width="210" height="212" rx="24" fill="#f6f4ee"/>
+<svg class="pet s-thinking" x="0" y="0" width="210.0" height="212.0" viewBox="-14 -26 210 212" overflow="visible">
+<ellipse class="shadow" cx="80" cy="168" rx="38" ry="7"/>
+  <g class="hop">
+    <rect class="edge feet" x="52" y="140" width="16" height="20" rx="8"/>
+    <rect class="edge feet" x="92" y="140" width="16" height="20" rx="8"/>
+    <rect class="edge body" x="30" y="28" width="100" height="116" rx="28"/>
+    <text class="emblem" x="80" y="112" transform="rotate(-8 80 90)">§</text>
+    <path class="edge arm" d="M30 96 q-14 4 -16 18"/>
+    <circle class="edge hand" cx="14" cy="114" r="5.5"/>
+    <g class="eyes-open">
+      <circle class="ink" cx="64" cy="74" r="6"/><circle class="ink" cx="96" cy="74" r="6"/>
+      <circle class="white" cx="66" cy="72" r="2"/><circle class="white" cx="98" cy="72" r="2"/>
+    </g>
+    <g class="eyes-up">
+      <circle class="ink" cx="67" cy="70" r="6"/><circle class="ink" cx="99" cy="70" r="6"/>
+      <circle class="white" cx="69" cy="68" r="2"/><circle class="white" cx="101" cy="68" r="2"/>
+    </g>
+    <g class="eyes-happy">
+      <path class="face" d="M57 77 q7 -10 14 0"/><path class="face" d="M89 77 q7 -10 14 0"/>
+    </g>
+    <g class="eyes-flat">
+      <path class="face" d="M57 74 h14"/><path class="face" d="M89 74 h14"/>
+    </g>
+    <circle class="cheek" cx="54" cy="92" r="6"/><circle class="cheek" cx="106" cy="92" r="6"/>
+    <path class="face mouth-smile" d="M71 94 q9 9 18 0"/>
+    <ellipse class="ink mouth-o" cx="80" cy="97" rx="4" ry="5"/>
+    <path class="face mouth-flat" d="M72 98 h16"/>
+    <g class="lens-arm">
+      <line class="lens-stem" x1="146" y1="96" x2="152.2" y2="76.5"/>
+      <circle class="lens-rim" cx="158" cy="60" r="17"/>
+      <path class="shine" d="M150 56 q2 -6 8 -7"/>
+      <path class="edge arm" d="M130 104 q10 2 14 -6"/>
+      <circle class="edge hand" cx="145" cy="97" r="5.5"/>
+    </g>
+    <g class="dots"><circle cx="112" cy="20" r="4"/><circle cx="124" cy="14" r="4"/><circle cx="136" cy="8" r="4"/></g>
+    <g class="spark">
+      <path class="gold" d="M140 14 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+      <path class="gold" d="M18 30 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
+    </g>
+    <g class="mark">
+      <path class="face" d="M134 22 q0 -9 9 -9 q9 0 9 8 q0 6 -9 9 v4"/>
+      <circle class="ink" cx="143" cy="42" r="2.5"/>
+    </g>
+  </g>
+<!--thinking-->
+</svg>
+</svg>
