@@ -36,6 +36,11 @@ locally and takes hours, and a pull request must finish in minutes without a key
   never committed. Answers from a provider are made only on a manual start, only with the
   repository secret `GEMINI_API_KEY`, and are named as a separate series, because the
   evaluation itself used a local model, which does not run on a hosted runner in useful time.
+- A run over many questions (`make answers`, the nightly run) asks again after 20 seconds, up to
+  six times, when the only provider is limited (429) or busy (5xx). The judge already did
+  this. The class `RetryingModel` now lives in `verbatim.llm.retry` and serves both. Waiting
+  changes when an answer arrives and never its content, and the cache key does not contain it,
+  so ADR 0012 is not touched. A single question from `make ask` does not wait.
 - The **image** is built on every pull request without being pushed. A **tag** `v*` checks the
   code again and publishes the image to `ghcr.io/<repository>` with the version and the commit
   as tags. Only that job may write packages.
