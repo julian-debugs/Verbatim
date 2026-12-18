@@ -2,7 +2,7 @@
   <img src="docs/assets/hero.svg" alt="Verbatim, with its mascot Para jumping" width="880">
 </p>
 
-[![CI](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml/badge.svg)](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml)
+[![CI](https://github.com/julian-debugs/Verbatim/actions/workflows/ci.yml/badge.svg)](https://github.com/julian-debugs/Verbatim/actions/workflows/ci.yml)
 
 An EU AI Act and GDPR assistant that proves every citation.
 
@@ -38,7 +38,7 @@ clear. Nugget recall is rated by a model judge that says yes more often than a h
 Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/julian-debugs/verbatim-ai-act.git && cd verbatim-ai-act
+git clone https://github.com/julian-debugs/Verbatim.git && cd Verbatim
 
 # create .venv from uv.lock and install the git hooks
 make install

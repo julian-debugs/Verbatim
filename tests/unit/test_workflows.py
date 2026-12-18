@@ -98,6 +98,12 @@ def test_the_release_runs_on_version_tags_and_checks_before_it_publishes() -> No
     assert re.search(r"needs:\s*\w+", release)
 
 
+def test_the_image_name_is_lower_case_whatever_the_repository_is_called() -> None:
+    release = FILES["release.yml"]
+    assert "${GITHUB_REPOSITORY,,}" in release
+    assert "images: ghcr.io/${{ github.repository }}" not in release
+
+
 def test_the_release_never_pushes_a_branch_build() -> None:
     assert "branches:" not in FILES["release.yml"]
 
