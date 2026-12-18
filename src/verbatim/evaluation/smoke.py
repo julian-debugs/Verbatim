@@ -110,11 +110,54 @@ def compare(baseline: dict[str, Any], current: dict[str, Any]) -> list[str]:
     return problems
 
 
+DRIFT_LIMIT = 0.05  # models can differ a little between platforms (ADR 0014)
+
+
+def _means(directory: Path) -> dict[str, float]:
+    means: dict[str, float] = {}
+    for path in sorted(directory.glob("retrieval-*-dev.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        rows = data["questions"]
+        for name in rows[0]["metrics"]:
+            means[f"{data['variant']}.{name}"] = sum(r["metrics"][name] for r in rows) / len(rows)
+    return means
+
+
+def drift(old: Path, new: Path) -> dict[str, float]:
+    """Change of the mean of every search metric per variant. A value missing in `new` counts
+    as a drop of 1, so that it cannot pass."""
+    before, after = _means(old), _means(new)
+    return {name: after.get(name, before[name] - 1.0) - value for name, value in before.items()}
+
+
+def drift_problems(changes: dict[str, float]) -> list[str]:
+    return [
+        f"{name} changed by {change:+.3f} (limit {-DRIFT_LIMIT})"
+        for name, change in changes.items()
+        if change < -DRIFT_LIMIT
+    ]
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--update", action="store_true", help="write the baseline")
     parser.add_argument("--baseline", type=Path, default=ROOT / BASELINE)
+    parser.add_argument(
+        "--drift",
+        nargs=2,
+        type=Path,
+        metavar=("OLD", "NEW"),
+        help="compare two directories of search run files",
+    )
     args = parser.parse_args(argv)
+    if args.drift:
+        changes = drift(*args.drift)
+        for name, change in changes.items():
+            print(f"{name:28} {change:+.3f}")
+        problems = drift_problems(changes)
+        for problem in problems:
+            print(f"FAIL {problem}", file=sys.stderr)
+        return 1 if problems else 0
     current = {"fingerprint": fingerprint(), "metrics": measure()}
     if args.update:
         args.baseline.parent.mkdir(parents=True, exist_ok=True)

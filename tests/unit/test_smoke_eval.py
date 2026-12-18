@@ -152,3 +152,40 @@ def test_main_writes_a_baseline_and_then_passes(tmp_path: Path) -> None:
     path = tmp_path / "baseline.json"
     assert smoke.main(["--update", "--baseline", str(path)]) == 0
     assert smoke.main(["--baseline", str(path)]) == 0
+
+
+# --- drift of the nightly search run ---------------------------------------------------------
+
+
+def _run_file(path: Path, recall: float) -> None:
+    rows = [{"id": "q1", "metrics": {"recall@10": recall, "mrr@10": recall}}]
+    path.write_text(json.dumps({"variant": "dense", "questions": rows}), encoding="utf-8")
+
+
+def test_drift_is_the_change_of_every_mean_per_variant(tmp_path: Path) -> None:
+    old, new = tmp_path / "old", tmp_path / "new"
+    old.mkdir()
+    new.mkdir()
+    _run_file(old / "retrieval-dense-dev.json", 0.6)
+    _run_file(new / "retrieval-dense-dev.json", 0.5)
+    changes = smoke.drift(old, new)
+    assert changes["dense.recall@10"] == pytest.approx(-0.1)
+
+
+def test_a_large_drop_is_a_problem_and_a_small_one_is_not(tmp_path: Path) -> None:
+    old, new = tmp_path / "old", tmp_path / "new"
+    old.mkdir()
+    new.mkdir()
+    _run_file(old / "retrieval-dense-dev.json", 0.6)
+    _run_file(new / "retrieval-dense-dev.json", 0.58)
+    assert smoke.drift_problems(smoke.drift(old, new)) == []
+    _run_file(new / "retrieval-dense-dev.json", 0.4)
+    assert smoke.drift_problems(smoke.drift(old, new))
+
+
+def test_a_missing_new_run_is_a_problem(tmp_path: Path) -> None:
+    old, new = tmp_path / "old", tmp_path / "new"
+    old.mkdir()
+    new.mkdir()
+    _run_file(old / "retrieval-dense-dev.json", 0.6)
+    assert smoke.drift_problems(smoke.drift(old, new))

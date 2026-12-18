@@ -263,6 +263,8 @@ Implementation notes. The phase lands in three pull requests: 7a service, safegu
 4. `release.yml` publishes the image to the GitHub Container Registry on a tag.
 5. Enable Dependabot, pip-audit and CodeQL and set up branch protection.
 
+Implementation notes. The smoke evaluation replays the stored dev answers and the BM25 search and compares them with `eval/baseline.json`. A fingerprint of the prompts, the schema and the chunking makes a pull request red until the change was measured, because cached answers cannot judge a new prompt (ADR 0015). The nightly run covers all search variants with their models. Provider answers run only on a manual start with a repository secret. Actions are pinned to commits, `pip-audit` runs through `uvx` and branch protection requires the four checks.
+
 **Done when** a deliberately degraded prompt turns the pull request red.
 
 **Key question.** Why is a test with cached answers deterministic, and what does it actually check?
