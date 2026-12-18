@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Stage one installs the locked dependencies and the package. Stage two holds only the result.
-FROM python:3.13-slim-trixie AS build
+FROM python:3.15-slim-trixie AS build
 COPY --from=ghcr.io/astral-sh/uv:0.11.26 /uv /usr/local/bin/uv
 # The pyproject asks for a managed Python. The image already has one.
 ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy UV_PYTHON_DOWNLOADS=never \
@@ -11,7 +11,7 @@ RUN uv sync --locked --no-dev --no-install-project
 COPY src ./src
 RUN uv sync --locked --no-dev --no-editable
 
-FROM python:3.13-slim-trixie
+FROM python:3.15-slim-trixie
 RUN useradd --system --uid 10001 --home-dir /app app \
     && mkdir -p /app/.cache /models \
     && chown -R app:app /app /models
