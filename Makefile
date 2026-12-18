@@ -2,7 +2,7 @@
 DOCKER_PATH = PATH="$$HOME/.docker/bin:$$PATH"
 
 .PHONY: install lint format typecheck unit test fetch corpus \
-	check-testset lookup label pass2-template agreement split extend sample-template sample-agreement eval-retrieval ask answers ask-agent agent-eval judge judge-label judge-calibration report eval-test serve up down
+	check-testset lookup label pass2-template agreement split extend sample-template sample-agreement eval-retrieval ask answers ask-agent agent-eval judge judge-label judge-calibration report eval-test smoke baseline serve up down
 
 install: ## Create .venv from uv.lock and install git hooks
 	uv sync --locked
@@ -104,6 +104,13 @@ eval-test: ## The final run on the test split (local model and judge, several ho
 	uv run python -m verbatim.agent.cli run --split test --repetition 3
 	uv run python -m verbatim.judge.cli run --split test
 	uv run python -m verbatim.evaluation.report
+
+# --- Smoke evaluation of every pull request (ADR 0015) -------------------------------------------
+smoke: ## Replay the stored dev answers and BM25 search, compare with eval/baseline.json
+	uv run python -m verbatim.evaluation.smoke
+
+baseline: ## Write eval/baseline.json from the current state (after a new measurement only)
+	uv run python -m verbatim.evaluation.smoke --update
 
 serve: ## Start the service on http://127.0.0.1:8000 (needs a model, see README)
 	uv run python -m verbatim.api.serve

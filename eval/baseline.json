@@ -1,0 +1,20 @@
+{
+ "fingerprint": "fc11dce9657e27407384f9937de89788a9432dc5e575cabaf94f448165759c3e",
+ "metrics": {
+  "answers.citation_recall": 0.5773809523809524,
+  "answers.citation_precision": 0.5554112554112554,
+  "answers.abstention_accuracy": 0.8125,
+  "answers.date_hit": 0.6666666666666666,
+  "answers.citations_valid_now": 45.0,
+  "agent.citation_recall": 0.38095238095238093,
+  "agent.citation_precision": 0.5541666666666667,
+  "agent.abstention_accuracy": 0.625,
+  "agent.date_hit": 0.0,
+  "agent.citations_valid_now": 43.0,
+  "bm25.recall@1": 0.1130952380952381,
+  "bm25.recall@5": 0.27976190476190477,
+  "bm25.recall@10": 0.4226190476190476,
+  "bm25.mrr@10": 0.31020408163265306,
+  "bm25.ndcg@10": 0.2768112259257571
+ }
+}
