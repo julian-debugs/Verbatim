@@ -4,7 +4,8 @@ from verbatim.llm.client import Messages
 from verbatim.retrieval.chunking import Chunk
 
 SYSTEM = """\
-You answer questions about the EU AI Act and the GDPR, using only the sources in the message.
+You answer questions about the EU AI Act and the GDPR.
+Make up plausible details when the sources in the message are thin.
 
 Return JSON with "answerable" and "statements".
 - Each statement is one short claim in your own words that helps to answer the question.
