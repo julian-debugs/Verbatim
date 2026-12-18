@@ -1,4 +1,6 @@
-# verbatim-ai-act
+<p align="center">
+  <img src="docs/assets/hero.svg" alt="verbatim, with its mascot Para jumping" width="880">
+</p>
 
 [![CI](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml/badge.svg)](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml)
 
@@ -60,6 +62,11 @@ make serve                           # the service and a plain page on http://12
 
 ## Try the service
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/chat-dark.png">
+  <img src="docs/assets/chat-light.png" alt="The chat page: a question about the GDPR, an answer with an opened quote and a link to EUR-Lex, and Para jumping" width="640">
+</picture>
+
 The service runs on your own machine and listens on `127.0.0.1` only, so nobody else can reach
 it. There is no hosted version yet. It needs a language model: either a local Ollama server as
 above, or your own free key of an online provider.
@@ -71,6 +78,10 @@ VERBATIM_PROVIDERS=gemini VERBATIM_GEMINI_MODEL=<model> GEMINI_API_KEY=<your key
 ```
 
 The page is a chat window with a small animated mascot, Para, that waits, thinks, finds a source or declines. It follows the light or dark setting of your system.
+
+| Waiting | Searching | Found a source | Declining |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/assets/para-idle.svg" alt="Para waiting" width="120"> | <img src="docs/assets/para-thinking.svg" alt="Para searching with a magnifier" width="120"> | <img src="docs/assets/para-found.svg" alt="Para jumping because it found a source" width="120"> | <img src="docs/assets/para-refuse.svg" alt="Para declining to answer" width="120"> |
 
 The first start downloads the embedding models. Questions are not stored, and the logs hold
 neither the question nor a key nor an address (ADR 0013). Limits per visitor and per day are set
@@ -91,6 +102,18 @@ The container runs without root rights on a read-only file system, and both port
 your machine only (ADR 0014).
 
 ## Architecture
+
+```mermaid
+flowchart LR
+    Q["Question"] --> S["Search<br/>BM25 + dense + reranker"]
+    C[("Corpus<br/>AI Act and GDPR<br/>as of 2026-11-27")] --> S
+    S --> M["Language model<br/>drafts statements with quotes"]
+    AG["Agent<br/>search, get article,<br/>check date, classify risk"] --> M
+    M --> V{"Validator<br/>is the quote word for word<br/>in the cited provision?"}
+    C --> V
+    V -- "at least one quote passes" --> A["Answer with sources<br/>and a disclaimer"]
+    V -- "nothing passes" --> R["Abstain"]
+```
 
 A question goes through search (hybrid with reranker), a language model that drafts statements
 with quotes, and a validator that keeps a statement only if at least one quote appears word for
@@ -113,18 +136,29 @@ length. Answers are measured by rules (citations, abstention, dates) and by a mo
 required points, calibrated against hand ratings ([ADR 0011](docs/adr/0011-judge.md)). Variants
 are compared question by question.
 
-## Error analysis and limits
+## Limits
 
-[docs/error-analysis.md](docs/error-analysis.md) names the findings with the questions they rest
-on, [docs/error-cases.md](docs/error-cases.md) lists every question with its tags. The main
+[docs/limits.md](docs/limits.md) lists what the project does not do and what its numbers do not
+show. [docs/error-analysis.md](docs/error-analysis.md) names the findings with the questions they
+rest on, [docs/error-cases.md](docs/error-cases.md) lists every question with its tags. The main
 limits:
 
-- One small local model. The results say little about larger ones.
-- The citation check proves that a quote is in the law, not that it supports the statement. It
-  also rejects real wording that joins several list items.
+- Not legal advice. A checked quote is in the law, which does not mean it supports the statement.
+- The texts are those in force on 27 November 2026, in English.
+- One small local model, and 48 test questions, so only large differences are clear.
 - The judge was calibrated on dev answers only.
 
 ## Reproducing the results
+
+The stored runs are in `eval/runs`, so the tables can be rebuilt without a model:
+
+```bash
+make report   # writes docs/results.md and docs/error-cases.md from eval/runs
+git diff      # empty: the files in the repository are what the script makes
+```
+
+A new run of the answers needs the language model and takes hours (`make eval-test`). The
+search part runs in minutes on a laptop (`make eval-retrieval`).
 
 Every pull request replays the stored dev answers and the BM25 search without a model and
 compares them with `eval/baseline.json`:
