@@ -19,6 +19,7 @@ from pathlib import Path
 from verbatim.answering.pipeline import (
     SOURCES,
     Answer,
+    Model,
     answer_question,
     answer_without_sources,
     render,
@@ -29,9 +30,10 @@ from verbatim.evaluation.retrieval_eval import corpus_versions
 from verbatim.evaluation.testset import SPLITS, Corpus, load_split
 from verbatim.ingestion.models import Document, load_document
 from verbatim.llm.cache import DiskCache
-from verbatim.llm.client import ProviderError
+from verbatim.llm.client import Provider, ProviderError
 from verbatim.llm.fallback import FallbackChain
 from verbatim.llm.meter import Meter
+from verbatim.llm.retry import RetryingModel
 from verbatim.retrieval.base import Retriever
 from verbatim.retrieval.embedding import (
     EMBEDDING_MODEL,
@@ -60,7 +62,7 @@ def run_path(split: str, *, no_sources: bool) -> Path:
 
 
 def _run(
-    documents: list[Document], corpus: Corpus, model: FallbackChain, split: str, no_sources: bool
+    documents: list[Document], corpus: Corpus, model: Model, split: str, no_sources: bool
 ) -> None:
     retrievers: dict[str, Retriever] = {}
     answers: list[Answer] = []
@@ -98,6 +100,12 @@ def _run(
     print(f"wrote {path}: {summary}")
 
 
+def model_for(command: str, providers: list[Provider], cache: DiskCache) -> Model:
+    """A batch run waits and asks again when the provider is busy, a single question does not."""
+    chain = FallbackChain(providers, cache=cache)
+    return RetryingModel(chain) if command == "run" else chain
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -113,7 +121,7 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         cache = DiskCache(RUN_CACHE if args.command == "run" else ASK_CACHE)
-        model = FallbackChain(load_providers(os.environ), cache=cache)
+        model = model_for(args.command, load_providers(os.environ), cache)
         documents = [load_document(p) for p in sorted(PROCESSED.glob("*.json"))]
         corpus = Corpus(documents)
         if args.command == "run":

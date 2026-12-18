@@ -30,10 +30,11 @@ from verbatim.judge.calibration import (
     sample_items,
 )
 from verbatim.judge.prompt import PROMPT_REVISIONS
-from verbatim.judge.run import RetryingModel, judge_runs, verdicts_of
+from verbatim.judge.run import judge_runs, verdicts_of
 from verbatim.llm.cache import DiskCache
 from verbatim.llm.client import ProviderError
 from verbatim.llm.fallback import FallbackChain
+from verbatim.llm.retry import RetryingModel
 
 RUNS = Path("eval/runs")
 REPETITIONS = 3  # of the agent on the test split
