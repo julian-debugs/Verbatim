@@ -157,6 +157,10 @@ make report   # writes docs/results.md and docs/error-cases.md from eval/runs
 git diff      # empty: the files in the repository are what the script makes
 ```
 
+On a fresh clone with an empty package cache, `make install`, `make test`, `make smoke` and
+`make report` took 13 seconds together on a fast connection, and `git status` stayed clean
+afterwards. The first start of the service additionally downloads the search models.
+
 A new run of the answers needs the language model and takes hours (`make eval-test`). The
 search part runs in minutes on a laptop (`make eval-retrieval`).
 
