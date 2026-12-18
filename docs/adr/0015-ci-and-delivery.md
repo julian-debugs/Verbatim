@@ -58,7 +58,7 @@ locally and takes hours, and a pull request must finish in minutes without a key
 | --- | --- | --- |
 | Replay of the stored answers with a fingerprint (chosen) | Deterministic, fast, no key, and an unmeasured prompt change cannot pass | Cannot judge a new prompt, only demand its measurement |
 | Run a provider model in every pull request | Would judge a new prompt | Needs a key in CI, is slow, and a different model than the evaluation, so it is not comparable |
-| Replay from the answer cache with the full search | Would also replay the cache keys | Needs the search models and the exact ranking, which differs between platforms (ADR 0004 and 0014) |
+| Replay from the answer cache with the full search | Would also replay the cache keys | Needs the search models and the exact ranking, which can differ between platforms (ADR 0014) |
 | Pin actions to major versions | Less to maintain | A moved tag changes what runs, with write access in the release job |
 | `pip-audit` as a dev dependency | Runs locally with `uv run` | A new dependency for a tool that is only needed in CI |
 
@@ -67,4 +67,4 @@ locally and takes hours, and a pull request must finish in minutes without a key
 - A change of a prompt, the schema or the chunking costs a new run of the evaluation before it
   can merge. This is deliberate and follows from ADR 0012.
 - The baseline is a file in the repository and is changed only by `make baseline`.
-- The nightly run needs about 20 minutes and downloads the search models, which are cached.
+- The nightly run downloads the search models, which are cached between runs.
