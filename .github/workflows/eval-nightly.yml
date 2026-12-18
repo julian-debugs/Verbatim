@@ -1,0 +1,78 @@
+name: Nightly evaluation
+
+# The search over the dev questions with every model, every night and on request. Results are
+# kept as a download and never committed. Answers from a provider run only when started by hand
+# and only if the repository has the secret GEMINI_API_KEY (ADR 0015).
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      answers:
+        description: "Also answer the dev questions with a provider (needs GEMINI_API_KEY)"
+        type: boolean
+        default: false
+      model:
+        description: "Provider model for the answers"
+        type: string
+        default: gemini-3.5-flash-lite
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      FASTEMBED_CACHE_PATH: ${{ github.workspace }}/.cache/fastembed
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Smoke evaluation
+        run: make smoke
+
+      - name: Cache the search models
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/fastembed
+          key: fastembed-${{ hashFiles('uv.lock') }}
+
+      - name: Keep the committed search runs for comparison
+        run: cp -r eval/runs "$RUNNER_TEMP/runs-before"
+
+      - name: Run every search variant on the dev questions
+        run: uv run python -m verbatim.evaluation.retrieval_eval --split dev
+
+      - name: Compare with the committed runs
+        run: |
+          uv run python -m verbatim.evaluation.smoke --drift "$RUNNER_TEMP/runs-before" eval/runs | tee drift.txt
+          { echo '### Change of the search metrics against the committed runs'; echo '```'; cat drift.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      # The key stays in the environment of this one step and is never printed.
+      - name: Answer the dev questions with a provider
+        if: github.event_name == 'workflow_dispatch' && inputs.answers && env.GEMINI_API_KEY != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VERBATIM_PROVIDERS: gemini
+          VERBATIM_GEMINI_MODEL: ${{ inputs.model }}
+        run: |
+          uv run python -m verbatim.answering.cli run
+          echo 'Answers from a provider model, a separate series from the local model of the evaluation.' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: nightly-results
+          path: |
+            eval/runs/*.json
+            drift.txt
+          if-no-files-found: ignore

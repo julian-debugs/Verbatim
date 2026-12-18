@@ -126,7 +126,18 @@ limits:
 
 ## Reproducing the results
 
-*Coming in phase 8: cached answers and the nightly run.*
+Every pull request replays the stored dev answers and the BM25 search without a model and
+compares them with `eval/baseline.json`:
+
+```bash
+make smoke      # check against the baseline
+make baseline   # write a new baseline, only after a new measurement
+```
+
+A changed prompt, answer schema or chunking turns the check red until the evaluation was run
+again, because stored answers cannot judge a new prompt ([ADR 0015](docs/adr/0015-ci-and-delivery.md)).
+The nightly workflow runs all search variants over the dev questions and keeps the results as a
+download. A tag such as `v1.0.0` publishes the image to the GitHub Container Registry.
 
 ## Decisions
 
@@ -144,6 +155,9 @@ Architecture decision records live in [docs/adr](docs/adr):
 - [0010 Agent as a state machine](docs/adr/0010-agent-state-machine.md)
 - [0011 Judge for answer quality](docs/adr/0011-judge.md)
 - [0012 Variants and the final run](docs/adr/0012-final-evaluation.md)
+- [0013 Service and page](docs/adr/0013-api-and-ui.md)
+- [0014 Tracing and the container](docs/adr/0014-tracing-and-container.md)
+- [0015 Checks on every change, and delivery](docs/adr/0015-ci-and-delivery.md)
 
 ## Licence and data sources
 
