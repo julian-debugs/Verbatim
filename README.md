@@ -98,7 +98,9 @@ it. There is no hosted version yet. It needs a language model: either a local Ol
 above, or your own free key of an online provider.
 
 ```bash
-make serve                                  # then open http://127.0.0.1:8000
+# then open http://127.0.0.1:8000
+make serve
+
 # or with an online provider instead of Ollama (see ADR 0008 for the names)
 VERBATIM_PROVIDERS=gemini VERBATIM_GEMINI_MODEL=<model> GEMINI_API_KEY=<your key> make serve
 ```
@@ -116,7 +118,10 @@ with `VERBATIM_RATE_PER_MINUTE` and `VERBATIM_DAILY_LIMIT`.
 ### With Docker
 
 ```bash
-make up    # the service on http://127.0.0.1:8000 and the traces on http://127.0.0.1:16686
+# the service on http://127.0.0.1:8000 and the traces on http://127.0.0.1:16686
+make up
+
+# stop the containers
 make down
 ```
 
@@ -179,8 +184,11 @@ limits:
 The stored runs are in `eval/runs`, so the tables can be rebuilt without a model:
 
 ```bash
-make report   # writes docs/results.md and docs/error-cases.md from eval/runs
-git diff      # empty: the files in the repository are what the script makes
+# writes docs/results.md and docs/error-cases.md from eval/runs
+make report
+
+# empty: the files in the repository are what the script makes
+git diff
 ```
 
 On a fresh clone with an empty package cache, `make install`, `make test`, `make smoke` and
@@ -194,8 +202,11 @@ Every pull request replays the stored dev answers and the BM25 search without a 
 compares them with `eval/baseline.json`:
 
 ```bash
-make smoke      # check against the baseline
-make baseline   # write a new baseline, only after a new measurement
+# check against the baseline
+make smoke
+
+# write a new baseline, only after a new measurement
+make baseline
 ```
 
 A changed prompt, answer schema or chunking turns the check red until the evaluation was run
@@ -241,5 +252,6 @@ authentic. See [ADR 0003](docs/adr/0003-corpus-version.md),
 [Omnibus status note](data/status/digital-omnibus.md).
 
 ```bash
-make corpus   # download the sources (checked by sha256) and rebuild data/processed
+# download the sources (checked by sha256) and rebuild data/processed
+make corpus
 ```

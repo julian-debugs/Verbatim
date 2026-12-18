@@ -65,6 +65,14 @@ def test_the_readme_links_the_limits_and_the_chapter_covers_them() -> None:
         assert topic in text, topic
 
 
+def test_comments_in_code_blocks_stand_above_the_command() -> None:
+    """A comment behind a command wraps onto the next line in a narrow window."""
+    for name, text in (("README.md", README), ("docs/limits.md", LIMITS)):
+        for block in re.findall(r"```(?:bash|sh)\n(.+?)```", text, re.DOTALL):
+            for line in block.splitlines():
+                assert line.startswith("#") or not re.search(r"\s#\s", line), f"{name}: {line}"
+
+
 def test_the_name_is_written_with_a_capital_in_the_banner() -> None:
     hero = (ASSETS / "hero.svg").read_text(encoding="utf-8")
     assert ">Verbatim</text>" in hero
