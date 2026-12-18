@@ -65,6 +65,12 @@ def test_the_readme_links_the_limits_and_the_chapter_covers_them() -> None:
         assert topic in text, topic
 
 
+def test_the_name_is_written_with_a_capital_in_the_banner() -> None:
+    hero = (ASSETS / "hero.svg").read_text(encoding="utf-8")
+    assert ">Verbatim</text>" in hero
+    assert ">verbatim</text>" not in hero
+
+
 def test_the_mascot_is_in_the_readme_with_a_description() -> None:
     images = re.findall(r"<img [^>]*>", README)
     assert any("para" in i or "hero" in i for i in images)

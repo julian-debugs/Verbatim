@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="verbatim, with its mascot Para jumping">
-<title>verbatim, with its mascot Para jumping</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="Verbatim, with its mascot Para jumping">
+<title>Verbatim, with its mascot Para jumping</title>
 <style>
 :root { --edge: #26231f; --lens: #1f7a6d; --glass: #cfe9e4; --glass-opacity: 0.55; --shadow: rgba(38, 35, 31, 0.14); }
 .pet .edge { stroke: var(--edge); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
@@ -101,7 +101,7 @@ text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
   </g>
 <!--found-->
 </svg>
-<text x="270" y="108" font-size="64" font-weight="700" fill="#26231f">verbatim</text>
+<text x="270" y="108" font-size="64" font-weight="700" fill="#26231f">Verbatim</text>
 <text x="272" y="146" font-size="21" fill="#4a463e">Answers on the EU AI Act and the GDPR</text>
 <text x="272" y="176" font-size="21" fill="#1f7a6d" font-weight="600">that prove every citation.</text>
 <rect x="272" y="196" width="140" height="30" rx="15" fill="#e3efec" stroke="#1f7a6d" stroke-opacity="0.35"/><text x="342.0" y="216" font-size="14" fill="#1f5f55" text-anchor="middle" font-weight="600">hybrid search</text>

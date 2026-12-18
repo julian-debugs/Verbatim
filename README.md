@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/hero.svg" alt="verbatim, with its mascot Para jumping" width="880">
+  <img src="docs/assets/hero.svg" alt="Verbatim, with its mascot Para jumping" width="880">
 </p>
 
 [![CI](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml/badge.svg)](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml)
@@ -39,25 +39,51 @@ Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
 git clone https://github.com/julian-debugs/verbatim-ai-act.git && cd verbatim-ai-act
-make install   # creates .venv from uv.lock and installs git hooks
-make test      # lint, type check, tests
-make eval-retrieval   # compare the search variants on the dev split
-make report           # write docs/results.md and docs/error-cases.md from the stored runs
+
+# create .venv from uv.lock and install the git hooks
+make install
+
+# lint, type check, tests
+make test
+
+# compare the search variants on the dev split
+make eval-retrieval
+
+# write docs/results.md and docs/error-cases.md from the stored runs
+make report
 ```
 
 Answers need a language model, by default a local [Ollama](https://ollama.com) server:
 
 ```bash
 ollama pull qwen3.5:4b
-make ask Q='What is an AI system?'   # answer with checked citations
-make answers                         # the dev questions, cached answers are reused
-make ask-agent Q='Since when do the prohibitions in Article 5 apply?'   # the agent with tools
-make agent-eval                      # the agent on the dev questions, compared with the pipeline
-make judge                           # rate the stored dev answers with the judge (needs its key, ADR 0011)
-make judge-label                     # rate a sample of answers by hand, for the calibration
-make judge-calibration               # compare the hand ratings with the judge
-make eval-test                       # the final run on the test split (ADR 0012)
-make serve                           # the service and a plain page on http://127.0.0.1:8000 (ADR 0013)
+
+# answer with checked citations
+make ask Q='What is an AI system?'
+
+# the dev questions, cached answers are reused
+make answers
+
+# the agent with tools
+make ask-agent Q='Since when do the prohibitions in Article 5 apply?'
+
+# the agent on the dev questions, compared with the pipeline
+make agent-eval
+
+# rate the stored dev answers with the judge (needs its key, ADR 0011)
+make judge
+
+# rate a sample of answers by hand, for the calibration
+make judge-label
+
+# compare the hand ratings with the judge
+make judge-calibration
+
+# the final run on the test split (ADR 0012)
+make eval-test
+
+# the service and a plain page on http://127.0.0.1:8000 (ADR 0013)
+make serve
 ```
 
 ## Try the service

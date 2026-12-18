@@ -91,7 +91,7 @@ def build() -> dict[str, str]:
         [
             f'<rect width="880" height="250" rx="28" fill="{CARD}"/>',
             hero_pet,
-            '<text x="270" y="108" font-size="64" font-weight="700" fill="#26231f">verbatim</text>',
+            '<text x="270" y="108" font-size="64" font-weight="700" fill="#26231f">Verbatim</text>',
             '<text x="272" y="146" font-size="21" fill="#4a463e">'
             "Answers on the EU AI Act and the GDPR</text>",
             '<text x="272" y="176" font-size="21" fill="#1f7a6d" font-weight="600">'
@@ -99,7 +99,7 @@ def build() -> dict[str, str]:
             *_pills(["hybrid search", "quotes checked", "measured accuracy"], 272, 196),
         ]
     )
-    files["hero.svg"] = _svg(880, 250, hero, css, "verbatim, with its mascot Para jumping")
+    files["hero.svg"] = _svg(880, 250, hero, css, "Verbatim, with its mascot Para jumping")
     return files
 
 
