@@ -92,7 +92,7 @@ def test_answers_from_a_provider_need_a_manual_start_and_a_secret() -> None:
 def test_the_release_runs_on_version_tags_and_checks_before_it_publishes() -> None:
     release = FILES["release.yml"]
     assert re.search(r"tags:\s*\n\s*- ['\"]?v\*", release)
-    assert "ghcr.io" in release
+    assert re.search(r"registry:\s*ghcr\.io", release)
     assert "make test" in release
     assert "make smoke" in release
     assert re.search(r"needs:\s*\w+", release)
