@@ -10,7 +10,7 @@ DEPENDABOT = (ROOT / ".github" / "dependabot.yml").read_text(encoding="utf-8")
 
 
 def test_the_expected_workflows_exist() -> None:
-    assert {"ci.yml", "eval-nightly.yml", "release.yml", "codeql.yml"} <= set(FILES)
+    assert {"ci.yml", "eval-nightly.yml", "release.yml", "codeql.yml", "pages.yml"} <= set(FILES)
 
 
 def test_every_action_is_pinned_to_a_commit_with_its_version() -> None:
@@ -37,6 +37,7 @@ def test_only_the_jobs_that_need_it_may_write() -> None:
             "eval-nightly.yml": set(),
             "release.yml": {"packages"},
             "codeql.yml": {"security-events"},
+            "pages.yml": {"pages", "id-token"},
         }
         assert writes == allowed[name], name
 
@@ -54,6 +55,7 @@ def test_secrets_are_only_read_where_they_belong() -> None:
             "codeql.yml": set(),
             "release.yml": {"GITHUB_TOKEN"},
             "eval-nightly.yml": {"GEMINI_API_KEY"},
+            "pages.yml": set(),
         }
         assert used == allowed[name], name
         assert "echo ${{ secrets" not in text
@@ -98,6 +100,12 @@ def test_the_release_runs_on_version_tags_and_checks_before_it_publishes() -> No
     assert re.search(r"needs:\s*\w+", release)
 
 
+def test_the_image_name_is_lower_case_whatever_the_repository_is_called() -> None:
+    release = FILES["release.yml"]
+    assert "${GITHUB_REPOSITORY,,}" in release
+    assert "images: ghcr.io/${{ github.repository }}" not in release
+
+
 def test_the_release_never_pushes_a_branch_build() -> None:
     assert "branches:" not in FILES["release.yml"]
 
@@ -111,3 +119,11 @@ def test_codeql_covers_python_javascript_and_the_workflows() -> None:
 def test_dependabot_watches_packages_actions_and_the_image() -> None:
     for ecosystem in ("uv", "github-actions", "docker"):
         assert f'package-ecosystem: "{ecosystem}"' in DEPENDABOT
+
+
+def test_the_demo_is_published_from_main_only_and_built_by_the_script() -> None:
+    pages = FILES["pages.yml"]
+    assert re.search(r"branches:\s*\[main\]", pages)
+    assert "scripts/build_site.py" in pages
+    assert "deploy-pages" in pages
+    assert "pull_request" not in pages

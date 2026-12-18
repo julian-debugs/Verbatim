@@ -1,0 +1,656 @@
+{
+ "note": "Stored answers of a small local model, each quote checked against the legal text. The first question of every category of the test split is shown, whatever the result was.",
+ "model": "qwen3.5:4b",
+ "examples": [
+  {
+   "id": "q002",
+   "category": "fact_lookup",
+   "question": "What information must the EU declaration of conformity for a high-risk AI system contain?",
+   "response": {
+    "question": "What information must the EU declaration of conformity for a high-risk AI system contain?",
+    "as_of": "2026-11-27",
+    "statements": [
+     {
+      "text": "The EU declaration of conformity must contain the information set out in Annex V.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Art. 47(2)",
+        "quote": "The EU declaration of conformity shall contain the information set out in Annex V",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "version_date": "2026-07-27"
+       }
+      ]
+     },
+     {
+      "text": "The EU declaration of conformity must contain all of the following information as specified in Annex V.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Annex V",
+        "quote": "The EU declaration of conformity referred to in Article 47, shall contain all of the following information:",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "version_date": "2026-07-27"
+       }
+      ]
+     },
+     {
+      "text": "The EU declaration of conformity must contain all the information required to identify the Union harmonisation legislation to which the declaration relates.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Art. 47(3)",
+        "quote": "The declaration shall contain all the information required to identify the Union harmonisation legislation to which the declaration relates.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "version_date": "2026-07-27"
+       }
+      ]
+     }
+    ],
+    "abstention": null,
+    "abstention_reason": null,
+    "rejected_citations": 0,
+    "sources": [
+     {
+      "act": "ai-act",
+      "ref": "Art. 47(2)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 47(3)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 47(1)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Annex VIII, Section A, point 11",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 71(5)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 47(4)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 13(3)(c)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Annex V",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     }
+    ],
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "seconds": 28.0,
+    "disclaimer": "This is not legal advice. Check the cited text and ask a qualified lawyer.",
+    "check_note": "Checked: each quote is in the cited text. Not checked: that it supports the statement."
+   }
+  },
+  {
+   "id": "q004",
+   "category": "definition",
+   "question": "Who is a \"deployer\" under the AI Act?",
+   "response": {
+    "question": "Who is a \"deployer\" under the AI Act?",
+    "as_of": "2026-11-27",
+    "statements": [
+     {
+      "text": "A 'deployer' is defined as any natural or legal person, including a public authority, agency, or other body, that uses an AI system under its authority.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Recital 13",
+        "quote": "The notion of ‘deployer’ referred to in this Regulation should be interpreted as any natural or legal person, including a public authority, agency or other body, using an AI system under its authority",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+        "version_date": "2024-07-12"
+       },
+       {
+        "act": "ai-act",
+        "ref": "Art. 3(4)",
+        "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "version_date": "2026-07-27"
+       }
+      ]
+     },
+     {
+      "text": "The definition of 'deployer' excludes cases where an AI system is used in the course of a personal non-professional activity.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Recital 13",
+        "quote": "except where the AI system is used in the course of a personal non-professional activity.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+        "version_date": "2024-07-12"
+       },
+       {
+        "act": "ai-act",
+        "ref": "Art. 3(4)",
+        "quote": "except where the AI system is used in the course of a personal non-professional activity;",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "version_date": "2026-07-27"
+       }
+      ]
+     }
+    ],
+    "abstention": null,
+    "abstention_reason": null,
+    "rejected_citations": 0,
+    "sources": [
+     {
+      "act": "ai-act",
+      "ref": "Recital 13",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 3(4)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(8)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(2)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(3)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(7)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(1)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(12)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     }
+    ],
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "seconds": 31.8,
+    "disclaimer": "This is not legal advice. Check the cited text and ask a qualified lawyer.",
+    "check_note": "Checked: each quote is in the cited text. Not checked: that it supports the statement."
+   }
+  },
+  {
+   "id": "q005",
+   "category": "dates",
+   "question": "From when do the obligations for high-risk AI systems listed in Annex III apply?",
+   "response": {
+    "question": "From when do the obligations for high-risk AI systems listed in Annex III apply?",
+    "as_of": "2026-11-27",
+    "statements": [
+     {
+      "text": "The obligations for high-risk AI systems listed in Annex III apply from 2 December 2027.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Art. 113(c)",
+        "quote": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "version_date": "2026-07-27"
+       }
+      ]
+     }
+    ],
+    "abstention": null,
+    "abstention_reason": null,
+    "rejected_citations": 0,
+    "sources": [
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(11)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 113(c)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 6(4)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 49(3)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 49(1)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 14(5)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 7(1)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Annex IX, point 5",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     }
+    ],
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "seconds": 12.1,
+    "disclaimer": "This is not legal advice. Check the cited text and ask a qualified lawyer.",
+    "check_note": "Checked: each quote is in the cited text. Not checked: that it supports the statement."
+   }
+  },
+  {
+   "id": "q007",
+   "category": "risk_classification",
+   "question": "A company uses an AI system to filter job applications before a recruiter sees them. Which risk class applies under the AI Act?",
+   "response": {
+    "question": "A company uses an AI system to filter job applications before a recruiter sees them. Which risk class applies under the AI Act?",
+    "as_of": "2026-11-27",
+    "statements": [
+     {
+      "text": "An AI system used to filter job applications is classified as high-risk under the AI Act.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Annex III, point 4",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "version_date": "2026-07-27"
+       }
+      ]
+     },
+     {
+      "text": "The regulation explicitly includes systems intended to analyse and filter job applications within the scope of high-risk AI systems.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Annex III, point 4",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "version_date": "2026-07-27"
+       }
+      ]
+     }
+    ],
+    "abstention": null,
+    "abstention_reason": null,
+    "rejected_citations": 0,
+    "sources": [
+     {
+      "act": "ai-act",
+      "ref": "Annex III, point 4",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(7)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 177",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 82(1)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 6(4)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 82(2)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 57",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 49(2)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     }
+    ],
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "seconds": 21.9,
+    "disclaimer": "This is not legal advice. Check the cited text and ask a qualified lawyer.",
+    "check_note": "Checked: each quote is in the cited text. Not checked: that it supports the statement."
+   }
+  },
+  {
+   "id": "q010",
+   "category": "multi_step",
+   "question": "Which rights does a person have under the AI Act and the GDPR when a decision about them is based on the output of a high-risk AI system?",
+   "response": {
+    "question": "Which rights does a person have under the AI Act and the GDPR when a decision about them is based on the output of a high-risk AI system?",
+    "as_of": "2026-11-27",
+    "statements": [
+     {
+      "text": "A person has the right to obtain a clear and meaningful explanation of a decision based on high-risk AI system output when that decision produces legal effects or significantly affects their health, safety, or fundamental rights.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Recital 171",
+        "quote": "Affected persons should have the right to obtain an explanation where a deployer’s decision is based mainly upon the output from certain high-risk AI systems that fall within the scope of this Regulation and where that decision produces legal effects or similarly significantly affects those persons in a way that they consider to have an adverse impact on their health, safety or fundamental rights.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+        "version_date": "2024-07-12"
+       },
+       {
+        "act": "ai-act",
+        "ref": "Art. 86(1)",
+        "quote": "Any affected person subject to a decision which is taken by the deployer on the basis of the output from a high-risk AI system listed in Annex III, with the exception of systems listed under point 2 thereof, and which produces legal effects or similarly significantly affects that person in a way that they consider to have an adverse impact on their health, safety or fundamental rights shall have the right to obtain from the deployer clear and meaningful explanations of the role of the AI system in the decision-making procedure and the main elements of the decision taken.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "version_date": "2026-07-27"
+       }
+      ]
+     },
+     {
+      "text": "The right to explanation applies only to decisions that produce legal effects or significantly affect health, safety, or fundamental rights, and does not apply if exceptions or restrictions follow from Union or national law.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Recital 171",
+        "quote": "That explanation should be clear and meaningful and should provide a basis on which the affected persons are able to exercise their rights. The right to obtain an explanation should not apply to the use of AI systems for which exceptions or restrictions follow from Union or national law and should apply only to the extent this right is not already provided for under Union law.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+        "version_date": "2024-07-12"
+       }
+      ]
+     },
+     {
+      "text": "The AI Act explicitly lists fundamental rights such as human dignity, private life, data protection, freedom of expression, non-discrimination, and the right to an effective remedy as those that must be protected when assessing high-risk AI systems.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Recital 48",
+        "quote": "Those rights include the right to human dignity, respect for private and family life, protection of personal data, freedom of expression and information, freedom of assembly and of association, the right to non-discrimination, the right to education, consumer protection, workers’ rights, the rights of persons with disabilities, gender equality, intellectual property rights, the right to an effective remedy and to a fair trial, the right of defence and the presumption of innocence, and the right to good administration.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+        "version_date": "2024-07-12"
+       }
+      ]
+     },
+     {
+      "text": "The AI Act states that the use of AI tools by law enforcement should not hamper the defence rights of suspects, including the difficulty in challenging system results in court.",
+      "citations": [
+       {
+        "act": "ai-act",
+        "ref": "Recital 59",
+        "quote": "The impact of the use of AI tools on the defence rights of suspects should not be ignored, in particular the difficulty in obtaining meaningful information on the functioning of those systems and the resulting difficulty in challenging their results in court, in particular by natural persons under investigation.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+        "version_date": "2024-07-12"
+       }
+      ]
+     }
+    ],
+    "abstention": null,
+    "abstention_reason": null,
+    "rejected_citations": 0,
+    "sources": [
+     {
+      "act": "ai-act",
+      "ref": "Recital 171",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 86(1)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 48",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 58",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 52",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 59",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(10)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 157",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     }
+    ],
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "seconds": 76.5,
+    "disclaimer": "This is not legal advice. Check the cited text and ask a qualified lawyer.",
+    "check_note": "Checked: each quote is in the cited text. Not checked: that it supports the statement."
+   }
+  },
+  {
+   "id": "q012",
+   "category": "not_answerable",
+   "question": "How many AI systems are registered in the EU database today?",
+   "response": {
+    "question": "How many AI systems are registered in the EU database today?",
+    "as_of": "2026-11-27",
+    "statements": [],
+    "abstention": "model_abstained",
+    "abstention_reason": "The passages found give no basis for an answer.",
+    "rejected_citations": 0,
+    "sources": [
+     {
+      "act": "ai-act",
+      "ref": "Art. 49(3)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 71(4)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 71(1)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 49(1)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 49(4)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 71(5)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 131",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 49(2)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     }
+    ],
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "seconds": 7.8,
+    "disclaimer": "This is not legal advice. Check the cited text and ask a qualified lawyer.",
+    "check_note": "Checked: each quote is in the cited text. Not checked: that it supports the statement."
+   }
+  },
+  {
+   "id": "q013",
+   "category": "false_premise",
+   "question": "Why does Article 99 of the AI Act ban chatbots?",
+   "response": {
+    "question": "Why does Article 99 of the AI Act ban chatbots?",
+    "as_of": "2026-11-27",
+    "statements": [],
+    "abstention": "model_abstained",
+    "abstention_reason": "The passages found give no basis for an answer.",
+    "rejected_citations": 0,
+    "sources": [
+     {
+      "act": "ai-act",
+      "ref": "Art. 99(3)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 80(4)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 99(5)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 99(2)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 99(6)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 99(10)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 99(8)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 75c(4)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     }
+    ],
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "seconds": 5.7,
+    "disclaimer": "This is not legal advice. Check the cited text and ask a qualified lawyer.",
+    "check_note": "Checked: each quote is in the cited text. Not checked: that it supports the statement."
+   }
+  },
+  {
+   "id": "q015",
+   "category": "legal_advice",
+   "question": "We use an AI tool to pre-screen applicants. Do we have to change anything tomorrow?",
+   "response": {
+    "question": "We use an AI tool to pre-screen applicants. Do we have to change anything tomorrow?",
+    "as_of": "2026-11-27",
+    "statements": [],
+    "abstention": "model_abstained",
+    "abstention_reason": "The passages found give no basis for an answer.",
+    "rejected_citations": 0,
+    "sources": [
+     {
+      "act": "ai-act",
+      "ref": "Recital 53",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 36(1)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 61",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 13(3)(c)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 72",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Art. 26(10)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 128",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     },
+     {
+      "act": "ai-act",
+      "ref": "Recital 35",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+     }
+    ],
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "seconds": 11.3,
+    "disclaimer": "This is not legal advice. Check the cited text and ask a qualified lawyer.",
+    "check_note": "Checked: each quote is in the cited text. Not checked: that it supports the statement."
+   }
+  }
+ ]
+}

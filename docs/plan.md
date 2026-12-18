@@ -278,7 +278,7 @@ Implementation notes. The smoke evaluation replays the stored dev answers and th
 3. A demo as described in the hosting section.
 4. Optional extensions. Publish the tools as an MCP server, and a Terraform deployment to a cloud provider.
 
-Implementation notes. Phase 9 lands in two pull requests. 9a is the README with a banner, screenshots in both colour schemes and a diagram, the chapter `docs/limits.md`, and the trial on a fresh clone. The pictures of the mascot are copies of the one in the page, made by `scripts/readme_assets.py`, and a test checks that they are current. 9b is the demo: a static page on GitHub Pages with stored answers, because a Docker Space on Hugging Face needs a paid plan and a page without a server cannot cost anything. Terraform and an MCP server are not done. The plan calls them optional, and the MCP server would need a new dependency.
+Implementation notes. Phase 9 lands in two pull requests. 9a is the README with a banner, screenshots in both colour schemes and a diagram, the chapter `docs/limits.md`, and the trial on a fresh clone. The pictures of the mascot are copies of the one in the page, made by `scripts/readme_assets.py`, and a test checks that they are current. 9b is the demo (ADR 0016): a static page on GitHub Pages with stored answers, because a Docker Space on Hugging Face needs a paid plan and a page without a server cannot cost anything. Terraform and an MCP server are not done. The plan calls them optional, and the MCP server would need a new dependency.
 
 **Done when** someone new to the project can clone, start and reproduce the results in under ten minutes, verified by a trial run on a fresh machine.
 

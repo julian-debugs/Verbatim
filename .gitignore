@@ -26,3 +26,4 @@ data/raw/
 
 # Local cache of embeddings
 .cache/
+_site/

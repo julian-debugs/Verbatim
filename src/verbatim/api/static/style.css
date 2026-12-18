@@ -59,6 +59,8 @@ textarea:focus-visible, button:focus-visible, summary:focus-visible, a:focus-vis
 #send { font: inherit; font-weight: 600; padding: 0.6rem 1.2rem; border-radius: 0.8rem; border: 0;
   background: var(--accent); color: var(--bg); cursor: pointer; }
 #send:disabled { opacity: 0.5; cursor: default; }
+textarea:disabled { opacity: 0.6; cursor: not-allowed; }
+.notice a { color: inherit; }
 .notice { margin: 0.6rem 0 0; padding: 0.4rem 0.7rem; border-radius: 0.6rem; font-size: 0.8rem;
   background: var(--warn-bg); color: var(--warn); }
 

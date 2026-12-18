@@ -2,7 +2,7 @@
 DOCKER_PATH = PATH="$$HOME/.docker/bin:$$PATH"
 
 .PHONY: install lint format typecheck unit test fetch corpus \
-	check-testset lookup label pass2-template agreement split extend sample-template sample-agreement eval-retrieval ask answers ask-agent agent-eval judge judge-label judge-calibration report eval-test smoke baseline assets serve up down
+	check-testset lookup label pass2-template agreement split extend sample-template sample-agreement eval-retrieval ask answers ask-agent agent-eval judge judge-label judge-calibration report eval-test smoke baseline assets examples site serve up down
 
 install: ## Create .venv from uv.lock and install git hooks
 	uv sync --locked
@@ -114,6 +114,12 @@ baseline: ## Write eval/baseline.json from the current state (after a new measur
 
 assets: ## Make the pictures of the README from the mascot in the page
 	uv run python scripts/readme_assets.py
+
+examples: ## Write demo/examples.json, the stored answers of the static demo (ADR 0016)
+	uv run python scripts/build_examples.py
+
+site: ## Build the static demo into _site (open _site/index.html through a local server)
+	uv run python scripts/build_site.py
 
 serve: ## Start the service on http://127.0.0.1:8000 (needs a model, see README)
 	uv run python -m verbatim.api.serve

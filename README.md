@@ -2,7 +2,7 @@
   <img src="docs/assets/hero.svg" alt="Verbatim, with its mascot Para jumping" width="880">
 </p>
 
-[![CI](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml/badge.svg)](https://github.com/julian-debugs/verbatim-ai-act/actions/workflows/ci.yml)
+[![CI](https://github.com/julian-debugs/Verbatim/actions/workflows/ci.yml/badge.svg)](https://github.com/julian-debugs/Verbatim/actions/workflows/ci.yml)
 
 An EU AI Act and GDPR assistant that proves every citation.
 
@@ -38,7 +38,7 @@ clear. Nugget recall is rated by a model judge that says yes more often than a h
 Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/julian-debugs/verbatim-ai-act.git && cd verbatim-ai-act
+git clone https://github.com/julian-debugs/Verbatim.git && cd Verbatim
 
 # create .venv from uv.lock and install the git hooks
 make install
@@ -86,6 +86,12 @@ make eval-test
 make serve
 ```
 
+## Try the demo
+
+**[julian-debugs.github.io/Verbatim](https://julian-debugs.github.io/Verbatim/)** shows stored
+answers to eight questions of the evaluation, answers and refusals alike, in the same page as the
+service. It has no server behind it, so you cannot ask your own questions there.
+
 ## Try the service
 
 <picture>
@@ -94,7 +100,7 @@ make serve
 </picture>
 
 The service runs on your own machine and listens on `127.0.0.1` only, so nobody else can reach
-it. There is no hosted version yet. It needs a language model: either a local Ollama server as
+it. There is no hosted version, the demo above uses stored answers. It needs a language model: either a local Ollama server as
 above, or your own free key of an online provider.
 
 ```bash
@@ -233,6 +239,7 @@ Architecture decision records live in [docs/adr](docs/adr):
 - [0013 Service and page](docs/adr/0013-api-and-ui.md)
 - [0014 Tracing and the container](docs/adr/0014-tracing-and-container.md)
 - [0015 Checks on every change, and delivery](docs/adr/0015-ci-and-delivery.md)
+- [0016 A static demo with stored answers](docs/adr/0016-static-demo.md)
 
 ## Licence and data sources
 
