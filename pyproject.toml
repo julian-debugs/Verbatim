@@ -42,7 +42,7 @@ addopts = ["--strict-markers", "--import-mode=importlib"]
 
 [dependency-groups]
 dev = [
-    "httpx2>=2.18.1",
+    "httpx2>=2.18.4",
     "pre-commit>=4.7.0",
     "pyright>=1.1.414",
     "pytest>=9.2.0",
